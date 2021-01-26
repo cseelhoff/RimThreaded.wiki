@@ -13,12 +13,14 @@
 * [Community Modpack](https://discord.com/channels/754090371654483999/786246936826478622)
 
 **This wiki is still under construction!**
-```
+
 **Please see:**
 
-#faq , #mod-incompatibility , #misc-mod-incompatibility , #known-issues , #rules .
+[Q&A]() , [Mod Compatibility]() , [Known Issues]()
+
 &
-Pinned messages on #troubleshooting for a stable community mod-list & a mod load order guide.
+
+[plaseholder]() for a stable community mod-list & a mod load order guide.
 
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 
@@ -38,4 +40,3 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158
 **!!!DO NOT RELY ON AUTO SORTING!!!     FOLLOW THIS GUIDE:**
 https://rwom.fandom.com/wiki/Mod_Order_Guide
 (Rimthreaded at the bottom.)
-```
