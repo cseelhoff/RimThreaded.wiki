@@ -1,13 +1,15 @@
 ##### Table of Contents
+[Confirmed Compatible Mods](#CCompatible)  
+[Confirmed Incompatible Mods](#CIncompatible)  
 [Compatible Mods](#Compatible)  
 [Incompatible Mods](#Incompatible)  
 
-# Confirmed Compatible:
+# Confirmed Compatible: <a name="CCompatible"/>
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
 * []()
 
-# Confirmed Incompatible:
+# Confirmed Incompatible: <a name="CIncompatible"/>
 ### Causes Crash:
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
