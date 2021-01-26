@@ -4,7 +4,7 @@
 **A:** At the very bottom of the list.
 
 ---
-### Q: Placeholder?
+### Q: How do i make a bug report?
 
 **A:** Placeholder.
 
