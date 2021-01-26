@@ -1,4 +1,4 @@
-##### Table of Contents
+### Table of Contents
 [Confirmed Compatible Mods](#CCompatible)  
 [Confirmed Incompatible Mods](#CIncompatible)  
 [Compatible Mods](#Compatible)  
