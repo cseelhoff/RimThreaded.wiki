@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[Headers](#Incompatible)  
+[Incompatible Mods](#Incompatible)  
 
 # Confirmed Compatible:
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
@@ -33,7 +33,6 @@
 * []()
 * []()
 * []()
-<a name="Incompatible"/>
-# Incompatible:
 
+# Incompatible: <a name="Incompatible"/>
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
