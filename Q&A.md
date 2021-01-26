@@ -44,3 +44,14 @@
 ---
 ### What mod organizer should i use?
 >We recommend [Rimpy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
+
+---
+### How do i back-up my saves?
+> **Go to:** AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
+>
+> And copy your saves to a different folder.
+>
+>**To access "AppData" search:** %appdata%
+
+
+
