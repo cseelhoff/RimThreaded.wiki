@@ -11,7 +11,8 @@
 # Confirmed Compatible: <a name="CCompatible"/>
 * [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
 * [HugsLib]()
-* []()
+* [Mod Manager]()
+* [Better ModMismatch Window]()
 * []()
 * []()
 * []()
