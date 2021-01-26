@@ -22,7 +22,9 @@
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
-* []()
+
+### Causes Errors But Works:
+* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
 * []()
 * []()
 * []()
