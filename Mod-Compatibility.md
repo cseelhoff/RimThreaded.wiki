@@ -39,9 +39,29 @@
 * [Auto links]()
 * [Auto Seller]()
 * [Auto-Cut Blight ]()
+* [Avoid Friendly Fire]()
 * []()
 #### B
 * [BetterLoading]()
+* [Backstories+]()
+* [Bad Can Be Good]()
+* [Better Infestations 1.0]()
+* [Better Map Sizes]()
+* [Better Message Placement (Continued)]()
+* [Better ModMismatch Window]()
+* [Better Roads]()
+* [BetterLoading]()
+* [Billy's Improved Caravan Formation (Continued)]()
+* [Bionic icons]()
+* [Blueprints]()
+* [Bradson's Main Button Icons for Vanilla Textures Expanded]()
+* []()
+* []()
+* []()
+* []()
+
+
+
 #### C
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
 #### D
