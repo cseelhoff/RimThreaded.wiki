@@ -19,4 +19,13 @@
 >
 
 ---
+### My save is broken, What do i do?
 
+>Do these steps in order:
+>
+>1. Disable Rimthreaded, Restart Rimworld.
+>2. Load the save.
+>3. Unpause for 10 seconds.
+>4. Save & quit.
+>5. Enable Rimthreaded, Restart Rimworld.
+>6. Load save.
