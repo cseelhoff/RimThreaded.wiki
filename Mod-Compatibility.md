@@ -33,6 +33,18 @@
 * [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
+* [BetterLoading]()
+* [HugsLib]()
+* [EdB Prepare Carefully]()
+* [Vanilla Expanded Framework]()
+* [Giddy-up! Core]()
+* [Giddy-up! Battle Mounts]()
+* [Giddy-up! Caravan]()
+* [Giddy-up! Ride and Roll]()
+* [[KV] More Trait Slots - 1.0]()
+* [[KV] Consolidated Traits – 1.1]()
+* [Vanilla Traits Expanded]()
+* [Death Rattle Continued [1.2]]()
 * []()
 
 ### Causes Errors But Works:
