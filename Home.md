@@ -8,6 +8,6 @@
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 
 ### Buttons
-* [██](https://github.com/cseelhoff/RimThreaded/issues/new/choose) <- Bug Report
+[█ Bug Report █](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 **This wiki is still under construction!**
