@@ -17,6 +17,7 @@
 ### Causes Crash:
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
+* []()
 
 ### Breaks Core Game Mechanics:
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
@@ -27,19 +28,18 @@
 * []()
 ---
 # Compatible: <a name="Compatible"/>
+### Seems To Work:
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
 * [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
+* []()
 
 ### Causes Errors But Works:
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 * []()
-* []()
-* []()
-* []()
-* []()
 
 # Incompatible: <a name="Incompatible"/>
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
+* []()
