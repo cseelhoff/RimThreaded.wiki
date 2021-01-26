@@ -28,12 +28,3 @@
 * This [Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
-
-**Make back-up copies of your saves when using Rimthreaded with other mods!**
-AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
-
-**Recommended mod management tool:**
-https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158
-**!!!DO NOT RELY ON AUTO SORTING!!!     FOLLOW THIS GUIDE:**
-https://rwom.fandom.com/wiki/Mod_Order_Guide
-(Rimthreaded at the bottom.)
