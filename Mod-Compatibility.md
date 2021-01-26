@@ -10,6 +10,10 @@
 
 # Confirmed Compatible: <a name="CCompatible"/>
 * [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
+* [HugsLib]()
+* []()
+* []()
+* []()
 * []()
 
 # Confirmed Incompatible: <a name="CIncompatible"/>
@@ -83,7 +87,6 @@
 * [Giddy-up! Caravan]()
 * [Giddy-up! Ride and Roll]()
 #### H
-* [HugsLib]()
 #### I
 #### J
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
