@@ -9,6 +9,7 @@
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
 
 # Confirmed Compatible <a name="CCompatible"/>
+* [BetterLoading](https://steamcommunity.com/sharedfiles/filedetails/?id=1999454301&searchtext=loading)
 * [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
 * [HugsLib]()
 * [Mod Manager]()
@@ -45,7 +46,6 @@
 * [Avoid Friendly Fire]()
 * []()
 #### B
-* [BetterLoading]()
 * [Backstories+]()
 * [Bad Can Be Good]()
 * [Better Infestations 1.0]()
@@ -53,7 +53,6 @@
 * [Better Message Placement (Continued)]()
 * [Better ModMismatch Window]()
 * [Better Roads]()
-* [BetterLoading]()
 * [Billy's Improved Caravan Formation (Continued)]()
 * [Bionic icons]()
 * [Blueprints]()
