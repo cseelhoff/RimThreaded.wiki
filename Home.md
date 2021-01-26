@@ -13,7 +13,8 @@
 * [Community Modpack](https://discord.com/channels/754090371654483999/786246936826478622)
 * [Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 
-**This wiki is still under construction!**
+### Copy Pasta Bowl
+
 ```
 **Please see:**
 
@@ -29,3 +30,5 @@
 
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 ```
+
+**This wiki is still under construction!**
