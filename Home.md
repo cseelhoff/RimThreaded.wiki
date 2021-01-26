@@ -11,7 +11,7 @@
 
 ### Useful Links
 * [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
-* [Community Modpack](https://discord.com/channels/754090371654483999/786246936826478622)
+* [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
 * [Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 
 ### Copy Pasta Bowl
