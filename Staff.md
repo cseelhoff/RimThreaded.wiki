@@ -1,5 +1,5 @@
 
-|Discord|GitHub|Steam|Rank|Primary Role|Secondary Role|
+|**Discord**|**GitHub**|**Steam**|**Rank**|**Primary Role**|**Secondary Role**|
 |-|-|-|-|-|-|
 |Major Hoff #9869|cseelhoff|Major Hoff|Count||
 |-|-|-|-|-|-|
