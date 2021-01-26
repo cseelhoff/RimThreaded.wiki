@@ -11,6 +11,7 @@
 ### Useful Links
 * [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Community Modpack](https://discord.com/channels/754090371654483999/786246936826478622)
+* [Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 
 **This wiki is still under construction!**
 
