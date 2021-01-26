@@ -14,8 +14,6 @@
 * [Mod Manager]()
 * [Better ModMismatch Window]()
 * []()
-* []()
-* []()
 
 # Confirmed Incompatible: <a name="CIncompatible"/>
 ### Causes Crash:
