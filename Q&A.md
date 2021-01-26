@@ -40,3 +40,7 @@
 >AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
 >
 >**To access "AppData" search:** %appdata%
+
+---
+### What mod organizer should i use?
+>We recommend [Rimpy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
