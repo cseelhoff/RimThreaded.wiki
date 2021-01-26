@@ -9,8 +9,8 @@
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
 
 # Confirmed Compatible: <a name="CCompatible"/>
-* [Harmony]()
-* [](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
+* [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
+* []()
 
 # Confirmed Incompatible: <a name="CIncompatible"/>
 ### Causes Crash:
@@ -20,7 +20,7 @@
 
 ### Breaks Core Game Mechanics:
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
-* []()
+* [Smart Medicine]()
 
 ### Doesn't Work:
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
