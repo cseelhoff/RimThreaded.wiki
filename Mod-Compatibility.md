@@ -17,14 +17,12 @@
 * []()
 ---
 # Compatible:
+* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
+* [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
+* []()
+* []()
 * []()
 
 # Incompatible:
-### Causes Crash:
-* []()
 
-### Breaks Core Game Mechanics:
-* []()
-
-### Doesn't Work:
-* []()
+* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
