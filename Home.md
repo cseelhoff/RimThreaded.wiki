@@ -7,7 +7,7 @@
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 
-### Buttons
-[█ Bug Report █](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+### Useful Links
+* [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 **This wiki is still under construction!**
