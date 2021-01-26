@@ -4,32 +4,33 @@
 [Compatible Mods](#Compatible)  
 [Incompatible Mods](#Incompatible)  
 
-# General Compatibility:
+# General Compatibility
 * Mods that add new items are generally safe to use with RimThreaded.
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
 
-# Confirmed Compatible: <a name="CCompatible"/>
+# Confirmed Compatible <a name="CCompatible"/>
 * [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
 * [HugsLib]()
 * [Mod Manager]()
 * [Better ModMismatch Window]()
 * []()
 
-# Confirmed Incompatible: <a name="CIncompatible"/>
-### Causes Crash:
+# Confirmed Incompatible <a name="CIncompatible"/>
+### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
 * []()
 
-### Breaks Core Game Mechanics:
+### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
 * [Smart Medicine]()
 
-### Doesn't Work:
+### Doesn't Work
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
 * []()
 ---
-# Compatible: <a name="Compatible"/>
+# Compatible* <a name="Compatible"/>
+#### *Not Confirmed
 #### A
 * [Achtung!]()
 * [Allow Tool]()
@@ -125,7 +126,7 @@
 #### Z
 * []()
 
-# Incompatible: <a name="Incompatible"/>
+# Incompatible <a name="Incompatible"/>
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
