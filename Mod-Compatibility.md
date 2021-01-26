@@ -28,20 +28,30 @@
 ---
 # Compatible: <a name="Compatible"/>
 ### Seems To Work:
-* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
-* [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
-* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
-* [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
+#### A
+#### B
 * [BetterLoading]()
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+#### C
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
-* [HugsLib]()
+#### D
+#### E
 * [EdB Prepare Carefully]()
-* [Vanilla Expanded Framework]()
+#### F
+* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
+#### G
 * [Giddy-up! Core]()
 * [Giddy-up! Battle Mounts]()
 * [Giddy-up! Caravan]()
 * [Giddy-up! Ride and Roll]()
+#### H
+#### I
+#### J
+* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
+* [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
+* [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+* [HugsLib]()
+* [Vanilla Expanded Framework]()
 * [[KV] More Trait Slots - 1.0]()
 * [[KV] Consolidated Traits – 1.1]()
 * [Vanilla Traits Expanded]()
