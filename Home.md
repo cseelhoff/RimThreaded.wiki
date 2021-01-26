@@ -6,7 +6,7 @@
 
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
-* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues?q=is%3Aopen+is%3Aissue+label%3AAccepted)
+* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
 
 ### Useful Links
 * [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
@@ -22,7 +22,7 @@
 
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 
-* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues?q=is%3Aopen+is%3Aissue+label%3AAccepted)
+* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
 
 * The [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
 
