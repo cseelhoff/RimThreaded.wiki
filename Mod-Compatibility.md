@@ -1,6 +1,5 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
+[Headers](#Incompatible)  
 
 # Confirmed Compatible:
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
@@ -34,10 +33,7 @@
 * []()
 * []()
 * []()
-
-<a name="headers"/>
-## Headers
-
+<a name="Incompatible"/>
 # Incompatible:
 
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
