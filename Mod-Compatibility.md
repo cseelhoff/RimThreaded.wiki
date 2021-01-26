@@ -55,17 +55,24 @@
 * [Bionic icons]()
 * [Blueprints]()
 * [Bradson's Main Button Icons for Vanilla Textures Expanded]()
+* [Build From Inventory]()
 * []()
-* []()
-* []()
-* []()
-
-
-
 #### C
+* [Camera+]()
+* [CM Color Coded Mood Bar [1.1]]()
+* [Colonist History[1.1]]()
+* [Colony Manager]()
+* [Combat Training – Forked]()
+* [Commercial Server]()
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
+* [Compact Hediffs]()
+* [Conduit Deconstruct]()
+* []()
 #### D
+* [D9 Framework]()
+* [De-generalize Work]()
 * [Death Rattle Continued [1.2]]()
+* []()
 #### E
 * [EdB Prepare Carefully]()
 #### F
