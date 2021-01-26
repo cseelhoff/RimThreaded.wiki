@@ -151,7 +151,7 @@
 #### J
 * []()
 #### K
-* []()
+* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
 #### L
 * []()
 #### M
@@ -169,7 +169,7 @@
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 * []()
 #### S
-* []()
+* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=save)
 #### T
 * []()
 #### U
@@ -177,10 +177,10 @@
 #### V
 * []()
 #### W
-* []()
+* [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869&searchtext=hack)
 #### X
 * []()
 #### Y
 * []()
 #### Z
-* []()
+* [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
