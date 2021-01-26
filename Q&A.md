@@ -6,7 +6,7 @@
 ---
 ### Q: How do i make a bug report?
 
-**A:** Placeholder.
+**A:** You can make a bug report [here.](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 ---
 ### Q: Placeholder?
