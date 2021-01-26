@@ -15,3 +15,16 @@
 ### Doesn't Work:
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
 * []()
+
+# Compatible:
+* []()
+
+# Incompatible:
+### Causes Crash:
+* []()
+
+### Breaks Core Game Mechanics:
+* []()
+
+### Doesn't Work:
+* []()
