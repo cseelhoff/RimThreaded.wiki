@@ -142,7 +142,7 @@
 #### F
 * []()
 #### G
-* []()
+* [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467&searchtext=grab)
 #### H
 * []()
 #### I
@@ -162,7 +162,7 @@
 * []()
 #### P
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
-* []()
+* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
 #### Q
 * []()
 #### R
