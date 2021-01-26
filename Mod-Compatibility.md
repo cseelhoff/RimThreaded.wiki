@@ -44,17 +44,33 @@
 * [Giddy-up! Caravan]()
 * [Giddy-up! Ride and Roll]()
 #### H
+* [HugsLib]()
 #### I
 #### J
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
-* [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
-* [HugsLib]()
+#### K
+#### L
+#### M
+#### N
+* [NoJobAuthors]()
+#### O
+#### P
+#### Q
+* [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
+#### R
+#### S
+#### T
+#### U
+#### V
 * [Vanilla Expanded Framework]()
+* [Vanilla Traits Expanded]()
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+#### W
+#### X
+#### Z
 * [[KV] More Trait Slots - 1.0]()
 * [[KV] Consolidated Traits – 1.1]()
-* [Vanilla Traits Expanded]()
 * [Death Rattle Continued [1.2]]()
 * []()
 
