@@ -1,7 +1,7 @@
 
 |Discord|GitHub|Steam|Rank|Primary Role|Secondary Role|
 |-|-|-|-|-|-|
-|Major Hoff #9869|||Count||
+|Major Hoff #9869|Caleb Seelhoff||Count||
 |Icy #0667|IcyBlackAgeis||Praetor (Admin)|
 |cat #2147|||Praetor (Admin)|
 ||||Praetor (Admin)|
