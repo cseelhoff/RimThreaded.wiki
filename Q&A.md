@@ -1,18 +1,16 @@
 ---
-## Q: Placeholder?
+### Q: Where in my mod list do i put RimThreaded?
 
-### A: Placeholder.
-
----
-## Q: Placeholder?
-
-
-### A: Placeholder.
+**A:** At the very bottom of the list.
 
 ---
-## Q: Placeholder?
+### Q: Placeholder?
 
+**A:** Placeholder.
 
-### A: Placeholder.
+---
+### Q: Placeholder?
+
+**A:** Placeholder.
 
 ---
