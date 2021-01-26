@@ -20,7 +20,11 @@
 
 &
 
-[plaseholder]() for a stable community mod-list & a mod load order guide.
+[Community Modpack](https://github.com/pastorismylord/Community-Modpack)
+
+&
+
+[This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Mod Order Guide.
 
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 
