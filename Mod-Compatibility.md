@@ -1,4 +1,5 @@
-##### Table of Contents  
+##### Table of Contents
+[Compatible Mods](#Compatible)  
 [Incompatible Mods](#Incompatible)  
 
 # Confirmed Compatible:
@@ -19,7 +20,7 @@
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
 * []()
 ---
-# Compatible:
+# Compatible: <a name="Compatible"/>
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
 * [QualityBuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=754637870&searchtext=QualityBuilder)
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
