@@ -9,9 +9,8 @@
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
 
 # Confirmed Compatible: <a name="CCompatible"/>
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
-* [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
-* []()
+* [Harmony]()
+* [](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
 
 # Confirmed Incompatible: <a name="CIncompatible"/>
 ### Causes Crash:
@@ -34,6 +33,8 @@
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
 * [BetterLoading]()
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+* [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
 * [HugsLib]()
 * [EdB Prepare Carefully]()
 * [Vanilla Expanded Framework]()
