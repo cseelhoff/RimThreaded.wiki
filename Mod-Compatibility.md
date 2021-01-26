@@ -146,7 +146,7 @@
 #### H
 * []()
 #### I
-* [* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)]()
+* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
 * []()
 #### J
 * []()
