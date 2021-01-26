@@ -2,7 +2,8 @@
 ### Q: Where in my mod list do i put RimThreaded?
 
 > At the very bottom of the list.
-
+>
+> [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
 ---
 ### Q: How do i make a bug report?
 
