@@ -29,3 +29,14 @@
 >4. Save & quit.
 >5. Enable Rimthreaded, Restart Rimworld.
 >6. Load save.
+
+---
+### Where are the error logs?
+
+>**You can find "error.log" here:**
+>AppData\Local\Temp\Ludeon Studios\RimWorld by Ludeon Studios\Crashes\Crash_20XX-XX-XX_XXXXXXXXX\error.log
+>
+>**You can find "Player.log" here:**
+>AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
+>
+>**To access "AppData" search:** %appdata%
