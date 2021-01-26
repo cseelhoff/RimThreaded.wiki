@@ -16,7 +16,7 @@
 
 **Please see:**
 
-[Q&A]() , [Mod Compatibility]() , [Known Issues]()
+[Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A) , [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) , [Known Issues](https://github.com/cseelhoff/RimThreaded/issues?q=is%3Aopen+is%3Aissue+label%3AAccepted)
 
 &
 
