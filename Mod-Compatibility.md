@@ -34,6 +34,7 @@
 #### C
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
 #### D
+* [Death Rattle Continued [1.2]]()
 #### E
 * [EdB Prepare Carefully]()
 #### F
@@ -50,6 +51,8 @@
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
 #### K
+* [[KV] More Trait Slots - 1.0]()
+* [[KV] Consolidated Traits – 1.1]()
 #### L
 #### M
 #### N
@@ -69,9 +72,6 @@
 #### W
 #### X
 #### Z
-* [[KV] More Trait Slots - 1.0]()
-* [[KV] Consolidated Traits – 1.1]()
-* [Death Rattle Continued [1.2]]()
 * []()
 
 ### Causes Errors But Works:
