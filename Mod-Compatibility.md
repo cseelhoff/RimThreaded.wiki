@@ -29,6 +29,17 @@
 # Compatible: <a name="Compatible"/>
 ### Seems To Work:
 #### A
+* [Achtung!]()
+* [Allow Tool]()
+* [Androids]()
+* [Animal Tab]()
+* [Architect Expanded – Fences]()
+* [Architect Icons]()
+* [Area Inclusion & Exclusion]()
+* [Auto links]()
+* [Auto Seller]()
+* [Auto-Cut Blight ]()
+* []()
 #### B
 * [BetterLoading]()
 #### C
