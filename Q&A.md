@@ -53,5 +53,10 @@
 >
 >**To access "AppData" search:** %appdata%
 
-
-
+---
+### Can i just auto sort my mods with Rimpy?
+> **!!!DO NOT RELY ON AUTO SORTING!!!**
+>
+> **FOLLOW [THIS GUIDE](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
+>
+> Place Rimthreaded at the bottom of the list.
