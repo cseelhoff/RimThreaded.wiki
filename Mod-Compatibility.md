@@ -4,6 +4,10 @@
 [Compatible Mods](#Compatible)  
 [Incompatible Mods](#Incompatible)  
 
+# General Compatibility:
+* Mods that add new items are generally safe to use with RimThreaded.
+* Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
+
 # Confirmed Compatible: <a name="CCompatible"/>
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
 * [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193&searchtext=common)
