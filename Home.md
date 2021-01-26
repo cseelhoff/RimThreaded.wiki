@@ -29,14 +29,6 @@
 
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 
-**You can find "error.log" here:**
-AppData\Local\Temp\Ludeon Studios\RimWorld by Ludeon Studios\Crashes\Crash_20XX-XX-XX_XXXXXXXXX\error.log
-
-**You can find "Player.log" here:**
-AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
-
-**To access "AppData" search:** %appdata%
-
 **Make back-up copies of your saves when using Rimthreaded with other mods!**
 AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
 
