@@ -2,13 +2,13 @@
 ### Draw Regions
 > Dev-Mode ON.
 >
-> Top of screen, One of the buttons opens a menu.
+> One of the top buttons opens a menu.
 >
 > In that menu you can toggle different Dev-overlays.
 >
->Toggle on "Draw regions".
+> Toggle on "Draw regions".
 >
->Now you can easily see when and what region is bugged.
+> Now you can easily see when and what region is bugged.
 
 ---
 
