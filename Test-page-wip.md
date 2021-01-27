@@ -53,7 +53,7 @@ B: The View Settings Menu
 
 [A: The Debug Log](#G1A)    
 [B: The View Settings Menu](#G1B)      
-C: The Debug Actions Menu]     
+C: The Debug Actions Menu     
 [D: The Inspector Tool](#G1D)    
 
 ---
