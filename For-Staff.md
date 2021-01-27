@@ -1,5 +1,3 @@
-# **For Staff**
-
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff.jpg "RimThreaded")
 
 ### Useful Pages For Staff
