@@ -14,6 +14,12 @@
 * [HugsLib]()
 * [Mod Manager]()
 * [Better ModMismatch Window]()
+* [Vanilla Expanded Framework]()
+* [RunAndGun](https://steamcommunity.com/sharedfiles/filedetails/?id=1204108550&searchtext=run)
+* [Thick Armor](https://steamcommunity.com/sharedfiles/filedetails/?id=1321600671&searchtext=armor)
+* [[KV] More Trait Slots - 1.0]()
+* [[KV] Consolidated Traits – 1.1]()
+* [Brrr and Phew (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195938471&searchtext=brrr)
 * []()
 
 # Confirmed Incompatible <a name="CIncompatible"/>
@@ -74,7 +80,7 @@
 * [D9 Framework]()
 * [De-generalize Work]()
 * [Death Rattle Continued [1.2]]()
-* []()
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs)
 #### E
 * [EdB Prepare Carefully]()
 #### F
@@ -92,8 +98,7 @@
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453&searchtext=Jobs+of+Opportunity)
 * [JecsTools (Unofficial)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195729899&searchtext=JecsTools+%28unofficial%29)
 #### K
-* [[KV] More Trait Slots - 1.0]()
-* [[KV] Consolidated Traits – 1.1]()
+* []()
 #### L
 * []()
 #### M
@@ -115,7 +120,6 @@
 #### U
 * []()
 #### V
-* [Vanilla Expanded Framework]()
 * [Vanilla Traits Expanded]()
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
 #### W
