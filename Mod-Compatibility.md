@@ -20,6 +20,10 @@
 * [[KV] More Trait Slots - 1.0]()
 * [[KV] Consolidated Traits – 1.1]()
 * [Brrr and Phew (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195938471&searchtext=brrr)
+* [99 Percent](https://steamcommunity.com/sharedfiles/filedetails/?id=1267149586&searchtext=99)
+* [Less Arbitrary Surgery (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2018250654&searchtext=less)
+* [SF Grim Reality](https://steamcommunity.com/sharedfiles/filedetails/?id=1543063349&searchtext=grim)
+* [NoJobAuthors]()
 * []()
 
 # Confirmed Incompatible <a name="CIncompatible"/>
@@ -104,7 +108,6 @@
 #### M
 * []()
 #### N
-* [NoJobAuthors]()
 #### O
 * []()
 #### P
