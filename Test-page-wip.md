@@ -1,7 +1,7 @@
-Go to [A](#G1A)  
-Go to [B](#G1B)  
-Go to [C](#G1C)   
-Go to [D](#G1D)  
+Go to [A: The Debug Log](#G1A)  
+Go to [B: The View Settings Menu](#G1B)  
+Go to [C: The Debug Actions Menu](#G1C)   
+Go to [D: The Inspector Tool](#G1D)  
 
 ---
 
