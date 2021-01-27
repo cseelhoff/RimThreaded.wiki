@@ -10,7 +10,7 @@
 >
 >Now you can easily see when and what region is bugged.
 
-
+---
 
 
 ### Copy Pasta Bowl
