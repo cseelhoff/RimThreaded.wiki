@@ -1,3 +1,5 @@
+# Please Note: This is not the "official" mod compatibility list!
+
 # General Compatibility
 * Mods that add new items are generally safe to use with RimThreaded.
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
