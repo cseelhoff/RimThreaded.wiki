@@ -33,12 +33,12 @@
 # Compatible* <a name="Compatible"/>
 #### *Not Confirmed
 #### A
-* [Achtung!]()
-* [Allow Tool]()
-* [Androids]()
-* [Animal Tab]()
-* [Architect Expanded – Fences]()
-* [Architect Icons]()
+* [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602&searchtext=Achtung%21)
+* [Allow Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=761421485&searchtext=Allow+Tool)
+* [Androids](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015&searchtext=Androids)
+* [Animal Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=712141500&searchtext=Animal+Tab)
+* [Architect Expanded – Fences](https://steamcommunity.com/sharedfiles/filedetails/?id=2050680665&searchtext=Architect+Expanded+%E2%80%93+Fences)
+* [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067&searchtext=Architect+Icons)
 * [Area Inclusion & Exclusion]()
 * [Auto links]()
 * [Auto Seller]()
