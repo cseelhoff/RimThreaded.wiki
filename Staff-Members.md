@@ -1,3 +1,4 @@
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff.jpg "RimThreaded")
 
 |**Discord**|**GitHub**|**Steam**|**Rank**|**Primary Role**|**Secondary Role**|
 |-|-|-|-|-|-|
