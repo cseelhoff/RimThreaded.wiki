@@ -5,12 +5,12 @@
 * [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
-
-### Useful Links For Staff
-* [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
 
 [![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20Mini.jpg)](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
+
+### Useful Links For Staff
+* [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 ---
 
