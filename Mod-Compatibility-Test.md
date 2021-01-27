@@ -1,8 +1,14 @@
 ### Table of Contents
 [Compatible Mods 1](#Compatible1)  
 [Compatible Mods 2](#Compatible2)  
-[Compatible Mods 3](#Compatible2)  
-[Compatible Mods 4](#Compatible2)  
+[Compatible Mods 3](#Compatible3)  
+[Compatible Mods 4](#Compatible4)  
+[Compatible Mods 5](#Compatible5)  
+[Compatible Mods 6](#Compatible6)  
+[Compatible Mods 7](#Compatible7)  
+[Compatible Mods 8](#Compatible8)  
+[Compatible Mods 9](#Compatible9)  
+[Compatible Mods ?](#Compatible?)  
 
 # General Compatibility
 * Mods that add new items are generally safe to use with RimThreaded.
