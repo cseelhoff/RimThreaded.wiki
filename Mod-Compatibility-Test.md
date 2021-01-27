@@ -8,7 +8,7 @@
 [Compatible Mods 7](#Compatible7)  
 [Compatible Mods 8](#Compatible8)  
 [Compatible Mods 9](#Compatible9)  
-[Compatible Mods ?](#Compatible?)  
+[Compatible Mods ?](#Compatible10)  
 
 # General Compatibility
 * Mods that add new items are generally safe to use with RimThreaded.
@@ -316,7 +316,7 @@
 
 ---
 
-# Compatible ? <a name="Compatible9"/>
+# Compatible ? <a name="Compatible10"/>
 
 * Startup impact
 * Optimization – RAID
@@ -370,3 +370,5 @@
 * The Birds and the Bees
 * RIMMSLoadUp
 * RimJobWorld
+
+---
