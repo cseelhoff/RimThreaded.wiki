@@ -80,3 +80,16 @@ D: The Inspector Tool
 # D: The Inspector Tool
 
 <a name="G1D"/>
+
+![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20D1.JPG)
+![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20D2.JPG)
+![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20D3.JPG)
+
+---
+
+[A: The Debug Log](#G1A)  
+[B: The View Settings Menu](#G1B)  
+[C: The Debug Actions Menu](#G1C)   
+[D: The Inspector Tool](#G1D)  
+
+---
