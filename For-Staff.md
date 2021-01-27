@@ -11,6 +11,17 @@
 > Now you can easily see when and what region is bugged.
 >
 > Additionally, If you press the magnifying glass icon at the top, You can hover over regions and see their state.
+
+### Spawn Colonists
+> Dev-Mode ON.
+>
+> One of the top buttons opens a Dev-actions menu.
+>
+> In that menu, Search "Spawn Pawn". Open that.
+>
+> Then search "Colonist". Click that.
+>
+> Now you can spawn pawns by clicking.
 ---
 
 
