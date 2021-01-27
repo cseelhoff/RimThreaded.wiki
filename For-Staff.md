@@ -7,9 +7,8 @@
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
 
-[![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20Mini.jpg)](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
-
 ### Useful Links For Staff
+
 * [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 ---
