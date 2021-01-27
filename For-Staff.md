@@ -21,7 +21,7 @@
 >
 > Then search "Colonist". Click that.
 >
-> Now you can spawn pawns by clicking.
+> Now you can spawn colonists by clicking.
 ---
 
 
