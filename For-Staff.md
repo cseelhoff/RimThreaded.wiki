@@ -1,3 +1,18 @@
+## Useful Dev-Mode Tools
+### Draw Regions
+> Dev-Mode ON.
+>
+> Top of screen, One of the buttons opens a menu.
+>
+> In that menu you can toggle different Dev-overlays.
+>
+>Toggle on "Draw regions".
+>
+>Now you can easily see when and what region is bugged.
+
+
+
+
 ### Copy Pasta Bowl
 
 #### For GitHub
