@@ -1,5 +1,6 @@
 ### Copy Pasta Bowl
 
+#### For GitHub
 ```
 **Please see:**
 
@@ -16,4 +17,34 @@
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 
 * You can submit a bug report [here](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+```
+#### For Discord
+```
+**Please see:**
+
+**Our new wiki:**
+https://github.com/cseelhoff/RimThreaded/wiki
+
+#faq , #mod-incompatibility , #misc-mod-incompatibility , #known-issues , #rules .
+&
+Pinned messages on #troubleshooting for a stable community mod-list & a mod load order guide.
+
+**Address the problems in your mod list before asking for help or submitting errors & bug reports!**
+
+**You can find "error.log" here:**
+AppData\Local\Temp\Ludeon Studios\RimWorld by Ludeon Studios\Crashes\Crash_20XX-XX-XX_XXXXXXXXX\error.log
+
+**You can find "Player.log" here:**
+AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
+
+**To access "AppData" search:** %appdata%
+
+**Make back-up copies of your saves when using Rimthreaded with other mods!**
+AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
+
+**Recommended mod management tool:**
+https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158
+**!!!DO NOT RELY ON AUTO SORTING!!!     FOLLOW THIS GUIDE:**
+https://rwom.fandom.com/wiki/Mod_Order_Guide
+(Rimthreaded at the bottom.)
 ```
