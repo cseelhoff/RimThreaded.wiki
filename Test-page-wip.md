@@ -1,11 +1,13 @@
-Go to [A: The Debug Log](#G1A)  
-Go to [B: The View Settings Menu](#G1B)  
-Go to [C: The Debug Actions Menu](#G1C)   
-Go to [D: The Inspector Tool](#G1D)  
+![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1.jpg)
 
 ---
 
-![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1.jpg)
+[A: The Debug Log](#G1A)  
+[B: The View Settings Menu](#G1B)  
+[C: The Debug Actions Menu](#G1C)   
+[D: The Inspector Tool](#G1D)  
+
+---
 
 # A: The Debug Log
 
@@ -19,10 +21,10 @@ Go to [D: The Inspector Tool](#G1D)
 
 ---
 
-Go to [A: The Debug Log](#G1A)  
-Go to [B: The View Settings Menu](#G1B)  
-Go to [C: The Debug Actions Menu](#G1C)   
-Go to [D: The Inspector Tool](#G1D)  
+[A: The Debug Log](#G1A)    
+B: The View Settings Menu    
+[C: The Debug Actions Menu](#G1C)    
+[D: The Inspector Tool](#G1D)   
 
 ---
 
@@ -37,10 +39,10 @@ Go to [D: The Inspector Tool](#G1D)
 
 ---
 
-Go to [A: The Debug Log](#G1A)  
-Go to [B: The View Settings Menu](#G1B)  
-Go to [C: The Debug Actions Menu](#G1C)   
-Go to [D: The Inspector Tool](#G1D)  
+[A: The Debug Log](#G1A)    
+[B: The View Settings Menu](#G1B)      
+C: The Debug Actions Menu]     
+[D: The Inspector Tool](#G1D)    
 
 ---
 
@@ -52,10 +54,10 @@ Go to [D: The Inspector Tool](#G1D)
 
 ---
 
-Go to [A: The Debug Log](#G1A)  
-Go to [B: The View Settings Menu](#G1B)  
-Go to [C: The Debug Actions Menu](#G1C)   
-Go to [D: The Inspector Tool](#G1D)  
+[A: The Debug Log](#G1A)    
+[B: The View Settings Menu](#G1B)    
+[C: The Debug Actions Menu](#G1C)     
+D: The Inspector Tool 
 
 ---
 
