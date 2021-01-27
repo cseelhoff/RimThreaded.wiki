@@ -9,6 +9,18 @@
 
 ---
 
+# Stuff and things
+etc
+
+etc
+
+a  
+b   
+c   
+d  
+e 
+
+---
 # A: The Debug Log
 
 <a name="G1A"/>
