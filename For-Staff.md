@@ -2,7 +2,7 @@
 
 
 * ### [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
-
+![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1%20Small.jpg)
 ---
 
 ### Copy Pasta Bowl
