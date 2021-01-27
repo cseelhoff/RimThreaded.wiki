@@ -8,6 +8,7 @@
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 * [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
+* [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
 
 ### Useful Links
 * [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
