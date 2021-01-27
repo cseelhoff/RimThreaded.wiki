@@ -1,29 +1,9 @@
-## Useful Dev-Mode Tools
-### Draw Regions
-> Dev-Mode ON.
->
-> One of the top buttons opens a menu. (Different from the Dev-actions menu)
->
-> In that menu you can toggle different Dev-overlays.
->
-> Toggle on "Draw regions".
->
-> Now you can easily see when and what region is bugged.
->
-> Additionally, If you press the magnifying glass icon at the top, You can hover over regions and see their state.
+# Useful Links For Staff
 
-### Spawn Colonists
-> Dev-Mode ON.
->
-> One of the top buttons opens a Dev-actions menu.
->
-> In that menu, Search "Spawn Pawn". Open that.
->
-> Then search "Colonist". Click that.
->
-> Now you can spawn colonists by clicking.
+
+* ### [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
+
 ---
-
 
 ### Copy Pasta Bowl
 
