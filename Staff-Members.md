@@ -16,6 +16,7 @@
 |kertiek #7461|kertiek||Acolyte|Tester|
 |Cloudy #6041|||Acolyte|
 |Mike. #9317|||Acolyte|
+|P4ladin_ #0270|||Acolyte|
 |-|-|-|-|-|-|
 ||||Yeoman|
 |-|-|-|-|-|-|
