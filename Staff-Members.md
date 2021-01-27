@@ -1,6 +1,6 @@
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff.jpg "RimThreaded")
 
-|**Discord**|**GitHub**|**Steam**|**Rank**|**Primary Role**|**Secondary Role**|
+|**Discord**|**GitHub**|**Steam**|**Rank**|**1. Role**|**2. Role**|
 |-|-|-|-|-|-|
 |Major Hoff #9869|cseelhoff|Major Hoff|Count||
 |-|-|-|-|-|-|
@@ -12,8 +12,8 @@
 |ZerosAesyr #3090|pastorismylord||Knight (Moderator)|Tester|
 |Deathawaits4 #9569|||Knight (Moderator)||
 |-|-|-|-|-|-|
-|Pandemic2020 #5501|Pandemic223||Acolyte|Tester|Wiki Management|
-|Niilo007 / nikos #5469|Niilo007|nikos|Acolyte|Wiki Management|
+|Pandemic2020 #5501|Pandemic223||Acolyte|Tester|Wiki|
+|Niilo007 / nikos #5469|Niilo007|nikos|Acolyte|Wiki|
 |kertiek #7461|kertiek||Acolyte|Tester|
 |Cloudy #6041|||Acolyte|
 |Mike. #9317|||Acolyte|
