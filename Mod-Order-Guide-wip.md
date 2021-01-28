@@ -1,5 +1,10 @@
 ---
 
+# Info
+ 
+## Always read the workshop pages of the mods you use!
+Some mods need to be loaded in a very specific order! Read the workshop description before adding a new mod!
+
 **See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
 
 ---
