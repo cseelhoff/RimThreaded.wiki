@@ -8,7 +8,7 @@
 1. ModCheck (Continued)
 1. RIMMSAssemble
 
-## 2. Core Stuff
+## 2. Core & DLC
 1. Core
 1. Royalty
 
