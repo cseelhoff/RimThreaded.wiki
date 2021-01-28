@@ -21,6 +21,6 @@
 |-|-|-|-|-|-|
 ||||Yeoman|
 |-|-|-|-|-|-|
-||||Freeholder|
+|callikillme #8744|bababooeyy||Freeholder|
 |-|-|-|-|-|-|
 ||||Colonist|
