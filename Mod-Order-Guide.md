@@ -4,7 +4,7 @@
  
 Some mods need to be loaded in a very specific order! **Read the workshop descriptions of the mods you are adding!**  
 Do not use multiple mods that do the same thing! (EPOE / RBSE)  
-Make sure to **see [Mod Compatibility]()** for mods that don't work with RimThreaded!
+Make sure to **see [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)** for mods that don't work with RimThreaded!
 
 **See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
 
