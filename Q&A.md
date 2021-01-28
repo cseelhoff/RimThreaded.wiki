@@ -61,7 +61,7 @@
 
 ---
 ### What mod organizer should i use?
->We recommend [Rimpy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
+>We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
 
 ---
 ### How do i back-up my saves?
@@ -72,7 +72,7 @@
 >**To access "AppData" search:** %appdata%
 
 ---
-### Can i just auto sort my mods with Rimpy?
+### Can i just auto sort my mods with RimPy?
 > **!!!DO NOT RELY ON AUTO SORTING!!!**
 >
 > **FOLLOW [THIS GUIDE](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
