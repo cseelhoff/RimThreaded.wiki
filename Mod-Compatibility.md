@@ -30,7 +30,6 @@
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
-* []()
 
 ### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
@@ -175,6 +174,7 @@
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 * []()
 #### S
+* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=save)
 #### T
 * []()
