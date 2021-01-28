@@ -3,7 +3,9 @@
 # Info
  
 ## Always read the workshop pages of the mods you use!
-Some mods need to be loaded in a very specific order! Read the workshop description before adding a new mod!
+Some mods need to be loaded in a very specific order! Read the workshop description before adding a new mod!   
+Do not use multiple mods that do the same thing! (EPOE / RBSE)  
+Make sure to read [Mod Compatibility]() for mods that don't work with RimThreaded!
 
 **See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
 
