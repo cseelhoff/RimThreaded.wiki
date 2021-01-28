@@ -1,4 +1,15 @@
 ---
+### What does this do?
+
+> This mod greatly increases performance by multi threading the game.
+
+---
+### Does this even work?
+
+> Yes.    
+> RimThreaded has come a long way, But there is still a lot of work to do!
+
+---
 ### Where in my mod list do i put RimThreaded?
 
 > At the very bottom of the list.
