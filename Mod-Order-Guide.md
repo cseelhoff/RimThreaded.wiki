@@ -8,6 +8,11 @@ Make sure to **see [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/
 
 **See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
 
+## Rimpy
+We recommend [Rimpy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158) for managing your mod list.   
+[Here](https://imgur.com/gallery/7VbsUEi) is a visual tutorial on how to install and use it.  
+Rimpy has an auto sorting feature, But you must not trust it to order everything correctly.   
+
 ---
 
 ## 1. Pre Core Mods
