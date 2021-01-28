@@ -1,7 +1,7 @@
 ### Table of Contents
-[Confirmed Compatible Mods](#CCompatible)  
-[Confirmed Incompatible Mods](#CIncompatible)  
-[Incompatible Mods](#Incompatible)  
+* [Confirmed Compatible Mods](#CCompatible)  
+* [Confirmed Incompatible Mods](#CIncompatible)  
+* [Incompatible Mods](#Incompatible) 
 
 ---
 
