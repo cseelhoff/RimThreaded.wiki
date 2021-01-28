@@ -69,3 +69,23 @@
 > Place Rimthreaded at the bottom of the list.
 
 ---
+### How many threads should i use?
+> Set the amount of threads according to this:
+>
+>
+> | CPU Cores | Logical Processors |Recommended RT Setting |  
+> |---|---|---|
+> | 1 | 1 | Do Not Use RT! |
+> | 1 | 2 | 2 |
+> | 2 | 2 | 2 |
+> | 2 | 4 | 4 |
+> | 4 | 4 | 4 |
+> | 4 | 8 | 8 |
+> | 8 | 8 | 8 |
+
+---
+### What delay should i put on the thread timeout?
+> We recommend 6000 ms.  
+> If you have issues, Try increasing it.
+
+---
