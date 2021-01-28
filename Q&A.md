@@ -89,3 +89,7 @@
 > If you have issues, Try increasing it.
 
 ---
+### How do i find out how many cores my PC has?
+> Read [This.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
+
+---
