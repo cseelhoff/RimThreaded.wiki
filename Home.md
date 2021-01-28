@@ -5,14 +5,15 @@
 ### Pages
 
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
+* [Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide)
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 * [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
 
 ### Useful Links
-* [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+* [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
-* [Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+* [Recommended Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 
 **This wiki is still under construction!**
