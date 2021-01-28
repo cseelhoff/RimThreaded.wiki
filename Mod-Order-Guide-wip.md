@@ -1,7 +1,232 @@
 # Mod Order Guide wip
 
-## Core Stuff
+---
+
+## 1. Pre Core Mods
 1. Harmony
+1. BetterLoading
+1. ModCheck (Continued)
+1. RIMMSAssemble
+
+## 2. Core Stuff
 1. Core
 1. Royalty
+
+## 3. Libraries
 1. HugsLib
+1. JecsTools
+1. Humanoid Alien Races 2.0
+1. ToolBox
+1. Vanilla Expanded Framework
+
+## 4. Special
+1. GiddyUp
+1. GiddyUp Addons
+
+## 5. Map Gen
+1. Map Reroll
+1. Better Map Sizes
+1. [1.1][1.0] RimCities - Citadel Update
+1. Real Ruins
+
+## 6. Faction Mods (No New Items)
+
+## 7. Mods That Add Traits
+1. [KV] More Trait Slots - 1.0
+1. [KV] Consolidated Traits – 1.1
+1. Vanilla Traits Expanded
+1. Backstories+
+
+## 8. Androids And Other Humanoid Robot Mods
+1. Androids
+1. Androids Expanded
+1. [1.0] Android tiers
+1. Android Tiers Unfeeling Patch
+1. Misc. Robots
+1. Misc. Craftable Robots Retexture
+
+## 9. Medical Mods That Add New Medical Bills
+1. [SYR] Scar Removal
+1. Death Rattle Continued [1.2]
+1. Questionable Ethics Enhanced
+1. Life Support Continued [1.1][1.2]
+1. EPOE
+1. RBSE
+1. A Dog Said... Animal Prosthetics
+1. Medical System Expansion 2
+
+## 10. Special
+1. Psychology
+1. Hospitality
+1. Prison Labor
+1. Dubs Bad Hygiene
+1. Simple sidearms
+
+## 11. Pawn AI
+1. Brrr and Phew (Continued)
+1. Avoid Friendly Fire
+1. Use Bedrolls
+1. Smart Medicine
+1. Meals On Wheels
+1. Replace Stuff
+1. Share The Load
+1. Build From Inventory
+1. Smarter Construction
+1. Jobs of Opportunity
+1. Billy's Improved Caravan Formation (Continued)
+1. Common Sense
+1. Ugh You Got Me
+1. SF Priority Treatment 1.1
+1. Dubs Break Mod
+1. Snap Out!
+1. SF Grim Reality
+1. Suppression
+1. Use Minified Buildings
+1. RunAndGun
+1. Search and Destroy
+1. Guards For Me
+1. [KV] Path Avoid – 1.0
+
+## 12. Game Behaviour
+1. Achtung!
+1. Camera+
+1. Ignite Everything
+1. Where's My Bed?
+1. Defensive Positions
+1. [SYR] Set Up Camp
+1. Dress Patients
+1. Auto-Cut Blight 
+1. [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings – 1.0
+1. Selectable Sculpture Graphic[1.0]
+1. QualityBuilder
+1. Conduit Deconstruct
+1. 4M Mehni's Misc Modifications [1.2]
+1. Locks
+1. P-Music
+1. Music on the Rim 
+1. [KV] Don't stop the music – 1.1
+1. FrameRateControl
+1. Prepare For Combat
+1. [KV] Adjustable Trade Ships – 1.0
+1. [KV] Show Hair With Hats or Hide All Hats – 1.0
+1. Vanilla Events Expanded
+1. Nurse Job
+1. Fluffy Breakdowns
+1. Relations Tab
+1. ResearchPal – Forked
+1. Animal Tab
+1. Work Tab
+1. Pharmacist
+1. Drug Response (Continued)
+1. Blueprints
+1. More Planning
+1. Allow Tool
+1. Architect Icons
+1. Optional Icons for Architect Icons
+1. Power Indicators
+
+## 13.Texture Mods
+1. Snowy Trees
+1. Bionic icons 
+1. More Sculpture
+1. World Map Beautification Project
+1. Better Roads
+1. Better Vanilla Masking
+1. High quality textures
+1. No Debris 1.1/1.2
+
+## 14. UI Mods
+1. Recipe icons
+1. Interaction Bubbles
+1. RenameColony
+1. Heat Map
+1. TD Enhancement Pack
+1. CM Color Coded Mood Bar [1.1]
+1. Pawn Badge Fan Fork
+1. Pawn Badge - (MISC) Job Icons
+1. Show Draftees Weapon
+1. Weared Armor Info
+1. Compact Hediffs
+1. Sandy's RPG Style Inventory [1.2]
+1. Better Message Placement (Continued)
+1. Fixable Mood Debuffs Alert
+1. Power Alerts
+1. Food Alert (Continued)
+1. Rimworld Search Agency (Continued)
+
+## 15. Patches
+1. De-generalize Work
+1. Drug Policy Fix (Continued)
+1. Immunities Reset (Continued)
+1. Grazing Lands
+1. No Random Relations
+1. Reworked Temperature Extreme Events [1.0]
+1. Tech Advancing
+1. Skilled Stonecutting
+1. NoJobAuthors
+1. Less Arbitrary Surgery (Continued)
+1. D9 Framework
+1. MinifyEverything
+1. ETRT: Room Size Tweaks
+1. Mortar Accuracy
+1. Exotic's Better Crashed Ship Parts
+1. [FSF] Rain Washes Away Filth
+1. Loading In Progress
+1. [WD] Partially-Passable Wind Turbines
+1. Thick Armor
+
+## 16. Item / Building Mods
+1. Rimatomics
+1. Rimefeller
+1. Dub's Paint Shop
+1. Empire
+1. Save Our Ship 2 
+1. RT Fuse
+1. RT Power Switch
+1. RT Solar Flare Shield
+1. Vanilla RT Solar Flare Shield Retexture
+1. Power Logic
+1. Power++
+1. Expanded Roofing
+1. Signs and Memorials (Continued)
+1. Floored - Yellow and Striped Tiles Only [1.0]
+1. Trade Ships Drop Spot
+1. [KV] Trading Spot – 1.1
+1. [KV] RimFridge – 1.0
+1. LWM's Deep Storage
+1. Pick Up And Haul (Continued)
+1. Stockpile Stack Limit (Continued)
+1. Architect Expanded – Fences
+1. More Linkables 
+1. Vanilla Furniture Expanded
+1. Vanilla Furniture Expanded - Medical Module
+1. Vanilla Furniture Expanded – Security
+1. [XND] Tiny Tweaks (Continued)
+1. Vanilla Fishing Expanded
+1. Vanilla Books Expanded
+1. Parallel Power Grid (Parallel Conduits)
+1. Subsurface Conduit
+1. Wall Light
+1. Quarry 1.1
+1. Project RimFactory Lite
+1. Weapon Tech 1.1
+1. Field Medic [1.0]
+1. Vanilla Apparel Expanded
+1. Vanilla Plants Expanded
+1. VPE - No Tilled Soil
+
+## 17. Animal Mods
+1. Vanilla Animals Expanded —  Boreal Forest
+1. Better Infestations 1.0
+
+## 18. Bottom
+1. Children, school and learning
+1. Vanilla Textures Expanded
+1. Bradson's Main Button Icons for Vanilla Textures Expanded
+1. RimJobWorld
+1. 99 Percent
+1. OgreStack
+1. What's That Mod
+1. RimThreaded [1.2]
+
+---
