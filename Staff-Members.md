@@ -19,7 +19,7 @@
 |Mike. #9317|||Acolyte|
 |P4ladin_ #0270|||Acolyte|
 |-|-|-|-|-|-|
-||||Yeoman|
+|ActuallyRakaesa #1449|||Yeoman|
 |-|-|-|-|-|-|
 |callikillme #8744|bababooeyy||Freeholder|
 |-|-|-|-|-|-|
