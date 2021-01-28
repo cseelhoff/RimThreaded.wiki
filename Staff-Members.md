@@ -20,7 +20,8 @@
 |P4ladin_ #0270|||Acolyte|
 |-|-|-|-|-|-|
 |ActuallyRakaesa #1449|||Yeoman|
+|callikillme #8744|bababooeyy||Yeoman|Tester|
 |-|-|-|-|-|-|
-|callikillme #8744|bababooeyy||Freeholder|
+||||Freeholder|
 |-|-|-|-|-|-|
 ||||Colonist|
