@@ -139,11 +139,11 @@
 #### B
 * []()
 #### C
-* []()
+* [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
 #### D
 * []()
 #### E
-* []()
+* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
 #### F
 * []()
 #### G
@@ -158,7 +158,7 @@
 #### K
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
 #### L
-* []()
+* [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
 #### M
 * []()
 #### N
