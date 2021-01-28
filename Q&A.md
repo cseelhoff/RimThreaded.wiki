@@ -3,7 +3,14 @@
 
 > At the very bottom of the list.
 >
+> [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
+---
+### How do i order my mods?
+
 > [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
+>
+> And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
+
 ---
 ### How do i make a bug report?
 
@@ -60,3 +67,5 @@
 > **FOLLOW [THIS GUIDE](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
 >
 > Place Rimthreaded at the bottom of the list.
+
+---
