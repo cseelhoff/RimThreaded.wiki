@@ -1,4 +1,6 @@
-# Mod Order Guide wip
+---
+
+**See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
 
 ---
 
