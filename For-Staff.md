@@ -9,7 +9,7 @@
 
 ### Useful Links For Staff
 
-* [Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+* [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
 ---
 
