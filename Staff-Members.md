@@ -11,9 +11,9 @@
 |-|-|-|-|-|-|
 |ZerosAesyr #3090|pastorismylord||Knight (Moderator)|Tester|
 |Deathawaits4 #9569|||Knight (Moderator)||
+|Pandemic2020 #5501|Pandemic223||Knight (Moderator)|Tester|Wiki|
+|Niilo007 / nikos #5469|Niilo007|nikos|Knight (Moderator)|Wiki|
 |-|-|-|-|-|-|
-|Pandemic2020 #5501|Pandemic223||Acolyte|Tester|Wiki|
-|Niilo007 / nikos #5469|Niilo007|nikos|Acolyte|Wiki|
 |kertiek #7461|kertiek||Acolyte|Tester|
 |Cloudy #6041|||Acolyte|
 |Mike. #9317|||Acolyte|
