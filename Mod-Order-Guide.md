@@ -53,8 +53,6 @@ RimPy has an auto sorting feature, But you must not trust it to order everything
 ## 8. Androids And Other Humanoid Robot Mods
 1. Androids
 1. Androids Expanded
-1. [1.0] Android tiers
-1. Android Tiers Unfeeling Patch
 1. Misc. Robots
 1. Misc. Craftable Robots Retexture
 
@@ -63,7 +61,7 @@ RimPy has an auto sorting feature, But you must not trust it to order everything
 1. Death Rattle Continued [1.2]
 1. Questionable Ethics Enhanced
 1. Life Support Continued [1.1][1.2]
-1. EPOE
+1. EPOE Forked
 1. RBSE
 1. A Dog Said... Animal Prosthetics
 1. Medical System Expansion 2
