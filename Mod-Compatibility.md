@@ -174,7 +174,7 @@
 # Confirmed Incompatible <a name="CIncompatible"/>
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
-* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official)
+* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
@@ -223,7 +223,6 @@
 #### O
 
 #### P
-* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
 #### Q
 
@@ -232,7 +231,7 @@
 #### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 #### T
-* [TD Enhancement Pack]()
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
 #### U
 
 #### V
