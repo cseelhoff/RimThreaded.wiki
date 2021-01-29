@@ -174,11 +174,16 @@
 # Confirmed Incompatible <a name="CIncompatible"/>
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
+* [Jecs Tools Official]
+* [Multiplayer]
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
+* [Time Control]
 
 ### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
+* [Psychology]
 * [Smart Medicine]()
+* [Save our Ship 2]
 
 ### Doesn't Work
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
@@ -228,7 +233,7 @@
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=save)
 #### T
-* []()
+* [TD Enhancement Pack]()
 #### U
 * []()
 #### V
