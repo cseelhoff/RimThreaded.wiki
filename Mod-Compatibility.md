@@ -9,7 +9,7 @@
 * Mods that add new items are generally safe to use with RimThreaded.
 * Mods that change the behavior of path finding or jobs are generally not safe to use with RimThreaded.
 
-* ** If a mod is not listed as incompatible, Assume that it is compatible until proven otherwise. ** 
+ **If a mod is not listed as incompatible, Assume that it is compatible until proven otherwise.**
 
 ---
 
