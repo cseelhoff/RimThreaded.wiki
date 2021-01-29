@@ -14,34 +14,36 @@
 # Confirmed Compatible <a name="CCompatible"/>
 * [BetterLoading](https://steamcommunity.com/sharedfiles/filedetails/?id=1999454301&searchtext=loading)
 * [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
-* [HugsLib]()
-* [Mod Manager]()
-* [Better ModMismatch Window]()
-* [Vanilla Expanded Framework]()
+* [HugsLib](https://steamcommunity.com/sharedfiles/filedetails/?id=818773962&searchtext=HugsLib)
+* [Mod Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1507748539&searchtext=Mod+Manager)
+* [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972&searchtext=Better+ModMismatch+Window)
+* [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013&searchtext=Vanilla+Expanded+Framework)
 * [RunAndGun](https://steamcommunity.com/sharedfiles/filedetails/?id=1204108550&searchtext=run)
 * [Thick Armor](https://steamcommunity.com/sharedfiles/filedetails/?id=1321600671&searchtext=armor)
-* [[KV] More Trait Slots - 1.0]()
-* [[KV] Consolidated Traits – 1.1]()
+* [[KV] More Trait Slots - 1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=1508292711&searchtext=%5BKV%5D+More+Trait+Slots)
+* [[KV] Consolidated Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=1507384362&searchtext=Consolidated+Traits)
 * [Brrr and Phew (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195938471&searchtext=brrr)
 * [99 Percent](https://steamcommunity.com/sharedfiles/filedetails/?id=1267149586&searchtext=99)
 * [Less Arbitrary Surgery (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2018250654&searchtext=less)
 * [SF Grim Reality](https://steamcommunity.com/sharedfiles/filedetails/?id=1543063349&searchtext=grim)
-* [NoJobAuthors]()
+* [NoJobAuthors](https://steamcommunity.com/sharedfiles/filedetails/?id=2009825774&searchtext=NoJobAuthors)
+* [Medical System Expansion 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2056706586&searchtext=medical+2)
+* [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077&searchtext=harmony)
+* [[KV] RimFridge](https://steamcommunity.com/sharedfiles/filedetails/?id=1180721235&searchtext=rimfridge)  
+* []()
+* []()
+* []()
+* []()
+* []()          
+   
+      
 
-        <li>brrainz.harmony</li>
-        <li>me.samboycoding.betterloading</li>
-        <li>unlimitedhugs.hugslib</li>
-        <li>oskarpotocki.vanillafactionsexpanded.core</li>
         <li>regrowth.botr.core</li>
         <li>shakeyourbunny.betterreportprobablymissingattributes</li>
-        <li>madeline.modmismatchformatter</li>
         <li>arandomkiwi.rimsaves</li>
         <li>com.yayo.combat3</li>
         <li>mlie.suprememelee</li>
-        <li>roolo.runandgun</li>
-        <li>uuugggg.thickarmor</li>
         <li>dubwise.dubsbadhygiene</li>
-        <li>moretraitslots.kv.rw</li>
         <li>alias.degeneralizework</li>
         <li>vat.epoeforked</li>
         <li>vat.epoeforkedroyalty</li>
@@ -67,7 +69,6 @@
         <li>mlie.dismisstrader</li>
         <li>notfood.infused</li>
         <li>notfood.mendandrecycle</li>
-        <li>rimfridge.kv.rw</li>
         <li>krafs.levelup</li>
         <li>navyseal5.moreharvestdesignators</li>
         <li>mehni.numbers</li>
