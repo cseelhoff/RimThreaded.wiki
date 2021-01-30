@@ -6,12 +6,12 @@
 ---
 
 # General Compatibility
-* Mods that add new items are generally safe to use with RimThreaded.
+
 * Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
 * Mods that add new items are generally safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.
 
- **If a mod is not listed as incompatible, Assume that it is compatible until proven otherwise.**
+ **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**
 
 ---
 
