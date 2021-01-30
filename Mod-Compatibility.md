@@ -176,16 +176,15 @@
 # Confirmed Incompatible <a name="CIncompatible"/>
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
+* [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
-* [TerrainmovementKit] (https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
 
 ### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
-* [Smart Medicine]()
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
 
 ### Doesn't Work
@@ -206,7 +205,7 @@
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
 #### F
-
+* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769&searchtext=field)
 #### G
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467&searchtext=grab)
 #### H
@@ -233,6 +232,7 @@
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 #### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
+* [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
 #### U
