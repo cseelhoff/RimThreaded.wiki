@@ -24,6 +24,6 @@
 |ActuallyRakaesa #1449  |                 |               |Yeoman|
 |callikillme #8744      |bababooeyy       |               |Yeoman|Tester|
 |-|-|-|-|-|-|
-|                       |                 |               |Freeholder|
+|Paccy Mad PacMan #1022 |                 |               |Freeholder|
 |-|-|-|-|-|-|
 |                       |                 |               |Colonist|
