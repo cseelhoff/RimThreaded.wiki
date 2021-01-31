@@ -14,6 +14,12 @@
 ### Useful Links
 * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
-* [Recommended Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+* [Recommended Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
+  
+### Videos About RimThreaded
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/EWudgTJksMU/0.jpg)](http://www.youtube.com/watch?v=EWudgTJksMU "Video Title")
+
+---
 
 **This wiki is still under construction!**
