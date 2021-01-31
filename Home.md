@@ -18,7 +18,7 @@
   
 ### Videos About RimThreaded
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/EWudgTJksMU/0.jpg)](http://www.youtube.com/watch?v=EWudgTJksMU "Rimthreaded! Multi-threaded Rimworld")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/RpJzVX9hqJ8/0.jpg)](https://www.youtube.com/watch?v=RpJzVX9hqJ8 "Rimthreaded Showcase")
 
 ---
 
