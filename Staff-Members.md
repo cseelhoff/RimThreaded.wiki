@@ -13,6 +13,7 @@
 |Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester|Wiki|
 |ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester|
 |Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki|
+|BAR321 #1120           |                 |               |Knight (Moderator)|
 |-|-|-|-|-|-|
 |kertiek #7461          |kertiek          |               |Acolyte|Tester|
 |Judd #0288             |                 |               |Acolyte|Tester|
