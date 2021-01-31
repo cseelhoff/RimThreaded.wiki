@@ -13,13 +13,13 @@
 |Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester|Wiki|
 |ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester|
 |Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki|
-|Deathawaits4 #9569     |                 |               |Knight (Moderator)||
 |-|-|-|-|-|-|
 |kertiek #7461          |kertiek          |               |Acolyte|Tester|
 |Judd #0288             |                 |               |Acolyte|Tester|
 |Cloudy #6041           |                 |               |Acolyte|
 |Mike. #9317            |                 |               |Acolyte|
 |P4ladin_ #0270         |                 |               |Acolyte|
+|Deathawaits4 #9569     |                 |               |Acolyte|
 |-|-|-|-|-|-|
 |ActuallyRakaesa #1449  |                 |               |Yeoman|
 |callikillme #8744      |bababooeyy       |               |Yeoman|Tester|
