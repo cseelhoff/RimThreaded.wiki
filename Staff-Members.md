@@ -25,5 +25,6 @@
 |callikillme #8744      |bababooeyy       |               |Yeoman|Tester|
 |-|-|-|-|-|-|
 |Paccy Mad PacMan #1022 |                 |               |Freeholder|
+|Metatron #1183         |                 |               |Freeholder|
 |-|-|-|-|-|-|
 |                       |                 |               |Colonist|
