@@ -2,16 +2,19 @@
 
 # Info
  
-Some mods need to be loaded in a very specific order! **Read the workshop descriptions of the mods you are adding!**  
-Do not use multiple mods that do the same thing! (EPOE / RBSE)  
-Make sure to **see [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)** for mods that don't work with RimThreaded!
-
-**See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**
+* Some mods need to be loaded in a very specific order! **Read the workshop descriptions of the mods you are adding!**  
+* Do not use multiple mods that do the same thing! (EPOE / RBSE)  
+* Make sure to **see [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)** for mods that don't work with RimThreaded!
+* **See [This](https://rwom.fandom.com/wiki/Mod_Order_Guide) Guide, For More Details.**     
 
 ## RimPy
-We recommend [RimPy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158) for managing your mod list.   
-[Here](https://imgur.com/gallery/7VbsUEi) is a visual tutorial on how to install and use it.  
-RimPy has an auto sorting feature, But you must not trust it to order everything correctly.   
+* We recommend [RimPy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158) for managing your mod list.   
+* [Here](https://imgur.com/gallery/7VbsUEi) is a visual tutorial on how to install and use it.  
+* RimPy has an auto sorting feature, But you must not trust it to order everything correctly.   
+
+## Flowchart
+
+![Mod Order Flow Chart](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/FlowChart1.JPG)    
 
 ---
 
