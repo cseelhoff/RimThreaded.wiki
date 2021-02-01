@@ -227,6 +227,7 @@
 
 #### P
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
+* [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700&searchtext=factory)
 #### Q
 
 #### R
