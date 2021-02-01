@@ -197,6 +197,7 @@
 #### *Community tested (Your Mileage May Vary)
 #### A
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha)
+* [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
 #### B
 
 #### C
