@@ -1,4 +1,24 @@
 ---
+### What logs should my bug report include?
+
+> * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log)
+> * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/_edit#where-are-the-error-logs)
+> * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/_edit#where-are-the-error-logs)
+> * Steps to reproduce the issue. (If possible)
+> * Save file with the issue. (If possible)
+
+---
+### Where are the error logs?
+
+>**You can find "error.log" here:**
+>AppData\Local\Temp\Ludeon Studios\RimWorld by Ludeon Studios\Crashes\Crash_20XX-XX-XX_XXXXXXXXX\error.log
+>
+>**You can find "Player.log" here:**
+>AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
+>
+>**To access "AppData" search:** %appdata%
+
+---
 ### What does this do?
 
 > This mod greatly increases performance by multi threading the game.
@@ -49,17 +69,7 @@
 >6. Load save.
 
 ---
-### Where are the error logs?
 
->**You can find "error.log" here:**
->AppData\Local\Temp\Ludeon Studios\RimWorld by Ludeon Studios\Crashes\Crash_20XX-XX-XX_XXXXXXXXX\error.log
->
->**You can find "Player.log" here:**
->AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
->
->**To access "AppData" search:** %appdata%
-
----
 ### What mod organizer should i use?
 >We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
 
