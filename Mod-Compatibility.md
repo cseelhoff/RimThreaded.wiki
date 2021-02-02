@@ -213,6 +213,10 @@
 #### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
+  > [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
+  > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
+  > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
+  > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
   > [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
