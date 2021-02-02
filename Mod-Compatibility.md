@@ -192,6 +192,11 @@
 ### Doesn't Work
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
 
+### Has Overlapping Features With RimThreaded
+* [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
+* [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
+* [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
+
 ---
 
 # Incompatible* <a name="Incompatible"/>
