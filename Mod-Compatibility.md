@@ -245,6 +245,8 @@
 #### P
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700&searchtext=factory)
+* [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505)
+  > [#433](https://github.com/cseelhoff/RimThreaded/issues/433)
 #### Q
 
 #### R
