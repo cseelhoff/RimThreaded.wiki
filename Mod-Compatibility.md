@@ -177,6 +177,7 @@
 # Confirmed Incompatible <a name="CIncompatible"/>
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
+  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
@@ -215,7 +216,9 @@
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
   > [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
-
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs) **(Works with some minor issues.)** 
+  > [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
+  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)
@@ -249,6 +252,7 @@
 #### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
+  > [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
