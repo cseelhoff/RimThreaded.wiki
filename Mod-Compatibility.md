@@ -264,6 +264,7 @@
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
   > [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609&searchtext=Search+and+Destroy)
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386&searchtext=turn+it)
