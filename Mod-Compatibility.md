@@ -189,6 +189,7 @@
   > [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
+  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 
 ### Doesn't Work
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
