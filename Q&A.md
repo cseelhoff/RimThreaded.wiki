@@ -2,8 +2,8 @@
 ### What logs should my bug report include?
 
 > * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log)
-> * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/_edit#where-are-the-error-logs)
-> * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/_edit#where-are-the-error-logs)
+> * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
+> * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * Steps to reproduce the issue. (If possible)
 > * Save file with the issue. (If possible)
 
