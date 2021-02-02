@@ -7,6 +7,7 @@
 
 # General Compatibility
 
+* Mods that add new sounds are incompatible. (Mods that just add new songs are most likely fine.)
 * Mods that add lasers are currently not supported.
 * Mods that play music or additional sounds may cause issues.
 * Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
