@@ -264,6 +264,8 @@
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
+* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386&searchtext=turn+it)
+* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259&searchtext=turn+it)
 #### U
 
 #### V
