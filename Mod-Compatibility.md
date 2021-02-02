@@ -18,7 +18,7 @@
 
 # Confirmed Compatible <a name="CCompatible"/>
 
-## Mods In The Community Modpack
+## Mods In The [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
 
         <li>brrainz.harmony</li>
         <li>me.samboycoding.betterloading</li>
