@@ -183,7 +183,7 @@
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
-  > [252](https://github.com/cseelhoff/RimThreaded/issues/252)
+  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
 
 ### Breaks Core Game Mechanics
