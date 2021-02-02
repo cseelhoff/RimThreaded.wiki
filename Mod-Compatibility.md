@@ -208,6 +208,7 @@
 
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
+* [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)
 #### F
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769&searchtext=field)
 #### G
