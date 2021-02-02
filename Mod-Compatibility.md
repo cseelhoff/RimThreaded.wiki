@@ -185,6 +185,7 @@
 
 ### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
+  > Issue [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
 
@@ -204,7 +205,8 @@
 #### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
-* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)
+* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
+  > Issue [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
 
 #### E
@@ -249,6 +251,7 @@
 
 #### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869&searchtext=hack)
+  > Issue [#425](https://github.com/cseelhoff/RimThreaded/issues/425)
 #### X
 
 #### Y
