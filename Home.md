@@ -7,7 +7,7 @@
 * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
 * [Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide)
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
-* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
+* [Known Issues](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
 
