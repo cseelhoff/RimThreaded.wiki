@@ -2,7 +2,7 @@
 
 ### Useful Pages For Staff
 
-* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
+* [Known Issues](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
