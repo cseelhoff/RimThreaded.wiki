@@ -24,7 +24,7 @@
 
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 
-* [Known Issues](https://github.com/cseelhoff/RimThreaded/issues)
+* [Known Issues](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
 
 * The [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
 
@@ -33,6 +33,8 @@
 **Address the problems in your mod list before asking for help or submitting errors & bug reports!**
 
 * You can submit a bug report [here](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+
+* If your submitted issue gets closed and the bug is still happening you can re open the issue.
 ```
 #### For Discord
 ```
