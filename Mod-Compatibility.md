@@ -26,21 +26,21 @@
 # Confirmed Incompatible <a name="CIncompatible"/> 
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
-  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
-  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
-  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
+  > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
 
 ### Breaks Core Game Mechanics
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
-  > [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
+  > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
-  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
+  > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 
 ### Doesn't Work
 * []()
@@ -55,25 +55,29 @@
 # Incompatible* <a name="Incompatible"/>    
 #### *Community tested (Your Mileage May Vary)
 #### A
-* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha)
+* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
+  > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408&searchtext=awesome)
-  > [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
+  > Tracked Issues: [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
   > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)
 #### B
-
+* [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
+  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
+  > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 #### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
-  > [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
+  > Tracked Issues: [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
-  > [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
+  > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs) **(Works with some minor issues.)** 
-  > [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
+  > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
@@ -87,7 +91,7 @@
 #### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
 #### J
-
+* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 #### K
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
 #### L
@@ -95,41 +99,51 @@
 #### M
 
 #### N
-
+* [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
 #### O
 
 #### P
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700&searchtext=factory)
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505)
-  > [#433](https://github.com/cseelhoff/RimThreaded/issues/433)
+  > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)
+* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
 #### Q
 
 #### R
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
+* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
+  > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 #### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
-  > [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
+  > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
 * [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609&searchtext=Search+and+Destroy)
+* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
+  > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
+* [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack)
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386&searchtext=turn+it)
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259&searchtext=turn+it)
+* [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
+  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
+* [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
 #### U
 
 #### V
 
 #### W
-* [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869&searchtext=hack)
-  > [#425](https://github.com/cseelhoff/RimThreaded/issues/425)
+* [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869&searchtext=hack)   
+  > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)
 #### X
 
 #### Y
 
 #### Z
-
+* [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
 ---
 
 # Previously Incompatible <a name="PIncompatible"/>
