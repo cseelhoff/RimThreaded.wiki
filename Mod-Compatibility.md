@@ -136,6 +136,6 @@
 
 # Previously Incompatible <a name="PIncompatible"/>
 
-* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression) **(Works in RimThreaded 1.3.0)**
+* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression) **(Works with RimThreaded 1.3.0)**
 
 ---
