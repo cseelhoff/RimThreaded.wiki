@@ -18,9 +18,9 @@
 
 #### For GitHub
 ```
-**Please see:**
-
 ---
+
+**Please see:**
 
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
 
