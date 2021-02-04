@@ -3,6 +3,7 @@
 * [Confirmed Compatible Mods](#CCompatible)  
 * [Confirmed Incompatible Mods](#CIncompatible)  
 * [Incompatible Mods](#Incompatible) 
+* [Previously Incompatible Mods](#PIncompatible) 
 
 ---
 
@@ -44,7 +45,7 @@
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 
 ### Doesn't Work
-* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
+* []()
 
 ### Has Overlapping Features With RimThreaded
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
@@ -131,5 +132,10 @@
 
 #### Z
 
+---
+
+# Previously Incompatible <a name="PIncompatible"/>
+
+* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression)
 
 ---
