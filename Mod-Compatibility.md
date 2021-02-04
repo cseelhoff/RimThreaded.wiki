@@ -1,3 +1,4 @@
+
 ### Table of Contents
 * [General Compatibility](#GCompatibility)  
 * [Confirmed Compatible Mods](#CCompatible)  
@@ -8,6 +9,7 @@
 ---
 # General Compatibility <a name="GCompatibility"/>
 
+* You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 * **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
 * Mods that add new sounds are incompatible. (Mods that just add new songs are most likely fine.)
 * Mods that add lasers are currently not supported.
