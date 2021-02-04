@@ -6,7 +6,6 @@
 * [Previously Incompatible Mods](#PIncompatible) 
 
 ---
-
 # General Compatibility <a name="GCompatibility"/>
 
 * **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
@@ -15,8 +14,7 @@
 * Mods that play music or add additional sounds may cause issues.
 * Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
 * Mods that add new items are generally safe to use with RimThreaded.
-* XML mods are always safe to use with RimThreaded.  
-
+* XML mods are always safe to use with RimThreaded.    
 ---
 
 # Confirmed Compatible <a name="CCompatible"/>
@@ -25,7 +23,7 @@
 
 ---
 
-# Confirmed Incompatible <a name="CIncompatible"/>
+# Confirmed Incompatible <a name="CIncompatible"/> 
 ### Causes Crash
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
@@ -54,7 +52,7 @@
 
 ---
 
-# Incompatible* <a name="Incompatible"/>
+# Incompatible* <a name="Incompatible"/>    
 #### *Community tested (Your Mileage May Vary)
 #### A
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha)
