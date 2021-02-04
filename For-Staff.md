@@ -20,6 +20,8 @@
 ```
 **Please see:**
 
+---
+
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
 
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
@@ -35,6 +37,8 @@
 * You can submit a bug report [here](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 
 * If your submitted issue gets closed and the bug is still happening you can re open the issue.
+
+---
 ```
 #### For Discord
 ```
