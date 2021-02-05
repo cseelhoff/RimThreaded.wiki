@@ -30,9 +30,9 @@
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
   > Additional testing is required.  
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
-  > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)  
-  > Currently working on compatibility. 
-  > Additional testing is required. 
+  > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
+  > Currently working on compatibility.  
+  > Additional testing is required.  
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408&searchtext=awesome)
   > Tracked Issues: [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
   > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)
@@ -43,15 +43,15 @@
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 #### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
-  > Reportedly ship parts fall thru the map. 
-  > Additional testing is required.  
+  > Reportedly ship parts fall thru the map.   
+  > Additional testing is required.   
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
   > Tracked Issues: [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)  
-  > Currently working on compatibility.  
-  > Additional testing is required.   
+  > Currently working on compatibility.   
+  > Additional testing is required.    
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
   > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
@@ -60,32 +60,32 @@
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
-  > Should be compatible now. 
-  > Additional testing is required.  
+  > Should be compatible now.  
+  > Additional testing is required.   
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)
-  > Reported to have issues with the road building feature. 
-  > Additional testing is required.  
+  > Reported to have issues with the road building feature.  
+  > Additional testing is required.   
 #### F
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769&searchtext=field)
-  > Additional testing is required. 
+  > Additional testing is required.   
 #### G
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467&searchtext=grab)
-  > Basically breaks everything.
-  > Additional testing is required.  
+  > Basically breaks everything.    
+  > Additional testing is required.   
 #### H
 
 #### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
-  > Causes many errors. 
-  > Additional testing is required.  
+  > Causes many errors.   
+  > Additional testing is required.   
 #### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 #### K
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
-  > Additional testing is required.  
+  > Additional testing is required.   
 #### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
-  > Additional testing is required. 
+  > Additional testing is required.  
 #### M
 
 #### N
