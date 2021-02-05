@@ -1,8 +1,7 @@
 
 ### Table of Contents
 * [General Compatibility](#GCompatibility)  
-* [Confirmed Compatible Mods](#CCompatible)  
-* [Confirmed Incompatible Mods](#CIncompatible)  
+* [Confirmed Compatible Mods](#CCompatible)    
 * [Incompatible Mods](#Incompatible) 
 * [Previously Incompatible Mods](#PIncompatible) 
 
@@ -20,35 +19,6 @@
 # Confirmed Compatible <a name="CCompatible"/>
 
 * Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
-
----
-
-# Confirmed Incompatible <a name="CIncompatible"/> 
-### Causes Crash
-* [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
-  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-* [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
-  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
-* [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
-* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
-  > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
-* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
-
-### Breaks Core Game Mechanics
-* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
-  > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
-* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
-* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
-  > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
-
-### Doesn't Work
-* []()
-
-### Has Overlapping Features With RimThreaded
-* [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
-* [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-* [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
 
 ---
 
