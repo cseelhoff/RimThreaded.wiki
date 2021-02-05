@@ -13,6 +13,24 @@
 * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
 * [dnSpy Guide For RT](https://drive.google.com/file/d/1spCPwnnrcUMkKpIo-SCPNwHocXyYOHAa/view)
 ---
+## Ideas
+
+### Videos
+
+#### Short Video For Tynan / Promo Video
+* Side by side comparison of vanilla vs RT
+* Real time TPS & FPS meters and average TPS & FPS stats etc...
+* Have CPU usage visible in the video
+* Heavily modded RT stability demo
+
+#### In Depth Promo Video
+* Side by side comparison of vanilla vs RT
+* Real time TPS & FPS meters and average TPS & FPS stats etc...
+* Have CPU usage visible in the video
+* Heavily modded RT stability demo
+* Some extreme RT vs vanilla comparisons
+* Showcasing popular mods working with RT
+---
 
 ### Copy Pasta Bowl
 
