@@ -23,7 +23,7 @@
 ---
 
 # Incompatible* <a name="Incompatible"/>    
-#### *Community tested (Your Mileage May Vary)
+#### *See the linked GitHub issues!
 #### A
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
