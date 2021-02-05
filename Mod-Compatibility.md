@@ -70,22 +70,21 @@
   > Additional testing is required.   
 #### G
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467&searchtext=grab)
-  > Basically breaks everything.    
-  > Additional testing is required.   
+  > Basically breaks everything.     
+  > Additional testing is required.    
 #### H
 
 #### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
-  > Causes many errors.   
-  > Additional testing is required.   
+  > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)   
 #### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 #### K
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
-  > Additional testing is required.   
+  > Additional testing is required.    
 #### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
-  > Additional testing is required.  
+  > Additional testing is required.   
 #### M
 
 #### N
@@ -106,8 +105,7 @@
 
 #### R
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
-  > Causes many errors. 
-  > Additional testing is required. 
+  > Tracked Issues: [#447](https://github.com/cseelhoff/RimThreaded/issues/447)  
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * RJW
