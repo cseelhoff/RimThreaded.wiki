@@ -85,6 +85,8 @@
 #### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
   > Additional testing is required.   
+* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304&searchtext=Lighter+Than+Fast)
+  > Additional testing is required.   
 #### M
 
 #### N
