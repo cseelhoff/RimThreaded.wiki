@@ -89,7 +89,7 @@
 
 #### N
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
-  > Included in RimThreaded. 
+  > Feature included in RimThreaded. 
 #### O
 
 #### P
@@ -118,14 +118,14 @@
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
   > Could cause saves to break.  
-  > Additional testing is required. 
 * [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609&searchtext=Search+and+Destroy)
   > Might cause HUD issues and crashes.  
   > Additional testing is required. 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
+  > Additional testing is required. 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-  > Included in RimThreaded. 
+  > Feature included in RimThreaded. 
 #### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack) **(Works if skill gain arrows are disabled!)**
   > Additional testing is required.  
@@ -138,7 +138,7 @@
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
   > Additional testing is required. 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
-  > Included in RimThreaded. 
+  > Feature included in RimThreaded. 
 #### U
 
 #### V
