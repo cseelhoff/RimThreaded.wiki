@@ -58,6 +58,7 @@
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)
+  > Currently working on compatibility, additional testing required
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408&searchtext=awesome)
   > Tracked Issues: [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
   > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)
@@ -73,14 +74,16 @@
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)
+  > Currently working on compatibility, additional testing required
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
   > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 #### D
-* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs) **(Works with some minor issues.)** 
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs) **(Works with 1 minor issue, doors will not reamin open.)** 
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)
 #### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
+  > Should be compatible now, additional testing required
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)
 #### F
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769&searchtext=field)
