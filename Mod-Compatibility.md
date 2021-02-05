@@ -11,9 +11,7 @@
 
 * You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 * **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
-* Mods that add new sounds are incompatible. (Mods that just add new songs are most likely fine.)
 * Mods that add lasers are currently not supported.
-* Mods that play music or add additional sounds may cause issues.
 * Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
 * Mods that add new items are generally safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.    
