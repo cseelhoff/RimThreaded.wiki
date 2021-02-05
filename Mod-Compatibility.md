@@ -116,6 +116,8 @@
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
+* RJW
+  > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
 #### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
