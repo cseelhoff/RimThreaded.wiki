@@ -80,7 +80,7 @@
 #### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
 #### K
-* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path)
+* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path) **(Seems to work.)**
   > Additional testing is required.    
 #### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
