@@ -148,6 +148,8 @@
 
 #### Z
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
+* [Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710&searchtext=zombie)
+  > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)
 ---
 
 # Previously Incompatible <a name="PIncompatible"/>
