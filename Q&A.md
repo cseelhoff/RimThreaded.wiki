@@ -1,13 +1,52 @@
----
+----------------------------------------
+
+### Where in my mod list do i put RimThreaded?
+
+> At the very bottom of the list.
+>
+> [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
+
+----------------------------------------
+
+### Where can i find a mod list with compatible mods?
+
+> There is a RimThreaded [community modpack](https://discord.com/channels/754090371654483999/786246936826478622) on our discord.
+>
+> You can also find it [Here.](https://github.com/pastorismylord/Community-Modpack)
+
+----------------------------------------
+
+### What does this do?
+
+> This mod greatly increases performance by multi threading the game.
+
+----------------------------------------
+
+### Does this even work?
+
+> Yes.    
+> RimThreaded has come a long way, But there is still a lot of work to do!
+
+----------------------------------------
+
+### How do i make a bug report?
+
+> You can make a bug report [here.](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+>
+> Please read [this](https://discord.com/channels/754090371654483999/754296368914366546) first.
+
+----------------------------------------
+
 ### What logs should my bug report include?
 
 > * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log)
 > * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
-> * Steps to reproduce the issue. (If possible)
-> * Save file with the issue. (If possible)
+> * Steps to reproduce the issue. (If possible.)
+> * Save file with the issue. (If possible.)
 
----
+----------------------------------------
+
 ### Where are the error logs?
 
 >**You can find "error.log" here:**
@@ -18,45 +57,35 @@
 >
 >**To access "AppData" search:** %appdata%
 
----
-### What does this do?
+----------------------------------------
 
-> This mod greatly increases performance by multi threading the game.
-
----
-### Does this even work?
-
-> Yes.    
-> RimThreaded has come a long way, But there is still a lot of work to do!
-
----
-### Where in my mod list do i put RimThreaded?
-
-> At the very bottom of the list.
->
-> [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
----
 ### How do i order my mods?
 
 > [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
 >
 > And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
 
----
-### How do i make a bug report?
+----------------------------------------
 
-> You can make a bug report [here.](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+### What mod organizer should i use?
+>We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
+
+----------------------------------------
+
+### Can i just auto sort my mods?
+> **DO NOT RELY ON AUTO SORTING!**
 >
-> Please read [this](https://discord.com/channels/754090371654483999/754296368914366546) first.
-
----
-### Where can i find a mod list with compatible mods?
-
-> There is a RimThreaded [community modpack](https://discord.com/channels/754090371654483999/786246936826478622) on our discord.
+> **FOLLOW [THIS GUIDE!](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
 >
-> You can also find it [Here.](https://github.com/pastorismylord/Community-Modpack)
+> Place RimThreaded at the bottom of the list!
 
----
+----------------------------------------
+
+### Where is the local mods folder?
+> SteamLibrary\steamapps\common\RimWorld\Mods
+
+----------------------------------------
+
 ### My save is broken, What do i do?
 
 >Do these steps in order:
@@ -68,28 +97,17 @@
 >5. Enable Rimthreaded, Restart Rimworld.
 >6. Load save.
 
----
+----------------------------------------
 
-### What mod organizer should i use?
->We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
-
----
 ### How do i back-up my saves?
 > **Go to:** AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
 >
-> And copy your saves to a different folder.
+> And copy your saves to a different folder. Or copy them and give them a different name.
 >
 >**To access "AppData" search:** %appdata%
 
----
-### Can i just auto sort my mods with RimPy?
-> **!!!DO NOT RELY ON AUTO SORTING!!!**
->
-> **FOLLOW [THIS GUIDE](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
->
-> Place Rimthreaded at the bottom of the list.
+----------------------------------------
 
----
 ### How many threads should i use?
 > Set the amount of threads according to this:
 >
@@ -103,14 +121,19 @@
 > | 4 | 4 | 4 |
 > | 4 | 8 | 8 |
 > | 8 | 8 | 8 |
+> | 8 | 16 | 8 - 16 |
+> | 16 | 32 | 8 - 32 |
 
----
+----------------------------------------
+
+### How do i find out how many cores my PC has?
+> Read [This.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
+
+----------------------------------------
+
 ### What delay should i put on the thread timeout?
 > We recommend 6000 ms.  
 > If you have issues, Try increasing it.
 
----
-### How do i find out how many cores my PC has?
-> Read [This.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
+----------------------------------------
 
----
