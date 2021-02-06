@@ -25,6 +25,8 @@
 ### What does this mod do?
 
 > This mod greatly increases performance by multi threading the game.
+>
+> See the [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features) page for more details.
 
 ----------------------------------------
 
