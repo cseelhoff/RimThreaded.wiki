@@ -112,7 +112,7 @@
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
-  > Tracked Issues: [#275](https://github.com/cseelhoff/RimThreaded/issues/275)
+  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)
 #### 
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
   > Reported to cause a crash.  
