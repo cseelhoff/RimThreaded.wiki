@@ -4,12 +4,12 @@
 
 ### Pages
 * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
-  * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
+* [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
 * [Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide)
 * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 * [Known Issues](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
+* [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
-  * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
   * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
 
 ### Useful Links
