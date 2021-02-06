@@ -13,23 +13,53 @@
 * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
 * [dnSpy Guide For RT](https://drive.google.com/file/d/1spCPwnnrcUMkKpIo-SCPNwHocXyYOHAa/view)
 ---
-## Ideas
+# Ideas
 
-### Videos
+## Videos
 
-#### Short Video For Tynan / Promo Video
+### Short Video For Tynan / Promo Video
 * Side by side comparison of vanilla vs RT
 * Real time TPS & FPS meters and average TPS & FPS stats etc...
 * Have CPU usage visible in the video
 * Heavily modded RT stability demo
 
-#### In Depth Promo Video
+### In Depth Promo Video
 * Side by side comparison of vanilla vs RT
 * Real time TPS & FPS meters and average TPS & FPS stats etc...
 * Have CPU usage visible in the video
 * Heavily modded RT stability demo
 * Some extreme RT vs vanilla comparisons
 * Showcasing popular mods working with RT
+
+
+
+## Rank Promotion Criteria
+
+### Freeholder
+* Has submitted at least 1 GitHub issue.
+
+### Yeoman
+* Is active in the community.
+* Has helped new community members by answering questions.
+* Has helped with testing or similar.
+
+### Acolyte
+* Has a "Tester" or "Wiki Management" role. And is active with the tasks of that role.
+OR
+* Has proven them self to be valuable to the community.
+
+### Knight
+* Has proven them self to be trustworthy & valuable to the community.
+
+### Praetor
+* Has proven them self to be extraordinarily trustworthy & valuable to the community.
+
+### Baron
+* Has contributed to the development of RimThreaded.
+
+### Count
+* Not possible to get promoted to this rank.
+
 ---
 
 ### Copy Pasta Bowl
