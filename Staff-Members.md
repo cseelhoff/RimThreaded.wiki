@@ -5,9 +5,9 @@
 |Major Hoff #9869       |cseelhoff        |Major Hoff     |Count||
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
 |ken #1397              |                 |               |Baron             |           |
-|Jon #6276              |                 |               |Baron             |           |
+|Jon #6276              |JonM0            |Noj            |Baron             |           |
 |KiameV #4119           |                 |Kiame Vivacity |Baron             |           |
-|Paccy Mad PacMan #1022 |Mad PacMan       |               |Baron             |           |
+|Paccy Mad PacMan #1022 |MadPacMan        |               |Baron             |           |
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
 |IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)   |
 |cat #2147              |thefriendlycacti |               |Praetor (Admin)   |
