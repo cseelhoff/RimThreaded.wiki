@@ -2,20 +2,21 @@
 
 |**Discord**            |**GitHub**       |**Steam**      |**Rank**          |**1. Role**|**2. Role**|
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
-|Major Hoff #9869       |cseelhoff        |Major Hoff     |Count||
+|Major Hoff #9869       |cseelhoff        |Major Hoff     |Count             |
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
-|ken #1397              |                 |               |Baron             |           |
-|Jon #6276              |JonM0            |Noj            |Baron             |           |
-|KiameV #4119           |                 |Kiame Vivacity |Baron             |           |
-|Paccy Mad PacMan #1022 |MadPacMan        |               |Baron             |           |
+|ken #1397              |                 |               |Baron             |         
+|Jon #6276              |JonM0            |Noj            |Baron             |         
+|KiameV #4119           |                 |Kiame Vivacity |Baron             |         
+|Paccy Mad PacMan #1022 |MadPacMan        |               |Baron             |         
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
 |IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)   |
 |cat #2147              |thefriendlycacti |               |Praetor (Admin)   |
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki       |Tester     |
 |Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester     |Wiki       |
 |ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester     |
 |kertiek #7461          |kertiek          |               |Knight (Moderator)|Tester     |
-|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki       |
+|DeamonSol #5241        |                 |               |Knight (Moderator)|
 |Shamus O'Reilly #1120  |                 |               |Knight (Moderator)|
 |Tschuangtse #5080      |                 |               |Knight (Moderator)|
 |Nolo #4325             |                 |               |Knight (Moderator)|
