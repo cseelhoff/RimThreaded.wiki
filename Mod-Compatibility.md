@@ -1,3 +1,13 @@
+<!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
+* []() **()**
+  > Tracked Issues: [#]()
+
+* []() **()**
+  > Additional testing is required.  
+
+* []() **()**
+  > Feature included in RimThreaded.  
+##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
 ### Table of Contents
 * [General Compatibility](#GCompatibility)  
@@ -52,23 +62,23 @@
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
   > Reportedly ship parts fall thru the map.   
   > Additional testing is required.   
-* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
+* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
   > Tracked Issues: [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)  
   > Currently working on compatibility.   
   > Additional testing is required.    
-* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520&searchtext=diseases)  
+* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
   > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
 
 ### D
-* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268&searchtext=dubs) **(Works fine except a minor issue with doors.)**
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Works fine except a minor issue with doors.)**
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
 
 ### E
-* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
+* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726)
   > Should be compatible now.  
   > Additional testing is required.   
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**
@@ -76,31 +86,31 @@
   > Additional testing is required.   
 
 ### F
-* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769&searchtext=field)
+* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > Additional testing is required.    
 
 ### G
-* [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467&searchtext=grab)
+* [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
   > Basically breaks everything.     
   > Additional testing is required.    
 
 ### H
 
 ### I
-* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890&searchtext=insulation)
+* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
   > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)   
 
 ### J
-* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009&searchtext=Jecs+Tools+Official) **(The unofficial version works fine!)**
+* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
 
 ### K
-* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857&searchtext=path) **(Seems to work.)**
+* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857) **(Seems to work.)**
   > Additional testing is required.    
 
 ### L
-* [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824&searchtext=locks+2)
+* [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)
   > Additional testing is required.   
-* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304&searchtext=Lighter+Than+Fast)
+* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304)
   > Additional testing is required.   
 
 ### M
@@ -112,21 +122,21 @@
 ### O
 
 ### P
-* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217&searchtext=power)
+* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)
   > Additional testing is required. 
-* [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700&searchtext=factory)
+* [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > Additional testing is required. 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505)
   > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)
-* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135&searchtext=Psychology)
+* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > Additional testing is required.  
 
 ### Q
 
 ### R
-* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680&searchtext=ReplaceStuff)
+* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > Tracked Issues: [#447](https://github.com/cseelhoff/RimThreaded/issues/447)  
-* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097&searchtext=Rim+War)
+* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
@@ -136,31 +146,31 @@
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
   > Reported to cause a crash.  
   > Additional testing is required. 
-* [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319&searchtext=Smart+Medicine)
+* [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
-* [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
+* [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > Could cause saves to break.  
   > Additional testing is required.  
-* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609&searchtext=Search+and+Destroy)
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609)
   > Might cause HUD issues and crashes.  
   > Additional testing is required. 
-* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
+* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
   > Feature included in RimThreaded.   
 
 ### T
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272&searchtext=TD+Enhancement+Pack) **(Works if skill gain arrows are disabled!)**
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**
   > Additional testing is required.  
-* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386&searchtext=turn+it)
+* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > Additional testing is required. 
-* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259&searchtext=turn+it)
+* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
   > Additional testing is required. 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757&searchtext=Time+Control)
+* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757)
   > Additional testing is required. 
-* [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks)
+* [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > Feature included in RimThreaded.   
 
 ### U 
@@ -168,7 +178,7 @@
 ### V
 
 ### W
-* [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869&searchtext=hack)   
+* [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
   > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)   
 
 ### X
@@ -176,13 +186,13 @@
 ### Y
 
 ### Z
-* [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297&searchtext=multiplayer)
-* [Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710&searchtext=zombie)
+* [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297)
+* [Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710)
   > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
 
-* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580&searchtext=suppression) **(Works with RimThreaded 1.3.0)**
+* [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580) **(Works with RimThreaded 1.3.0)**
 
 ------------------------------------------------------
