@@ -18,7 +18,7 @@
 
 ### Which mods are incompatible?
 
-> See the [Mod Compatibility] page.(https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+> See the [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) page.
 
 ----------------------------------------
 
