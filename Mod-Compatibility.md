@@ -25,7 +25,7 @@
 ---
 
 # Incompatible* <a name="Incompatible"/>    
-#### *See the linked GitHub issues!
+#### *See the linked GitHub issues for details!
 #### A
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
   > Additional testing is required.  
