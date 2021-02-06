@@ -13,7 +13,7 @@
 * Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
 * Mods that add new items are generally safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.   
-* Experimental Mods not released on Steam Worshop should be considered incompatible 
+* Experimental mods not released on the steam workshop should be considered as incompatible. 
 ---
 
 # Compatible* <a name="Compatible"/>
@@ -62,7 +62,7 @@
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726&searchtext=Enhanced+Combat+Sounds)
   > Should be compatible now.  
   > Additional testing is required.   
-* [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)
+* [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**
   > Reported to have issues with the road building feature.  
   > Additional testing is required.   
 #### F
@@ -113,7 +113,7 @@
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)
-#### 
+#### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
   > Reported to cause a crash.  
   > Additional testing is required. 
@@ -121,12 +121,12 @@
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246&searchtext=share)
   > Could cause saves to break.  
+  > Additional testing is required.  
 * [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609&searchtext=Search+and+Destroy)
   > Might cause HUD issues and crashes.  
   > Additional testing is required. 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131&searchtext=Save+our+Ship+2)
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
-  > Additional testing is required. 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
   > Feature included in RimThreaded. 
 #### T
