@@ -1,36 +1,36 @@
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff%202.jpg "RimThreaded")
 
-|**Discord**|**GitHub**|**Steam**|**Rank**|**1. Role**|**2. Role**|
-|-|-|-|-|-|-|
+|**Discord**            |**GitHub**       |**Steam**      |**Rank**          |**1. Role**|**2. Role**|
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
 |Major Hoff #9869       |cseelhoff        |Major Hoff     |Count||
-|-|-|-|-|-|-|
-|ken #1397              |                 |               |Baron||
-|Jon #6276              |                 |               |Baron||
-|KiameV #4119           |                 |Kiame Vivacity |Baron||
-|Paccy Mad PacMan #1022 |                 |               |Baron||
-|-|-|-|-|-|-|
-|IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)|
-|cat #2147              |thefriendlycacti |               |Praetor (Admin)|
-|-|-|-|-|-|-|
-|Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester|Wiki|
-|ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester|
-|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki|
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|ken #1397              |                 |               |Baron             |           |
+|Jon #6276              |                 |               |Baron             |           |
+|KiameV #4119           |                 |Kiame Vivacity |Baron             |           |
+|Paccy Mad PacMan #1022 |Mad PacMan       |               |Baron             |           |
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)   |
+|cat #2147              |thefriendlycacti |               |Praetor (Admin)   |
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester     |Wiki       |
+|ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester     |
+|kertiek #7461          |kertiek          |               |Knight (Moderator)|Tester     |
+|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki       |
 |Shamus O'Reilly #1120  |                 |               |Knight (Moderator)|
 |Tschuangtse #5080      |                 |               |Knight (Moderator)|
-| Nolo #4325            |                 |               |Knight (Moderator)|
-|-|-|-|-|-|-|
-|kertiek #7461          |kertiek          |               |Acolyte|Tester|
-|Judd #0288             |                 |               |Acolyte|Tester|
-|bababooey #8744        |bababooeyy       |               |Acolyte|Tester|
-|Mike. #9317            |                 |               |Acolyte|
-|P4ladin_ #0270         |                 |               |Acolyte|
-|-|-|-|-|-|-|
-|ActuallyRakaesa #1449  |                 |               |Yeoman|
-|Deathawaits4 #9569     |                 |               |Yeoman|
-|Cloudy #6041           |                 |               |Yeoman|
-|Punderful #1739        |                 |               |Yeoman|
-|blubber dog #1085      |                 |               |Yeoman|
-|-|-|-|-|-|-|
-|                       |                 |               |Freeholder|
-|-|-|-|-|-|-|
-|                       |                 |               |Colonist|
+|Nolo #4325             |                 |               |Knight (Moderator)|
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|Judd #0288             |                 |               |Acolyte           |Tester     |
+|bababooey #8744        |bababooeyy       |               |Acolyte           |Tester     |
+|Mike. #9317            |                 |               |Acolyte           |
+|P4ladin_ #0270         |                 |               |Acolyte           |
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|ActuallyRakaesa #1449  |                 |               |Yeoman            |
+|Deathawaits4 #9569     |                 |               |Yeoman            |
+|Cloudy #6041           |                 |               |Yeoman            |
+|Punderful #1739        |                 |               |Yeoman            |
+|blubber dog #1085      |                 |               |Yeoman            |
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|                       |                 |               |Freeholder        |
+|-----------------------|-----------------|---------------|------------------|-----------|-----------|
+|                       |                 |               |Colonist          |
