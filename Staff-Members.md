@@ -7,27 +7,30 @@
 |ken #1397              |                 |               |Baron||
 |Jon #6276              |                 |               |Baron||
 |KiameV #4119           |                 |Kiame Vivacity |Baron||
+|Paccy Mad PacMan #1022 |                 |               |Baron||
 |-|-|-|-|-|-|
-|Icy #0667              |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)|
+|IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)|
 |cat #2147              |thefriendlycacti |               |Praetor (Admin)|
 |-|-|-|-|-|-|
 |Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester|Wiki|
 |ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester|
 |Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki|
-|BAR321 #1120           |                 |               |Knight (Moderator)|
+|Shamus O'Reilly #1120  |                 |               |Knight (Moderator)|
 |Tschuangtse #5080      |                 |               |Knight (Moderator)|
+| Nolo #4325            |                 |               |Knight (Moderator)|
 |-|-|-|-|-|-|
 |kertiek #7461          |kertiek          |               |Acolyte|Tester|
 |Judd #0288             |                 |               |Acolyte|Tester|
-|Cloudy #6041           |                 |               |Acolyte|
+|bababooey #8744        |bababooeyy       |               |Acolyte|Tester|
 |Mike. #9317            |                 |               |Acolyte|
 |P4ladin_ #0270         |                 |               |Acolyte|
-|Deathawaits4 #9569     |                 |               |Acolyte|
 |-|-|-|-|-|-|
 |ActuallyRakaesa #1449  |                 |               |Yeoman|
-|callikillme #8744      |bababooeyy       |               |Yeoman|Tester|
+|Deathawaits4 #9569     |                 |               |Yeoman|
+|Cloudy #6041           |                 |               |Yeoman|
+|Punderful #1739        |                 |               |Yeoman|
+|blubber dog #1085      |                 |               |Yeoman|
 |-|-|-|-|-|-|
-|Paccy Mad PacMan #1022 |                 |               |Freeholder|
-|Metatron #1183         |                 |               |Freeholder|
+|                       |                 |               |Freeholder|
 |-|-|-|-|-|-|
 |                       |                 |               |Colonist|
