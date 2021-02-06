@@ -95,6 +95,8 @@
   > Additional testing is required.    
 
 ### H
+* [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
+  > Additional testing is required.  
 
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
