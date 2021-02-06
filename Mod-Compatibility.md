@@ -27,22 +27,26 @@
 # Incompatible* <a name="Incompatible"/>    
 #### *See the linked GitHub issues for details!
 #### A
-* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856&searchtext=alpha) 
+* [Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
+  > Tracked Issues: [#410](https://github.com/cseelhoff/RimThreaded/issues/410)
+* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
+  > Tracked Issues: [#371](https://github.com/cseelhoff/RimThreaded/issues/371)
+* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
   > Additional testing is required.  
-* [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956&searchtext=RimWorld+of+Magic)
+* [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
   > Currently working on compatibility.  
   > Additional testing is required.  
-* [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408&searchtext=awesome)
+* [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408)
   > Tracked Issues: [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
   > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)
 #### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094&searchtext=mix)
+* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 #### C
-* [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702&searchtext=Crash+Landing)
+* [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
   > Reportedly ship parts fall thru the map.   
   > Additional testing is required.   
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268&searchtext=combat)
