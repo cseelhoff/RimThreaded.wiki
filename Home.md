@@ -11,7 +11,8 @@
 * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
   * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
-
+  * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
+  * [dnSpy Guide For RT](https://drive.google.com/file/d/1spCPwnnrcUMkKpIo-SCPNwHocXyYOHAa/view)
 ### Useful Links
 * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
 * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
