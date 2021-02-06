@@ -12,14 +12,14 @@
 |IcyBlackAgeis #0667    |Firebirdss80     |IcyBlackAgeis  |Praetor (Admin)   |
 |cat #2147              |thefriendlycacti |               |Praetor (Admin)   |
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|---------|
-|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Moderator)|Wiki       |Tester     |
-|Pandemic2020 #5501     |Pandemic223      |               |Knight (Moderator)|Tester     |Wiki       |
-|ZerosAesyr #3090       |pastorismylord   |               |Knight (Moderator)|Tester     |           |Modpack  |
-|kertiek #7461          |kertiek          |               |Knight (Moderator)|Tester     |
-|DeamonSol #5241        |                 |               |Knight (Moderator)|
-|Shamus O'Reilly #1120  |                 |               |Knight (Moderator)|
-|Tschuangtse #5080      |                 |               |Knight (Moderator)|
-|Nolo #4325             |                 |               |Knight (Moderator)|
+|Niilo007 / nikos #5469 |Niilo007         |nikos          |Knight (Mod.)     |Wiki       |Tester     |
+|Pandemic2020 #5501     |Pandemic223      |               |Knight (Mod.)     |Tester     |Wiki       |
+|ZerosAesyr #3090       |pastorismylord   |               |Knight (Mod.)     |Tester     |           |Modpack  |
+|kertiek #7461          |kertiek          |               |Knight (Mod.)     |Tester     |
+|DeamonSol #5241        |                 |               |Knight (Mod.)     |
+|Shamus O'Reilly #1120  |                 |               |Knight (Mod.)     |
+|Tschuangtse #5080      |                 |               |Knight (Mod.)     |
+|Nolo #4325             |                 |               |Knight (Mod.)     |
 |-----------------------|-----------------|---------------|------------------|-----------|-----------|---------|
 |Judd #0288             |                 |               |Acolyte           |Tester     |
 |bababooey #8744        |bababooeyy       |               |Acolyte           |Tester     |
