@@ -16,13 +16,19 @@
 
 ----------------------------------------
 
-### What does this do?
+### Which mods are incompatible?
+
+> See the [Mod Compatibility] page.(https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+
+----------------------------------------
+
+### What does this mod do?
 
 > This mod greatly increases performance by multi threading the game.
 
 ----------------------------------------
 
-### Does this even work?
+### Does this mod even work?
 
 > Yes.    
 > RimThreaded has come a long way, But there is still a lot of work to do!
@@ -39,11 +45,11 @@
 
 ### What logs should my bug report include?
 
-> * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log)
+> * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log) 
 > * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
-> * Steps to reproduce the issue. (If possible.)
-> * Save file with the issue. (If possible.)
+> * Steps to reproduce the issue. 
+> * Save file with the issue.
 
 ----------------------------------------
 
@@ -68,7 +74,7 @@
 ----------------------------------------
 
 ### What mod organizer should i use?
->We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
+> We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
 
 ----------------------------------------
 
