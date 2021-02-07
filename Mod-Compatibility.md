@@ -36,7 +36,7 @@
 
 # Incompatible* <a name="Incompatible"/>    
 #### *See the linked GitHub issues for details!
-------------------------------------------------------
+
 ### A
 * [Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
   > Tracked Issues: [#410](https://github.com/cseelhoff/RimThreaded/issues/410)
