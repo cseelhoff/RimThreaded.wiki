@@ -73,6 +73,9 @@
   > Additional testing is required.    
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
   > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
+* [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230) 
+  > Currently working on compatibility.   
+  > Additional testing is required.  
 
 ### D
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Works fine except a minor issue with doors.)**
