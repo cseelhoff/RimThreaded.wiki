@@ -81,6 +81,8 @@
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Works fine except a minor issue with doors.)**
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
+* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
+  > Additional testing is required.  
 
 ### E
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726)
@@ -183,8 +185,6 @@
   > Additional testing is required. 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757)
-  > Additional testing is required. 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > Feature included in RimThreaded.   
 
