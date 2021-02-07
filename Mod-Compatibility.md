@@ -165,7 +165,7 @@
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > Could cause saves to break.  
   > Additional testing is required.  
-* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609)
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) **(Works fine for most people.)**
   > Might cause HUD issues and crashes.  
   > Additional testing is required. 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
