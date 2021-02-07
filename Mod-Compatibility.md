@@ -57,6 +57,8 @@
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
+* [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
+  > Tracked Issues: [#448](https://github.com/cseelhoff/RimThreaded/issues/448)
 
 ### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
@@ -104,6 +106,10 @@
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
+* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453) 
+  > Tracked Issues: [#449](https://github.com/cseelhoff/RimThreaded/issues/449)  
+  > Currently working on compatibility.   
+  > Additional testing is required.    
 
 ### K
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857) **(Seems to work.)**
