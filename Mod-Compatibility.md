@@ -165,7 +165,7 @@
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > Could cause saves to break.  
   > Additional testing is required.  
-* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) **(Works fine for most people.)**
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
   > Might cause HUD issues and crashes.  
   > Additional testing is required. 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
@@ -187,6 +187,8 @@
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > Feature included in RimThreaded.   
+* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331) 
+  > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)
 
 ### U 
 
