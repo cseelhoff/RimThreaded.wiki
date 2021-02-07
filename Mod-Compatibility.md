@@ -98,6 +98,7 @@
 
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
+  > Visitors might be unable to leave.  
   > Additional testing is required.  
 
 ### I
@@ -166,6 +167,9 @@
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
   > Feature included in RimThreaded.   
+* [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
+  > Additional testing is required.  
+
 
 ### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**
