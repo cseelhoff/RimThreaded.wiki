@@ -1,1 +1,1 @@
-* [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
+[Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A) --- [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
