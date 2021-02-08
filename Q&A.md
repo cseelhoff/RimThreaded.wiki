@@ -12,7 +12,7 @@
 
 > There is a RimThreaded [community modpack](https://discord.com/channels/754090371654483999/786246936826478622) on our discord.
 >
-> You can also find it [Here.](https://github.com/pastorismylord/Community-Modpack)
+> You can also find it [here.](https://github.com/pastorismylord/Community-Modpack)
 
 ----------------------------------------
 
