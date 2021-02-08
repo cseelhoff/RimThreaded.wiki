@@ -22,6 +22,11 @@
 * Real time TPS & FPS meters and average TPS & FPS stats etc...
 * Have CPU usage visible in the video
 * Heavily modded RT stability demo
+#### Script
+> Short intro   
+> Side by side comparison of RimThreaded vs Vanilla (with voice over)   
+> TPS & FPS data analysis at the end of the side by side comparison  
+> Showcasing multiple popular mods working as intended with RT
 
 ### In Depth Promo Video
 * Side by side comparison of vanilla vs RT
