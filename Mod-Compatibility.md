@@ -104,6 +104,7 @@
 
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
+  > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
   > Visitors might be unable to leave.  
   > Additional testing is required.  
 
