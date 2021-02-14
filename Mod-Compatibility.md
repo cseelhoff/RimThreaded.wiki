@@ -106,7 +106,7 @@
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
   > Visitors might be unable to leave.  
-  > Errors specially appear when entertain and make friends with guest are enabled.  
+  > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
 
 
