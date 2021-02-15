@@ -156,4 +156,6 @@
 > #### Programmer 
 > Wish to contribute code?    
 > ("Baron" rank on discord.)   
+> #### Other  
+> [Donate.](https://ko-fi.com/rimthreaded)
 ----------------------------------------
