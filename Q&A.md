@@ -145,3 +145,15 @@
 
 ----------------------------------------
 
+### How can i help?
+> #### Tester  
+> Want to help with verifying if bugs are actually showing up and we are not getting false reports?    
+> Desire to test mods to see what is compatible or not?  
+> ("Tester" role on discord.)   
+> #### Wiki  
+> Want to maybe help contribute to a wiki, FAQ, or help with making information easy to access?   
+> ("Wiki" role on discord.)   
+> #### Programmer 
+> Wish to contribute code?    
+> ("Baron" rank on discord.)   
+----------------------------------------
