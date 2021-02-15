@@ -43,6 +43,8 @@
 * [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
   > Tracked Issues: [#371](https://github.com/cseelhoff/RimThreaded/issues/371)
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
+  > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
+  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
   > Additional testing is required.  
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
@@ -55,6 +57,7 @@
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+  > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
@@ -101,6 +104,8 @@
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
   > Basically breaks everything.     
   > Additional testing is required.    
+* [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679) 
+  > Additional testing is required.  
 
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
@@ -108,7 +113,8 @@
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
-
+* [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
+  > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)
 
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
