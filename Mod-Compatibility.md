@@ -57,7 +57,8 @@
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
-  > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)
+  > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)   
+  > Breaks path finding.   
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
@@ -151,7 +152,8 @@
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > Additional testing is required. 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505)
-  > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)
+  > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)   
+  > Reported to cause a crash.  
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > Additional testing is required.  
 
@@ -194,11 +196,13 @@
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
   > Additional testing is required. 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
-  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
+  > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)   
+  > Breaks path finding.   
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > Feature included in RimThreaded.   
-* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331) 
-  > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)
+* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
+  > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)  
+  > Causes the game to lock in certain situations.       
 
 ### U 
 
