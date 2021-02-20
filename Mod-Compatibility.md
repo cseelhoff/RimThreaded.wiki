@@ -98,6 +98,7 @@
 
 ### F
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
+  > Thread restarts when wild animals fight.  
   > Additional testing is required.    
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
   > Additional testing is required.  
