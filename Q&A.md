@@ -1,5 +1,17 @@
 ----------------------------------------
 
+### Can RimThreaded be added mid-game?
+
+> Yes!
+
+----------------------------------------
+
+### Can RimThreaded be removed mid-game?
+
+> Yes!
+
+----------------------------------------
+
 ### Where in my mod list do i put RimThreaded?
 
 > At the very bottom of the list.
