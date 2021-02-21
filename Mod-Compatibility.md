@@ -60,7 +60,8 @@
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)   
   > Breaks path finding.   
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
-  > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)
+  > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)   
+  > Completely breaks bills.  
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
   > Tracked Issues: [#448](https://github.com/cseelhoff/RimThreaded/issues/448)
 
@@ -116,7 +117,8 @@
   > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
 * [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
-  > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)
+  > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)  
+  > Causes the game to lock in certain situations.    
 
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
