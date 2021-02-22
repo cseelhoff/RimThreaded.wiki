@@ -176,7 +176,8 @@
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)   
 
 ### S
-* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094) **(Might work in most recent version.)** 
+* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
+  > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
   > Reported to cause a crash.  
   > Additional testing is required. 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
