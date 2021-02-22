@@ -174,6 +174,8 @@
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)   
+* [Roads of the Rim (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2280318231) 
+  > Tracked Issues: [#465](https://github.com/cseelhoff/RimThreaded/issues/465)
 
 ### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
