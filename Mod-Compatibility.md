@@ -90,7 +90,7 @@
   > Additional testing is required.  
 
 ### E
-* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726)
+* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726) **(Might work in most recent version.)** 
   > Should be compatible now.  
   > Additional testing is required.   
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**
@@ -123,6 +123,7 @@
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
   > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)   
+  > Causes a ton of errors but seems to work.   
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
@@ -157,7 +158,7 @@
   > Additional testing is required. 
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > Additional testing is required. 
-* [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505)
+* [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) **(Might work in most recent version.)**  
   > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)   
   > Reported to cause a crash.  
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
@@ -175,7 +176,7 @@
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)   
 
 ### S
-* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)
+* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094) **(Might work in most recent version.)** 
   > Reported to cause a crash.  
   > Additional testing is required. 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
@@ -189,9 +190,9 @@
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-  > Feature included in RimThreaded.   
-* [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-  > Additional testing is required.  
+  > Feature included in RimThreaded.     
+* [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) **(Seems to be fine for most if not all users.)**  
+  > Additional testing is required.   
 
 
 ### T
