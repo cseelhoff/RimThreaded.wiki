@@ -221,7 +221,8 @@
   > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)   
 * [Where is my weapon?](https://steamcommunity.com/sharedfiles/filedetails/?id=1539028008) 
   > Tracked Issues: [#273](https://github.com/cseelhoff/RimThreaded/issues/273)
-  > [#377](https://github.com/cseelhoff/RimThreaded/issues/377) 
+  > [#377](https://github.com/cseelhoff/RimThreaded/issues/377)   
+  > Additional testing is required.  
 
 ### X
 
