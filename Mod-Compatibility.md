@@ -78,9 +78,6 @@
   > Additional testing is required.    
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
   > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
-* [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230) 
-  > Currently working on compatibility.   
-  > Additional testing is required.  
 
 ### D
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Works fine except a minor issue with doors.)**
@@ -90,9 +87,6 @@
   > Additional testing is required.  
 
 ### E
-* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726) **(Might work in most recent version.)** 
-  > Should be compatible now.  
-  > Additional testing is required.   
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**
   > Reported to have issues with the road building feature.  
   > Additional testing is required.   
@@ -132,9 +126,7 @@
   > Currently working on compatibility.   
   > Additional testing is required.    
 
-### K
-* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857) **(Seems to work.)**
-  > Additional testing is required.    
+### K 
 
 ### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)
@@ -149,7 +141,7 @@
 
 ### N
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
-  > Feature included in RimThreaded.   
+  > ### Feature included in RimThreaded.   
 
 ### O
 
@@ -193,10 +185,7 @@
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-  > Feature included in RimThreaded.     
-* [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) **(Seems to be fine for most if not all users.)**  
-  > Additional testing is required.   
-
+  > ### Feature included in RimThreaded.    
 
 ### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**
@@ -209,7 +198,7 @@
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)   
   > Breaks path finding.   
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
-  > Feature included in RimThreaded.   
+  > ### Feature included in RimThreaded.   
 * [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
   > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)  
   > Causes the game to lock in certain situations.       
@@ -239,5 +228,9 @@
 # Previously Incompatible <a name="PIncompatible"/>
 
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580) **(Works with RimThreaded 1.3.0)**
+* [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230)  
+* [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726)   
+* [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857)   
+* [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)  
 
 ------------------------------------------------------
