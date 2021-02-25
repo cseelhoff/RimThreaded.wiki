@@ -1,6 +1,8 @@
 <!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
 * []() **()**
-  > Tracked Issues: [#]()
+  > Tracked Issues: [#]()    
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`1`] `00.0.2021`    
 
 * []() **()**
   > Additional testing is required.  
@@ -63,7 +65,9 @@
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)   
   > Completely breaks bills.  
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
-  > Tracked Issues: [#448](https://github.com/cseelhoff/RimThreaded/issues/448)
+  > Tracked Issues: [#448](https://github.com/cseelhoff/RimThreaded/issues/448)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`5`|`1`] `25.2.2021`      
 
 ### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
@@ -107,6 +111,8 @@
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`6`|`5`|`16`] `25.2.2021`   
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
@@ -116,7 +122,9 @@
 
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
-  > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)   
+  > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`2`] `25.2.2021`    
   > Causes a ton of errors but seems to work.   
 
 ### J
@@ -133,6 +141,8 @@
 ### M
 * [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640)  
   > Tracked Issues: [#466](https://github.com/cseelhoff/RimThreaded/issues/466)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`2`|`14`] `25.2.2021`      
   > Recent update on their end broke compatibility.   
 
 ### N
@@ -157,6 +167,8 @@
 ### R
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > Tracked Issues: [#447](https://github.com/cseelhoff/RimThreaded/issues/447)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`5`|`17`|`2`] `25.2.2021`      
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
 * RJW
@@ -168,6 +180,8 @@
 ### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
   > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`5`] `25.2.2021`    
   > Reported to cause a crash.  
   > Additional testing is required. 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
