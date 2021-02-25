@@ -121,10 +121,6 @@
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
-* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453) 
-  > Tracked Issues: [#449](https://github.com/cseelhoff/RimThreaded/issues/449)  
-  > Currently working on compatibility.   
-  > Additional testing is required.    
 
 ### K 
 
@@ -232,5 +228,7 @@
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726)   
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857)   
 * [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)  
+* [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453) **(Works with RimThreaded 1.3.1.3)**
+  > Tracked Issues: [#449](https://github.com/cseelhoff/RimThreaded/issues/449)  
 
 ------------------------------------------------------
