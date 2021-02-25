@@ -49,25 +49,35 @@
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
   > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
   > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`8`|`5`] `25.2.2021`    
   > Additional testing is required.  
 
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`8`|`2`] `25.2.2021`    
   > Currently working on compatibility.  
   > Additional testing is required.  
 
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408)
   > Tracked Issues: [#415](https://github.com/cseelhoff/RimThreaded/issues/415)
-  > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)
+  > [#318](https://github.com/cseelhoff/RimThreaded/issues/318)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`4`|`7`|`1`] `25.2.2021`    
 
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`3`] `25.2.2021`    
   > Breaks path finding.   
 
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`4`] `25.2.2021`    
   > Completely breaks bills.  
 
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
@@ -77,6 +87,8 @@
 
 ### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`1`] `25.2.2021`    
   > Reportedly ship parts fall thru the map.   
   > Additional testing is required.   
 
@@ -84,19 +96,27 @@
   > Tracked Issues: [#395](https://github.com/cseelhoff/RimThreaded/issues/395)
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373)
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
-  > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)  
+  > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`12`|`8`|`2`] `25.2.2021`    
   > Currently working on compatibility.   
   > Additional testing is required.   
  
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
-  > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)  
+  > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`1`|`1`] `25.2.2021`    
 
 ### D
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Works fine except a minor issue with doors.)**
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`14`|`4`|`4`] `25.2.2021`    
 
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`2`|`2`] `25.2.2021`    
   > Additional testing is required.  
 
 ### E
@@ -108,13 +128,19 @@
 
 ### F
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`2`|`2`] `25.2.2021`    
   > Thread restarts when wild animals fight.  
   > Additional testing is required.    
 
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`6`|`8`|`6`] `25.2.2021`    
   > Additional testing is required.  
 ### G
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`1`|`1`] `25.2.2021`    
   > Basically breaks everything.     
   > Additional testing is required.    
 
@@ -152,7 +178,9 @@
 [`1`|`4`|`2`] `25.2.2021`      
   > Additional testing is required.   
 
-* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304)
+* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`2`|`2`] `25.2.2021`      
   > Additional testing is required.   
 
 ### M
@@ -169,7 +197,9 @@
 ### O
 
 ### P
-* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)
+* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`1`] `25.2.2021`      
   > Additional testing is required. 
 
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
@@ -182,6 +212,8 @@
   > Reported to cause a crash.  
 
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`6`|`3`] `25.2.2021`      
   > Additional testing is required.  
 
 ### Q
@@ -193,7 +225,10 @@
 [`5`|`17`|`2`] `25.2.2021`      
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
-  > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)
+  > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`4`|`10`] `25.2.2021`      
+
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)   
@@ -229,19 +264,27 @@
   > Additional testing is required. 
 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
-  > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)
+  > Tracked Issues: [#261](https://github.com/cseelhoff/RimThreaded/issues/261)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`4`|`7`] `25.2.2021`      
 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
   > ### Feature included in RimThreaded.    
 
 ### T
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`5`|`2`] `25.2.2021`      
   > Additional testing is required.  
 
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`3`] `25.2.2021`      
   > Additional testing is required. 
 
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`2`|`1`|`3`] `25.2.2021`      
   > Additional testing is required. 
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
@@ -253,6 +296,8 @@
 
 * [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
   > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`3`|`3`] `25.2.2021`      
   > Causes the game to lock in certain situations.       
 
 ### U 
@@ -262,10 +307,14 @@
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
   > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`4`|`1`] `25.2.2021`      
 
 * [Where is my weapon?](https://steamcommunity.com/sharedfiles/filedetails/?id=1539028008) 
   > Tracked Issues: [#273](https://github.com/cseelhoff/RimThreaded/issues/273)
   > [#377](https://github.com/cseelhoff/RimThreaded/issues/377)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`5`|`3`|`2`] `25.2.2021`    
   > Additional testing is required.  
 
 ### X
