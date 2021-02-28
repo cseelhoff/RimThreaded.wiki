@@ -184,6 +184,11 @@
 [`1`|`2`|`2`] `25.2.2021`      
   > Additional testing is required.   
 
+* [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)  
+  > Tracked Issues: [#474](https://github.com/cseelhoff/RimThreaded/issues/474)    
+  > Reported to cause a crash.  
+  > Additional testing is required.   
+
 ### M
 * [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640)  
   > Tracked Issues: [#466](https://github.com/cseelhoff/RimThreaded/issues/466)   
@@ -304,6 +309,8 @@
 ### U 
 
 ### V
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
+  > Additional testing is required.  
 
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
