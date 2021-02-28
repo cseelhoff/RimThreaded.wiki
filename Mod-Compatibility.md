@@ -108,11 +108,12 @@
 [`2`|`1`|`1`] `25.2.2021`    
 
 ### D
-* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Has a minor issue with doors.)**
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Door issue seems to have been fixed on their end.)**
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`14`|`4`|`4`] `25.2.2021`    
+  > Will be removed from incompatibility list if no other issues appear.
 
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
