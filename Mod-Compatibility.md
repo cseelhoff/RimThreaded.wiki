@@ -108,10 +108,9 @@
 [`2`|`1`|`1`] `25.2.2021`    
 
 ### D
-* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Has some minor issues.)**
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Has a minor issue with doors.)**
   > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
-  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)
-  > [#472](https://github.com/cseelhoff/RimThreaded/issues/472)  
+  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`14`|`4`|`4`] `25.2.2021`    
 
