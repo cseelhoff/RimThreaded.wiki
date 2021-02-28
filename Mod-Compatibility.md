@@ -145,7 +145,9 @@
   > Basically breaks everything.     
   > Additional testing is required.    
 
-* [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679) 
+* [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`5`|`1`|`2`] `28.2.2021`    
   > Additional testing is required.  
 
 ### H
@@ -159,6 +161,8 @@
 
 * [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
   > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`2`|`1`] `28.2.2021`    
   > Causes the game to lock in certain situations.    
 
 ### I
