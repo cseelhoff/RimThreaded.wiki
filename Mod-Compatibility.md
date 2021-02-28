@@ -37,7 +37,7 @@
 ------------------------------------------------------
 
 # Incompatible* <a name="Incompatible"/>    
-#### *See the linked GitHub issues for details!
+#### *See "Tracked Issues" for details!
 
 ### A
 * [Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
@@ -137,6 +137,7 @@
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`6`|`8`|`6`] `25.2.2021`    
+  > Currently working on compatibility.  
   > Additional testing is required.  
 ### G
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
@@ -171,6 +172,8 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`1`|`2`] `25.2.2021`    
   > Causes a ton of errors but seems to work.   
+  > Currently working on compatibility.   
+  > Additional testing is required.   
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
@@ -202,7 +205,7 @@
 
 ### N
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
-  > ### Feature included in RimThreaded.   
+  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 ### O
 
@@ -215,11 +218,11 @@
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > Additional testing is required. 
 
-* [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) **(Might work in most recent version.)**  
+* [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > Tracked Issues: [#433](https://github.com/cseelhoff/RimThreaded/issues/433)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`2`|`3`] `25.2.2021`      
-  > Reported to cause a crash.  
+  > Causes a crash.  
 
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
@@ -233,6 +236,7 @@
   > Tracked Issues: [#447](https://github.com/cseelhoff/RimThreaded/issues/447)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`5`|`17`|`2`] `25.2.2021`      
+  > Currently working on compatibility.  
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)  
@@ -265,6 +269,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`7`|`4`|`5`] `25.2.2021`      
   > Could cause saves to break.  
+  > Currently working on compatibility.  
   > Additional testing is required.  
 
 * [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
@@ -279,7 +284,7 @@
 [`1`|`4`|`7`] `25.2.2021`      
 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-  > ### Feature included in RimThreaded.    
+  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 ### T
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
@@ -302,7 +307,7 @@
   > Breaks path finding.   
 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
-  > ### Feature included in RimThreaded.   
+  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 * [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
   > Tracked Issues: [#435](https://github.com/cseelhoff/RimThreaded/issues/435)  
