@@ -296,7 +296,7 @@
    1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
 1. Vanilla Factions Expanded – Medieval
 1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval" according to the mod author.`
-1. Vanilla Hair Expanded – Beards
+   1. Vanilla Hair Expanded – Beards
 
 ## 17. Animal Mods
 1. Vanilla Animals Expanded —  Boreal Forest
