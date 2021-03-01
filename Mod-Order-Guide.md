@@ -25,7 +25,7 @@
 > If a mod adds medical bills it always goes in category #9.  
 > So mods that add items & traits go in the item category.  
 
-### I still don't know where to put X mod.
+### I still don't know where to put "X mod".
 
 > Read the workshop page of the mod.
 > [Read this guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
@@ -35,11 +35,21 @@
 > Some mods need to be ordered differently from the usual rules.  
 > [This guide](https://rwom.fandom.com/wiki/Mod_Order_Guide) will tell you which mods are "Special".
 
-### Where do i put a patch for an other mod?
+### Where do i put a patches for mods?
 
 > Place mod patches under the mod you are patching.
 > Here are some examples: [#1](#EXLO1P) [#2](#EXLO2P) [#3](#EXLO3P)
 
+### Are all of the mods on this list compatible with RimThreaded?
+
+> Not necessarily.
+> The list of incompatible mods can be found [here!](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+
+### Why is "X mod" in "Y category"? 
+
+> Most likely because the mod needs to be before / after some other mod.   
+> Always read the workshop descriptions of mods so you don't miss these special cases!   
+> [Here is an example](#EXLO1SC) of a special case.  
 ---
 
 ## 1. Pre Core Mods
@@ -231,9 +241,9 @@
 1. Trade Ships Drop Spot
 1. [KV] Trading Spot – 1.1
 1. [KV] RimFridge – 1.0
-1. LWM's Deep Storage
-1. Pick Up And Haul (Continued)
-1. Stockpile Stack Limit (Continued)
+1. LWM's Deep Storage <a name="EXLO1SC"/> 
+1. Pick Up And Haul (Continued) `Needs to be after "LWM's Deep Storage" according to the mod author.`
+1. Stockpile Stack Limit (Continued) `Needs to be after "Pick Up And Haul (Continued)" according to the mod author.`
 1. Architect Expanded – Fences
 1. More Linkables 
 1. Vanilla Furniture Expanded
