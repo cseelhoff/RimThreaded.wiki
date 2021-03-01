@@ -46,17 +46,10 @@
 * [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
   > Tracked Issues: [#371](https://github.com/cseelhoff/RimThreaded/issues/371)
 
-* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
-  > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
-  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`8`|`5`] `25.2.2021`    
-  > Additional testing is required.  
-
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`8`|`2`] `25.2.2021`    
+[`1`|`10`|`2`] `1.3.2021`    
   > Currently working on compatibility.  
   > Additional testing is required.  
 
@@ -71,24 +64,24 @@
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`3`] `25.2.2021`    
+[`1`|`1`|`4`] `1.3.2021`    
   > Breaks path finding.   
 
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > Tracked Issues: [#419](https://github.com/cseelhoff/RimThreaded/issues/419)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`4`] `25.2.2021`    
+[`1`|`1`|`4`] `1.3.2021`    
   > Completely breaks bills.  
 
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
   > Tracked Issues: [#448](https://github.com/cseelhoff/RimThreaded/issues/448)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`2`|`5`|`1`] `25.2.2021`      
+[`2`|`6`|`2`] `1.3.2021`      
 
 ### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`1`] `25.2.2021`    
+[`1`|`2`|`1`] `1.3.2021`    
   > Reportedly ship parts fall thru the map.   
   > Additional testing is required.   
 
@@ -98,7 +91,7 @@
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370)
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`12`|`8`|`2`] `25.2.2021`    
+[`14`|`8`|`2`] `1.3.2021`    
   > Currently working on compatibility.   
   > Additional testing is required.   
  
@@ -108,17 +101,14 @@
 [`2`|`1`|`1`] `25.2.2021`    
 
 ### D
-* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Door issue seems to have been fixed on their end.)**
-  > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
-  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`14`|`5`|`4`] `28.2.2021`    
-  > Will be removed from incompatibility list if no other issues appear.
-
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`2`|`2`|`2`] `25.2.2021`    
   > Additional testing is required.  
+
+* [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`7`|`2`] `1.3.2021`    
 
 ### E
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
@@ -148,14 +138,14 @@
 
 * [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`5`|`1`|`2`] `28.2.2021`    
+[`5`|`1`|`2`] `1.3.2021`    
   > Additional testing is required.  
 
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`6`|`5`|`16`] `25.2.2021`   
+[`6`|`6`|`19`] `1.3.2021`   
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
@@ -163,7 +153,7 @@
 * [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
   > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`2`|`1`] `28.2.2021`    
+[`1`|`2`|`1`] `2.3.2021`    
   > Causes the game to lock in certain situations.    
 
 ### I
@@ -172,8 +162,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`1`|`2`] `25.2.2021`    
   > Causes a ton of errors but seems to work.   
-  > Currently working on compatibility.   
-  > Additional testing is required.   
+  > Currently working on compatibility.    
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
@@ -202,7 +191,7 @@
 * [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640)  
   > Tracked Issues: [#466](https://github.com/cseelhoff/RimThreaded/issues/466)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`2`|`14`] `25.2.2021`      
+[`3`|`2`|`15`] `1.3.2021`      
   > Recent update on their end broke compatibility.   
 
 ### N
@@ -214,12 +203,12 @@
 ### P
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`1`] `25.2.2021`      
+[`1`|`1`|`1`] `2.3.2021`      
   > Additional testing is required. 
 
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`1`|`1`] `28.2.2021`      
+[`4`|`1`|`1`] `1.3.2021`      
   > Additional testing is required. 
 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
@@ -230,7 +219,7 @@
 
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`6`|`3`] `25.2.2021`      
+[`1`|`6`|`3`] `1.3.2021`      
   > Additional testing is required.  
 
 ### Q
@@ -246,12 +235,14 @@
   > Tracked Issues: [#252](https://github.com/cseelhoff/RimThreaded/issues/252)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`2`|`4`|`10`] `25.2.2021`      
+  > Rim War is not safe to use with RimThreaded because they add their own multithreading.
 
 * RJW
   > Tracked Issues: [#307](https://github.com/cseelhoff/RimThreaded/issues/307)
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`8`|`4`|`2`] `25.2.2021`      
+  > Most issues seem to be related to the animations.
 
 * [Roads of the Rim (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2280318231) 
   > Tracked Issues: [#465](https://github.com/cseelhoff/RimThreaded/issues/465)   
@@ -263,8 +254,7 @@
   > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`1`|`5`] `25.2.2021`    
-  > Reported to cause a crash.  
-  > Additional testing is required. 
+  > Causes a crash.  
 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
@@ -326,7 +316,7 @@
 ### V
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`6`] `28.2.2021`      
+[`1`|`3`|`8`] `1.3.2021`      
 
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
@@ -365,5 +355,15 @@
 * [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)  
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453) **(Works with RimThreaded 1.3.1.3)**
   > Tracked Issues: [#449](https://github.com/cseelhoff/RimThreaded/issues/449)  
+* [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Door issue seems to have been fixed on their end.)**
+  > Tracked Issues: [#416](https://github.com/cseelhoff/RimThreaded/issues/416)
+  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`16`|`4`|`4`] `1.3.2021`    
+* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) **(Might be more compatible now.)**
+  > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
+  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`3`|`8`|`5`] `1.3.2021`    
 
 ------------------------------------------------------
