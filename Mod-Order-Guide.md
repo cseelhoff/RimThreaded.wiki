@@ -16,6 +16,30 @@
 
 ![Mod Order Flow Chart](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/FlowChart1.JPG)    
 
+## Q&A
+
+### What do i do if a mod adds things from multiple categories and it is not listed here?
+
+> Place the mod in the latter category.  
+> **Except for mods in category "9. Medical Mods That Add New Medical Bills".**   
+> If a mod adds medical bills it always goes in category #9.  
+> So mods that add items & traits go in the item category.  
+
+### I still don't know where to put X mod.
+
+> Read the workshop page of the mod.
+> [Read this guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
+
+### What are the the special categories?
+
+> Some mods need to be ordered differently from the usual rules.  
+> [This guide](https://rwom.fandom.com/wiki/Mod_Order_Guide) will tell you which mods are "Special".
+
+### Where do i put a patch for an other mod?
+
+> Place mod patches under the mod you are patching.
+> [Here](#EXLO1) is an example.
+
 ---
 
 ## 1. Pre Core Mods
@@ -35,7 +59,7 @@
 1. ToolBox
 1. Vanilla Expanded Framework
 
-## 4. Special
+## 4. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. GiddyUp
 1. GiddyUp Addons
 
@@ -69,7 +93,7 @@
 1. A Dog Said... Animal Prosthetics
 1. Medical System Expansion 2
 
-## 10. Special
+## 10. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Psychology
 1. Hospitality
 1. Prison Labor
@@ -168,7 +192,7 @@
 1. Food Alert (Continued)
 1. Rimworld Search Agency (Continued)
 
-## 15. Patches
+## 15. Patches For Vanilla Rimworld
 1. De-generalize Work
 1. Drug Policy Fix (Continued)
 1. Immunities Reset (Continued)
@@ -226,7 +250,7 @@
 1. Weapon Tech 1.1
 1. Field Medic [1.0]
 1. Vanilla Apparel Expanded
-1. Vanilla Plants Expanded
+1. Vanilla Plants Expanded <a name="EXLO1"/>
 1. VPE - No Tilled Soil
 
 ## 17. Animal Mods
