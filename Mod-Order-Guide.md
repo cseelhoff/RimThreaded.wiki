@@ -38,7 +38,7 @@
 ### Where do i put a patch for an other mod?
 
 > Place mod patches under the mod you are patching.
-> [Here](#EXLO1) is an example.
+> Here are some examples: [#1](#EXLO1P) [#2](#EXLO2P) [#3](#EXLO3P)
 
 ---
 
@@ -221,8 +221,8 @@
 1. Save Our Ship 2 
 1. RT Fuse
 1. RT Power Switch
-1. RT Solar Flare Shield
-1. Vanilla RT Solar Flare Shield Retexture
+1. RT Solar Flare Shield <a name="EXLO1P"/> 
+1. Vanilla RT Solar Flare Shield Retexture `Patch for "RT Solar Flare Shield".`
 1. Power Logic
 1. Power++
 1. Expanded Roofing
@@ -248,10 +248,9 @@
 1. Quarry 1.1
 1. Project RimFactory Lite
 1. Weapon Tech 1.1
-1. Field Medic [1.0]
 1. Vanilla Apparel Expanded
-1. Vanilla Plants Expanded <a name="EXLO1"/>
-1. VPE - No Tilled Soil
+1. Vanilla Plants Expanded <a name="EXLO2P"/> 
+1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
 
 ## 17. Animal Mods
 1. Vanilla Animals Expanded —  Boreal Forest
@@ -259,11 +258,11 @@
 
 ## 18. Bottom
 1. Children, school and learning
-1. Vanilla Textures Expanded
-1. Bradson's Main Button Icons for Vanilla Textures Expanded
+1. Vanilla Textures Expanded <a name="EXLO3P"/> 
+1. Bradson's Main Button Icons for Vanilla Textures Expanded `Patch for "Vanilla Textures Expanded".`
 1. RimJobWorld
 1. 99 Percent
-1. OgreStack
+1. OgreStack `Needs to be at the bottom according to the mod author.`
 1. What's That Mod
 1. RimThreaded [1.2]
 
