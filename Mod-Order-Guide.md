@@ -60,7 +60,7 @@
 
 ## 2. Core & DLC
 1. Core
-1. Royalty
+   1. Royalty
 
 ## 3. Libraries
 1. HugsLib
@@ -71,7 +71,7 @@
 
 ## 4. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. GiddyUp
-1. GiddyUp Addons
+   1. GiddyUp Addons
 
 ## 5. Map Gen
 1. Map Reroll
@@ -89,9 +89,9 @@
 
 ## 8. Androids And Other Humanoid Robot Mods
 1. Androids
-1. Androids Expanded
+   1. Androids Expanded `Patch for "Androids".`
 1. Misc. Robots
-1. Misc. Craftable Robots Retexture
+   1. Misc. Craftable Robots Retexture `Patch for "Misc. Robots".`
 
 ## 9. Medical Mods That Add New Medical Bills
 1. [SYR] Scar Removal
@@ -170,7 +170,7 @@
 1. More Planning
 1. Allow Tool
 1. Architect Icons
-1. Optional Icons for Architect Icons
+   1. Optional Icons for Architect Icons
 1. Power Indicators
 
 ## 13.Texture Mods
@@ -232,7 +232,7 @@
 1. RT Fuse
 1. RT Power Switch
 1. RT Solar Flare Shield <a name="EXLO1P"/> 
-1. Vanilla RT Solar Flare Shield Retexture `Patch for "RT Solar Flare Shield".`
+   1. Vanilla RT Solar Flare Shield Retexture `Patch for "RT Solar Flare Shield".`
 1. Power Logic
 1. Power++
 1. Expanded Roofing
@@ -247,8 +247,8 @@
 1. Architect Expanded – Fences
 1. More Linkables 
 1. Vanilla Furniture Expanded
-1. Vanilla Furniture Expanded - Medical Module
-1. Vanilla Furniture Expanded – Security
+   1. Vanilla Furniture Expanded - Medical Module
+   1. Vanilla Furniture Expanded – Security
 1. [XND] Tiny Tweaks (Continued)
 1. Vanilla Fishing Expanded
 1. Vanilla Books Expanded
@@ -260,7 +260,7 @@
 1. Weapon Tech 1.1
 1. Vanilla Apparel Expanded
 1. Vanilla Plants Expanded <a name="EXLO2P"/> 
-1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
+   1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
 
 ## 17. Animal Mods
 1. Vanilla Animals Expanded —  Boreal Forest
@@ -269,7 +269,7 @@
 ## 18. Bottom
 1. Children, school and learning
 1. Vanilla Textures Expanded <a name="EXLO3P"/> 
-1. Bradson's Main Button Icons for Vanilla Textures Expanded `Patch for "Vanilla Textures Expanded".`
+   1. Bradson's Main Button Icons for Vanilla Textures Expanded `Patch for "Vanilla Textures Expanded".`
 1. RimJobWorld
 1. 99 Percent
 1. OgreStack `Needs to be at the bottom according to the mod author.`
