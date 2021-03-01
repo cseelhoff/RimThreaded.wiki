@@ -70,14 +70,20 @@
 1. Vanilla Expanded Framework
 
 ## 4. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
-1. GiddyUp
-   1. GiddyUp Addons
+1. Giddy-up! Core
+   1. Giddy-up! Battle Mounts
+   1. Giddy-up! Caravan
+   1. Giddy-up! Ride and Roll
+
 
 ## 5. Map Gen
+1. More Vanilla Biomes
+1. Prepare Landing
 1. Map Reroll
 1. Better Map Sizes
 1. [1.1][1.0] RimCities - Citadel Update
 1. Real Ruins
+
 
 ## 6. Faction Mods (No New Items)
 
@@ -98,9 +104,11 @@
 1. Death Rattle Continued [1.2]
 1. Questionable Ethics Enhanced
 1. Life Support Continued [1.1][1.2]
-1. EPOE Forked
-1. RBSE
+1. Medical Supplements (Continued)
 1. A Dog Said... Animal Prosthetics
+1. Expanded Prosthetics and Organ Engineering – Forked
+   1. EPOE-Forked: Royalty DLC expansion
+   1. EPOE-Forked: Direct crafting only
 1. Medical System Expansion 2
 
 ## 10. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
@@ -109,6 +117,7 @@
 1. Prison Labor
 1. Dubs Bad Hygiene
 1. Simple sidearms
+1. Yayo's Combat 3
 
 ## 11. Pawn AI
 1. Brrr and Phew (Continued)
@@ -175,11 +184,11 @@
 
 ## 13.Texture Mods
 1. Snowy Trees
-1. Bionic icons 
+1. Bionic icons
 1. More Sculpture
 1. World Map Beautification Project
+   1. World Map Beautification Project - for More Vanilla Biomes
 1. Better Roads
-1. Better Vanilla Masking
 1. High quality textures
 1. No Debris 1.1/1.2
 
@@ -191,7 +200,7 @@
 1. TD Enhancement Pack
 1. CM Color Coded Mood Bar [1.1]
 1. Pawn Badge Fan Fork
-1. Pawn Badge - (MISC) Job Icons
+   1. Pawn Badge - (MISC) Job Icons
 1. Show Draftees Weapon
 1. Weared Armor Info
 1. Compact Hediffs
@@ -201,6 +210,9 @@
 1. Power Alerts
 1. Food Alert (Continued)
 1. Rimworld Search Agency (Continued)
+1. Reorderer
+1. Level Up!
+1. Auto links
 
 ## 15. Patches For Vanilla Rimworld
 1. De-generalize Work
@@ -224,11 +236,13 @@
 1. Thick Armor
 
 ## 16. Item / Building Mods
+1. Roads of the Rim (Continued)
+1. Auto Seller
+1. Colony Manager
 1. Rimatomics
 1. Rimefeller
 1. Dub's Paint Shop
 1. Empire
-1. Save Our Ship 2 
 1. RT Fuse
 1. RT Power Switch
 1. RT Solar Flare Shield <a name="EXLO1P"/> 
@@ -238,6 +252,7 @@
 1. Expanded Roofing
 1. Signs and Memorials (Continued)
 1. Floored - Yellow and Striped Tiles Only [1.0]
+1. Stuffed Floors 
 1. Trade Ships Drop Spot
 1. [KV] Trading Spot – 1.1
 1. [KV] RimFridge – 1.0
@@ -249,18 +264,39 @@
 1. Vanilla Furniture Expanded
    1. Vanilla Furniture Expanded - Medical Module
    1. Vanilla Furniture Expanded – Security
+   1. Vanilla Furniture Expanded – Production
+   1. Vanilla Furniture Expanded - Spacer Module
+   1. Vanilla Furniture Expanded - Props and Decor
 1. [XND] Tiny Tweaks (Continued)
 1. Vanilla Fishing Expanded
 1. Vanilla Books Expanded
 1. Parallel Power Grid (Parallel Conduits)
 1. Subsurface Conduit
 1. Wall Light
+1. Harvest Organs Post Mortem
+1. Tilled Soil
+1. ED-Embrasures
+1. Door Curtains
+1. Simple Turrets
+1. Commercial Server
+1. ProgrammableVents
+1. Omni Core Drill
 1. Quarry 1.1
+1. Amnabi's Flags
+1. Insulation (Continued)
 1. Project RimFactory Lite
+1. Gimmicks (Continued)
+1. Fire Extinguisher (Continued)
+1. Fire Warden (Continued)
+1. Taming Artifact
+1. Combat Training – Forked
 1. Weapon Tech 1.1
 1. Vanilla Apparel Expanded
 1. Vanilla Plants Expanded <a name="EXLO2P"/> 
    1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
+1. Vanilla Factions Expanded – Medieval
+1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval" according to the mod author.`
+1. Vanilla Hair Expanded – Beards
 
 ## 17. Animal Mods
 1. Vanilla Animals Expanded —  Boreal Forest
