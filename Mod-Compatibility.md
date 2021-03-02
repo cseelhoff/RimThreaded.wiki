@@ -59,6 +59,12 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`4`|`7`|`1`] `25.2.2021`    
 
+* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
+  > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
+  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`4`|`8`|`5`] `2.3.2021`    
+
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
@@ -360,10 +366,5 @@
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`16`|`4`|`4`] `1.3.2021`    
-* [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) **(Might be more compatible now.)**
-  > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
-  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`8`|`5`] `1.3.2021`    
 
 ------------------------------------------------------
