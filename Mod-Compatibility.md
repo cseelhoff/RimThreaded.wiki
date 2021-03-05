@@ -163,12 +163,6 @@
   > Causes the game to lock in certain situations.    
 
 ### I
-* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
-  > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`2`] `5.3.2021`    
-  > Causes a ton of errors but seems to work.   
-  > Currently working on compatibility.    
 
 ### J
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
@@ -366,5 +360,8 @@
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`16`|`4`|`4`] `1.3.2021`    
-
+* [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890) **(Mod has been patched to work with RimThreaded.)**
+  > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`2`] `5.3.2021`    
 ------------------------------------------------------
