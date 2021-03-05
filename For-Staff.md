@@ -40,23 +40,46 @@
 
 ## Rank Promotion Criteria
 
+### Colonist
+* Is active in the community.  
+/
+* Has submitted at least 1 GitHub issue.  
+/  
+* Is valuable to the community.
+
 ### Freeholder
-* Has submitted at least 1 GitHub issue.
+* Has been Colonist for some time.  
+&
+* Is active in the community.  
+&  
+  * Has submitted at least 1 GitHub issue.  
+  /
+  * Is valuable to the community.
 
 ### Yeoman
-* Is active in the community.
-* Has helped new community members by answering questions.
-* Has helped with testing or similar.
+* Has been Freeholder for some time.  
+& 
+* Is active in the community.  
+&
+* Has helped new community members by answering questions.  
+&  
+* Has helped with testing or similar. 
 
 ### Acolyte
-* Has a "Tester" or "Wiki Management" role. And is active with the tasks of that role.
-OR
-* Has proven them self to be valuable to the community.
+* Has been Yeoman for some time.  
+& 
+  * Has a "Tester", "Wiki" or "Modpack" role. And is active with the tasks of that role.   
+  /
+  * Has proven them self to be valuable to the community.  
 
 ### Knight
+* Has been Acolyte for some time.  
+& 
 * Has proven them self to be trustworthy & valuable to the community.
 
 ### Praetor
+* Has been Knight for some time.  
+& 
 * Has proven them self to be extraordinarily trustworthy & valuable to the community.
 
 ### Baron
