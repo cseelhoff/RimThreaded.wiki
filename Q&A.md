@@ -63,7 +63,9 @@
 > * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * Steps to reproduce the issue. 
-> * Save file with the issue.
+> * Save file with the issue.   
+>  
+> These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) should have enough info!
 
 ----------------------------------------
 
@@ -132,17 +134,17 @@
 > Set the amount of threads according to this:
 >
 >
-> | CPU Cores | Logical Processors |Recommended RT Setting |  
-> |---|---|---|
-> | 1 | 1 | Do Not Use RT! |
-> | 1 | 2 | 2 |
-> | 2 | 2 | 2 |
-> | 2 | 4 | 4 |
-> | 4 | 4 | 4 |
-> | 4 | 8 | 8 |
-> | 8 | 8 | 8 |
-> | 8 | 16 | 8 - 16 |
-> | 16 | 32 | 8 - 32 |
+> | CPU Cores | Logical Processors |Recommended RT Setting |Notes|  
+> |---|---|---|---|
+> | 1 | 1 |NA | Do Not Use RimThreaded! |
+> | 1 | 2 | 2 | You might not get much benefit with only 2 Logical Processors! |
+> | 2 | 2 | 2 | You might not get much benefit with only 2 Logical Processors! |
+> | 2 | 4 | 4 | Goldilocks zone. |
+> | 4 | 4 | 4 | Goldilocks zone. |
+> | 4 | 8 | 8 | Goldilocks zone. |
+> | 8 | 8 | 8 | Goldilocks zone. |
+> | 8 | 16 | 8 - 16 | Having more than 8 worker threads might actually slow your game down! |
+> | 16 | 32 | 8 - 32 | Having more than 8 worker threads might actually slow your game down! |
 
 ----------------------------------------
 
