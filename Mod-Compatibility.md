@@ -109,17 +109,17 @@
 ### D
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`2`|`2`|`2`] `25.2.2021`    
+[`1`|`2`|`2`] `5.3.2021`    
   > Additional testing is required.  
 
 * [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`7`|`2`] `1.3.2021`    
+[`2`|`10`|`2`] `5.3.2021`    
 
 ### E
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`13`|`1`] `25.2.2021`      
+[`1`|`14`|`2`] `5.3.2021`      
   > Reported to have issues with the road building feature.  
   > Additional testing is required.   
 
@@ -144,14 +144,14 @@
 
 * [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`5`|`1`|`2`] `1.3.2021`    
+[`6`|`1`|`2`] `5.3.2021`    
   > Additional testing is required.  
 
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`6`|`6`|`19`] `1.3.2021`   
+[`5`|`7`|`20`] `5.3.2021`   
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
   > Additional testing is required. 
@@ -159,14 +159,14 @@
 * [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
   > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`2`|`1`] `2.3.2021`    
+[`1`|`2`|`1`] `5.3.2021`    
   > Causes the game to lock in certain situations.    
 
 ### I
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890)
   > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`2`] `25.2.2021`    
+[`1`|`1`|`2`] `5.3.2021`    
   > Causes a ton of errors but seems to work.   
   > Currently working on compatibility.    
 
@@ -322,7 +322,7 @@
 ### V
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`3`|`8`] `1.3.2021`      
+[`1`|`3`|`10`] `5.3.2021`      
 
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
