@@ -49,7 +49,7 @@
 
 > Most likely because the mod needs to be before / after some other mod.   
 > Always read the workshop descriptions of mods so you don't miss these special cases!   
-> [Here is an example](#EXLO1SC) of a special case.  
+> Here are some examples of special cases: [#1](#EXLO1SC) [#2](#EXLO2SC) [#3](#EXLO3SC)
 ---
 
 ## 1. Pre Core
@@ -219,7 +219,7 @@
 
 ### 12. Behaviour / Menus /
 1. Nurse Job
-1. Fluffy Breakdowns
+1. Fluffy Breakdowns <a name="EXLO1SC"/> 
 1. Repair Work Type `Needs to be after "Fluffy Breakdowns" according to the mod author.`
 1. Relations Tab
 1. ResearchPal – Forked
@@ -331,18 +331,18 @@
 1. Trade Ships Drop Spot
 1. [KV] Trading Spot – 1.1
 1. [KV] RimFridge – 1.0
-1. LWM's Deep Storage <a name="EXLO1SC"/> 
+1. LWM's Deep Storage <a name="EXLO2SC"/> 
 1. Pick Up And Haul (Continued) `Needs to be after "LWM's Deep Storage" according to the mod author.`
-1. Stockpile Stack Limit (Continued) `Needs to be after "Pick Up And Haul (Continued)" according to the mod author.`
+1. Stockpile Stack Limit (Continued) `Needs to be after "Pick Up And Haul (Continued)".`
 1. Architect Expanded – Fences
 1. More Linkables 
 1. Vanilla Furniture Expanded
    1. Vanilla Furniture Expanded - Medical Module
    1. Vanilla Furniture Expanded – Security
-   1. Vanilla Furniture Expanded – Production
+   1. Vanilla Furniture Expanded – Production  <a name="EXLO3SC"/> 
    1. Vanilla Furniture Expanded - Spacer Module
    1. Vanilla Furniture Expanded - Props and Decor
-1. [XND] Tiny Tweaks (Continued) `Needs to be after "Vanilla Furniture Expanded – Production" according to the mod author.`
+1. [XND] Tiny Tweaks (Continued) `Needs to be after "Vanilla Furniture Expanded – Production".`
 1. Vanilla Fishing Expanded
 1. Vanilla Books Expanded
 1. Parallel Power Grid (Parallel Conduits)
@@ -370,7 +370,7 @@
 1. Vanilla Plants Expanded <a name="EXLO2P"/> 
    1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
 1. Vanilla Factions Expanded – Medieval
-1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval" according to the mod author.`
+1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval".`
    1. Vanilla Hair Expanded – Beards
 
 ## 17. Animal Mods
