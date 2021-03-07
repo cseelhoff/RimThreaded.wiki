@@ -21,8 +21,8 @@
 ### What do i do if a mod adds things from multiple categories and it is not listed here?
 
 > Place the mod in the latter category.  
-> **Except for mods in category "9. Medical Mods That Add New Medical Bills".**   
-> If a mod adds medical bills it always goes in category #9.  
+> **Except for mods in category "10. Med Bills & Parts".**   
+> If a mod adds medical bills it always goes in category #10.  
 > So mods that add items & traits go in the item category.  
 
 ### I still don't know where to put "X mod".
