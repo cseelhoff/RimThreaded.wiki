@@ -62,14 +62,21 @@
 1. Core
    1. Royalty
 
-## 3. Special
+## 3. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+1. HugsLib
+1. Mod Manager
+1. Better ModMismatch Window
+1. EdB Prepare Carefully
+1. Character Editor
 
 ## 4. Libraries
-1. HugsLib
-1. JecsTools
 1. Humanoid Alien Races 2.0
+1. JecsTools
 1. ToolBox
 1. Vanilla Expanded Framework
+   1. Vanilla Expanded - Royalty Patches
+1. RWLayout
+1. ModDiff
 
 ## 5. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Giddy-up! Core
@@ -93,7 +100,7 @@
 1. Vanilla Traits Expanded
 1. Backstories+
 
-## 9. Special
+## 9. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Androids
    1. Androids Expanded `Patch for "Androids".`
 1. Misc. Robots
@@ -335,7 +342,7 @@
    1. Vanilla Furniture Expanded – Production
    1. Vanilla Furniture Expanded - Spacer Module
    1. Vanilla Furniture Expanded - Props and Decor
-1. [XND] Tiny Tweaks (Continued)
+1. [XND] Tiny Tweaks (Continued) `Needs to be after "Vanilla Furniture Expanded – Production" according to the mod author.`
 1. Vanilla Fishing Expanded
 1. Vanilla Books Expanded
 1. Parallel Power Grid (Parallel Conduits)
@@ -355,7 +362,7 @@
 1. Project RimFactory Lite
 1. Gimmicks (Continued)
 1. Fire Extinguisher (Continued)
-1. Fire Warden (Continued)
+1. Fire Warden (Continued) "Fire Extinguisher (Continued)" according to the mod author.`
 1. Taming Artifact
 1. Combat Training – Forked
 1. Weapon Tech 1.1
