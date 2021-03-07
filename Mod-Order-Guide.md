@@ -52,31 +52,32 @@
 > [Here is an example](#EXLO1SC) of a special case.  
 ---
 
-## 1. Pre Core Mods
+## 1. Pre Core
 1. Harmony
 1. BetterLoading
 1. ModCheck (Continued)
 1. RIMMSAssemble
 
-## 2. Core & DLC
+## 2. Core
 1. Core
    1. Royalty
 
-## 3. Libraries
+## 3. Special
+
+## 4. Libraries
 1. HugsLib
 1. JecsTools
 1. Humanoid Alien Races 2.0
 1. ToolBox
 1. Vanilla Expanded Framework
 
-## 4. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+## 5. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Giddy-up! Core
    1. Giddy-up! Battle Mounts
    1. Giddy-up! Caravan
    1. Giddy-up! Ride and Roll
 
-
-## 5. Map Gen
+## 6. Map Gen
 1. More Vanilla Biomes
 1. Prepare Landing
 1. Map Reroll
@@ -84,22 +85,21 @@
 1. [1.1][1.0] RimCities - Citadel Update
 1. Real Ruins
 
+## 7. Factions Only
 
-## 6. Faction Mods (No New Items)
-
-## 7. Mods That Add Traits
+## 8. Traits & Trait Slots
 1. [KV] More Trait Slots - 1.0
 1. [KV] Consolidated Traits – 1.1
 1. Vanilla Traits Expanded
 1. Backstories+
 
-## 8. Androids And Other Humanoid Robot Mods
+## 9. Special
 1. Androids
    1. Androids Expanded `Patch for "Androids".`
 1. Misc. Robots
    1. Misc. Craftable Robots Retexture `Patch for "Misc. Robots".`
 
-## 9. Medical Mods That Add New Medical Bills
+## 10. Med Bills & Parts
 1. [SYR] Scar Removal
 1. Death Rattle Continued [1.2]
 1. Questionable Ethics Enhanced
@@ -109,9 +109,9 @@
 1. Expanded Prosthetics and Organ Engineering – Forked
    1. EPOE-Forked: Royalty DLC expansion
    1. EPOE-Forked: Direct crafting only
-1. Medical System Expansion 2
+1. Medical System Expansion 2 `Needs to be after other bionic mods according to the mod author.`
 
-## 10. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+## 11. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Psychology
 1. Hospitality
 1. Prison Labor
@@ -119,7 +119,9 @@
 1. Simple sidearms
 1. Yayo's Combat 3
 
-## 11. Pawn AI
+## 12. Behaviour
+
+### 12. Behaviour / Pawns /
 1. Brrr and Phew (Continued)
 1. Avoid Friendly Fire
 1. Use Bedrolls
@@ -134,73 +136,133 @@
 1. Common Sense
 1. Ugh You Got Me
 1. SF Priority Treatment 1.1
+1. Stabilize Here
 1. Dubs Break Mod
 1. Snap Out!
 1. SF Grim Reality
 1. Suppression
+1. Grab Your Tool!
 1. Use Minified Buildings
 1. RunAndGun
 1. Search and Destroy
-1. Guards For Me
 1. [KV] Path Avoid – 1.0
+1. Guards For Me
+1. Bad Can Be Good
+1. Prosthetic No Missing Body Parts
+1. Raiders Never Die (Continued)
+1. Hunt for Me
 
-## 12. Game Behaviour
+### 12. Behaviour /
+1. The Harvest
+1. Faction Resources
+1. Faster Aging
+1. Dream and Desire
 1. Achtung!
 1. Camera+
 1. Ignite Everything
 1. Where's My Bed?
 1. Defensive Positions
+1. [RF] Rumor Has It.... [1.0]
 1. [SYR] Set Up Camp
 1. Dress Patients
 1. Auto-Cut Blight 
 1. [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings – 1.0
 1. Selectable Sculpture Graphic[1.0]
+1. Selectable Turret Target
 1. QualityBuilder
 1. Conduit Deconstruct
 1. 4M Mehni's Misc Modifications [1.2]
 1. Locks
+   1. Locks (DoorsExpanded)
+
+### 12. Behaviour / Audio / Music ♫ /
 1. P-Music
 1. Music on the Rim 
 1. [KV] Don't stop the music – 1.1
+
+### 12. Behaviour / Settings /
 1. FrameRateControl
 1. Prepare For Combat
+1. [D] Ignorance Is Bliss
+1. Safely Hidden Away
 1. [KV] Adjustable Trade Ships – 1.0
+
+### 12. Behaviour / Comms 📡 /
+1. Raids For Me
+1. A Petition for Provisions
+
+### 12. Behaviour / Areas /
+1. Spatial Priorities
+1. Area Inclusion & Exclusion
+
+### 12. Behaviour / Bills /
+1. Best Mix (Continued)
+
+### 12. Behaviour / Render /
+1. [WD] Realistic Darkness
 1. [KV] Show Hair With Hats or Hide All Hats – 1.0
+
+### 12. Behaviour / Events ✉ /
+1. More Faction Interaction
+1. Dynamic Diplomacy
+1. Expanded Incidents
+1. Days Matter (fork)
+1. [1.0] Disasters: Tornado
 1. Vanilla Events Expanded
+
+### 12. Behaviour / Menus /
 1. Nurse Job
 1. Fluffy Breakdowns
+1. Repair Work Type `Needs to be after "Fluffy Breakdowns" according to the mod author.`
 1. Relations Tab
 1. ResearchPal – Forked
 1. Animal Tab
+1. Quest Tab
 1. Work Tab
+1. Grouped Pawns Lists
+1. Colonist History[1.1]
+1. Numbers
+1. More Graphs
+1. RIMMSqol
 1. Pharmacist
 1. Drug Response (Continued)
 1. Blueprints
 1. More Planning
 1. Allow Tool
 1. Architect Icons
-   1. Optional Icons for Architect Icons
+1. Optional Icons for Architect Icons
 1. Power Indicators
+1. Phinix
 
-## 13.Texture Mods
+### 12. Behaviour / Textures ░ /
+1. Greenworld
 1. Snowy Trees
 1. Bionic icons
 1. More Sculpture
 1. World Map Beautification Project
    1. World Map Beautification Project - for More Vanilla Biomes
+1. Better Vanilla Masking
 1. Better Roads
 1. High quality textures
 1. No Debris 1.1/1.2
 
-## 14. UI Mods
+### 12. Behaviour / UI /
 1. Recipe icons
 1. Interaction Bubbles
+1. Cut plants before building
+1. Labels on Floor
 1. RenameColony
 1. Heat Map
+1. Path Overlay
 1. TD Enhancement Pack
+1. [LTO] Colony Groups
 1. CM Color Coded Mood Bar [1.1]
 1. Pawn Badge Fan Fork
+   1. Pawn Badge- Unit Insignias
+   1. Pawn Badge - Deutsches Heer
    1. Pawn Badge - (MISC) Job Icons
+1. Job In Bar
+1. Colonist Bar Hiding
 1. Show Draftees Weapon
 1. Weared Armor Info
 1. Compact Hediffs
@@ -208,19 +270,23 @@
 1. Better Message Placement (Continued)
 1. Fixable Mood Debuffs Alert
 1. Power Alerts
+1. Blighted Alert
 1. Food Alert (Continued)
+1. Incident Person Stat
 1. Rimworld Search Agency (Continued)
 1. Reorderer
 1. Level Up!
 1. Auto links
 
-## 15. Patches For Vanilla Rimworld
+### 12. Behaviour / Patch /
 1. De-generalize Work
 1. Drug Policy Fix (Continued)
+1. Wildfire (Continued)
 1. Immunities Reset (Continued)
-1. Grazing Lands
 1. No Random Relations
+1. Grazing Lands
 1. Reworked Temperature Extreme Events [1.0]
+1. Opened Doors Don't Block Light
 1. Tech Advancing
 1. Skilled Stonecutting
 1. NoJobAuthors
@@ -229,6 +295,8 @@
 1. MinifyEverything
 1. ETRT: Room Size Tweaks
 1. Mortar Accuracy
+1. More Slaves [1.0]
+1. Mechanoids Feel Chill Now 1.0
 1. Exotic's Better Crashed Ship Parts
 1. [FSF] Rain Washes Away Filth
 1. Loading In Progress
