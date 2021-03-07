@@ -61,7 +61,8 @@
 
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
   > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
-  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)   
+  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)
+  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`4`|`8`|`5`] `2.3.2021`    
 
