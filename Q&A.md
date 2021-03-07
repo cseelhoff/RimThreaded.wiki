@@ -143,8 +143,8 @@
 > | 4 | 4 | 4 | Goldilocks zone. |
 > | 4 | 8 | 8 | Goldilocks zone. |
 > | 8 | 8 | 8 | Goldilocks zone. |
-> | 8 | 16 | 8 - 16 | Having more than 8 worker threads might actually slow your game down! |
-> | 16 | 32 | 8 - 32 | Having more than 8 worker threads might actually slow your game down! |
+> | 8 | 16 | 8 - 16 | Having more than 8 worker threads might harm performance! |
+> | 16 | 32 | 8 - 32 | Having more than 8 worker threads might harm performance! |
 
 ----------------------------------------
 
