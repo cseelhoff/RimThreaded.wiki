@@ -137,8 +137,8 @@
 > | CPU Cores | Logical Processors |Recommended RT Setting |Notes|  
 > |---|---|---|---|
 > | 1 | 1 |NA | Do Not Use RimThreaded! |
-> | 1 | 2 | 2 | You might not get much benefit with only 2 Logical Processors! |
-> | 2 | 2 | 2 | You might not get much benefit with only 2 Logical Processors! |
+> | 1 | 2 | 2 | You might not see improvement with only 2 Logical Processors! |
+> | 2 | 2 | 2 | You might not see improvement with only 2 Logical Processors! |
 > | 2 | 4 | 4 | Goldilocks zone. |
 > | 4 | 4 | 4 | Goldilocks zone. |
 > | 4 | 8 | 8 | Goldilocks zone. |
