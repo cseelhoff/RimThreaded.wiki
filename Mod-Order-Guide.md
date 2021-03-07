@@ -27,28 +27,28 @@
 
 ### I still don't know where to put "X mod".
 
-> Read the workshop page of the mod.
-> [Read this guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
+> Read the workshop page of the mod.   
+> [Read this guide.](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
 
 ### What are the the special categories?
 
-> Some mods need to be ordered differently from the usual rules.  
+> Some mods need to be ordered differently from the usual rules.   
 > [This guide](https://rwom.fandom.com/wiki/Mod_Order_Guide) will tell you which mods are "Special".
 
 ### Where do i put a patches for mods?
 
-> Place mod patches under the mod you are patching.
+> Place mod patches under the mod you are patching.   
 > Here are some examples: [#1](#EXLO1P) [#2](#EXLO2P) [#3](#EXLO3P)
 
 ### Are all of the mods on this list compatible with RimThreaded?
 
-> Not necessarily.
+> Not necessarily.   
 > The list of incompatible mods can be found [here!](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
 
 ### Why is "X mod" in "Y category"? 
 
-> Most likely because the mod needs to be before / after some other mod.   
-> Always read the workshop descriptions of mods so you don't miss these special cases!   
+> Most likely because the mod needs to be before / after some other mod.    
+> Always read the workshop descriptions of mods so you don't miss these special cases!    
 > Here are some examples of special cases: [#1](#EXLO1SC) [#2](#EXLO2SC) [#3](#EXLO3SC)
 ---
 
