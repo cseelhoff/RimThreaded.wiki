@@ -310,7 +310,7 @@
 1. [WD] Partially-Passable Wind Turbines
 1. Thick Armor
 
-## 16. Item / Building Mods
+## 13. Item / Building Mods
 1. Roads of the Rim (Continued)
 1. Auto Seller
 1. Colony Manager
@@ -373,11 +373,11 @@
 1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval".`
    1. Vanilla Hair Expanded – Beards
 
-## 17. Animal Mods
+## 14. Animal Mods
 1. Vanilla Animals Expanded —  Boreal Forest
 1. Better Infestations 1.0
 
-## 18. Bottom
+## 15. Bottom
 1. Children, school and learning
 1. Vanilla Textures Expanded <a name="EXLO3P"/> 
    1. Bradson's Main Button Icons for Vanilla Textures Expanded `Patch for "Vanilla Textures Expanded".`
