@@ -148,11 +148,6 @@
   > Basically breaks everything.     
   > Additional testing is required.    
 
-* [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`6`|`1`|`2`] `8.3.2021`    
-  > Additional testing is required.  
-
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
@@ -370,4 +365,7 @@
   > Tracked Issues: [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`1`|`2`] `5.3.2021`    
+* [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`6`|`1`|`2`] `8.3.2021`    
 ------------------------------------------------------
