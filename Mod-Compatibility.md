@@ -150,7 +150,7 @@
 
 * [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`6`|`1`|`2`] `5.3.2021`    
+[`6`|`1`|`2`] `8.3.2021`    
   > Additional testing is required.  
 
 ### H
