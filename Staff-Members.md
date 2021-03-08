@@ -7,7 +7,7 @@
 |ken#1397               |                 |               |Baron        |         
 |Jon#6276               |JonM0            |Noj            |Baron        |         
 |KiameV#4119            |                 |Kiame Vivacity |Baron        |         
-|Paccy Mad PacMan#1022  |MadPacMan        |               |Baron        |         
+|Paccy Mad PacMan#1022  |MadPacMan        |               |Baron        |Tester     |       
 |bookdude13#0214        |                 |               |Baron        |    
 |JoJo#3054              |                 |               |Baron        |       
 |Chrislua#8559          |                 |               |Baron        |   
