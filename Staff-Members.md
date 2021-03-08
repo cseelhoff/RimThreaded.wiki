@@ -17,7 +17,7 @@
 | --------------------- | --------------- | ------------- | ----------- | --------- | --------- | ------- |
 |Niilo007 / nikos#5469  |Niilo007         |nikos          |Knight       |Wiki       |Tester     |
 |Pandemic2020#5501      |Pandemic223      |               |Knight       |Tester     |Wiki       |
-|ZerosAesyr#3090        |pastorismylord   |               |Knight       |Tester     |           |Modpack  |
+|ZerosAesyr#3090        |pastorismylord   |               |Knight       |Modpack    |Tester     |         
 |DeamonSol#5241         |                 |               |Knight       |
 |Shamus O'Reilly#1120   |                 |               |Knight       |
 |Tschuangtse#5080       |                 |               |Knight       |
