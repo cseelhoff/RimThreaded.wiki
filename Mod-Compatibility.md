@@ -66,6 +66,11 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`4`|`8`|`5`] `2.3.2021`    
 
+* [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
+  > Additional testing is required.  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`5`] `8.3.2021`    
+
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues: [#256](https://github.com/cseelhoff/RimThreaded/issues/256)
