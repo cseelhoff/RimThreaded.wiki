@@ -18,7 +18,7 @@
 | --------------------- | --------------- | ------------- | ----------- | --------- | --------- | ------- |
 |Niilo007 / nikos#5469  |Niilo007         |nikos          |Baron        |Wiki       |Tester     |
 |Pandemic2020#5501      |Pandemic223      |               |Baron        |Tester     |Wiki       |
-|ZerosAesyr#3090        |pastorismylord   |               |Baron        |Modpack    |Tester     |         
+|ZerosAesyr#3090        |pastorismylord   |ZerosAesyr     |Baron        |Modpack    |Tester     |         
 |DeamonSol#5241         |                 |               |Baron        |
 |Shamus O'Reilly#1120   |                 |               |Baron        |
 |Tschuangtse#5080       |                 |               |Baron        |
