@@ -40,6 +40,9 @@
 
 ## Rank Promotion Criteria
 
+### Visitor
+* Joined the community.
+
 ### Colonist
 * Is active in the community.  
 /
@@ -74,19 +77,31 @@
 
 ### Knight
 * Has been Acolyte for some time.  
-& 
-* Has proven them self to be trustworthy & valuable to the community.
 
 ### Praetor
 * Has been Knight for some time.  
+
+### Baron
+* Has been Praetor for some time.  
+& 
+* Has proven them self to be trustworthy & valuable to the community.
+
+### Count
+* Has been Baron for some time.  
 & 
 * Has proven them self to be extraordinarily trustworthy & valuable to the community.
 
-### Baron
+### Duke
+* Has contributed to the development of RimThreaded at least once.
+
+### Consul
 * Has contributed to the development of RimThreaded.
 
-### Count
-* Not possible to get promoted to this rank.
+### Stellarch
+* Reserved for Major Hoff
+
+### Emperor
+* Reserved for Tynan Sylvester
 
 ---
 
@@ -145,4 +160,20 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158
 **!!!DO NOT RELY ON AUTO SORTING!!!     FOLLOW THIS GUIDE:**
 https://rwom.fandom.com/wiki/Mod_Order_Guide
 (Rimthreaded at the bottom.)
+```
+#### For Steam
+```
+-----------------------------------------------------------------------------------------------
+Please read the wiki:
+https://github.com/cseelhoff/RimThreaded/wiki
+
+Here you can find the issues we are working on:
+https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true
+
+You can find a list of incompatible mods here:
+https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility
+
+We would prefer to get bug reports here:
+https://github.com/cseelhoff/RimThreaded/issues/new/choose
+-----------------------------------------------------------------------------------------------
 ```
