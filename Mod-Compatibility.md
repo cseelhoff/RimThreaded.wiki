@@ -62,9 +62,10 @@
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) 
   > Tracked Issues: [#443](https://github.com/cseelhoff/RimThreaded/issues/443)
   > [#461](https://github.com/cseelhoff/RimThreaded/issues/461)
-  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477)   
+  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477)
+  > [#483](https://github.com/cseelhoff/RimThreaded/issues/483)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`4`|`8`|`5`] `2.3.2021`    
+[`4`|`9`|`7`] `18.3.2021`    
 
 * [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
   > Additional testing is required.  
@@ -260,7 +261,7 @@
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`4`|`6`|`1`] `25.2.2021`      
+[`5`|`6`|`1`] `18.3.2021`      
 
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
