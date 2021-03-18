@@ -23,5 +23,3 @@
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/RpJzVX9hqJ8/0.jpg)](https://www.youtube.com/watch?v=RpJzVX9hqJ8 "Rimthreaded Showcase")
 
 ---
-
-**This wiki is still under construction!**
