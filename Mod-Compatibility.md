@@ -106,11 +106,6 @@
 [`14`|`11`|`2`] `18.3.2021`    
   > Currently working on compatibility.   
   > Additional testing is required.   
- 
-* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
-  > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`1`] `18.3.2021`    
 
 ### D
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
@@ -367,4 +362,8 @@
 * [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`6`|`1`|`2`] `8.3.2021`    
+* [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
+  > Tracked Issues: [#320](https://github.com/cseelhoff/RimThreaded/issues/320)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`1`] `18.3.2021`    
 ------------------------------------------------------
