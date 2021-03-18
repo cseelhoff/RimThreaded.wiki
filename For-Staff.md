@@ -175,5 +175,8 @@ https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility
 
 We would prefer to get bug reports here:
 https://github.com/cseelhoff/RimThreaded/issues/new/choose
+
+If you want to donate:
+https://ko-fi.com/rimthreaded
 -----------------------------------------------------------------------------------------------
 ```
