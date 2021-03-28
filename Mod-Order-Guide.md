@@ -350,7 +350,7 @@
 1. Pick Up And Haul (Continued) `Needs to be after "LWM's Deep Storage" according to the mod author.`
 1. Stockpile Stack Limit (Continued) `Needs to be after "Pick Up And Haul (Continued)".`
 1. Architect Expanded – Fences
-1. More Linkables 
+1. More Linkables `Needs to be before "Vanilla Furniture Expanded".`
 1. Vanilla Furniture Expanded
    1. Vanilla Furniture Expanded - Medical Module
    1. Vanilla Furniture Expanded – Security
