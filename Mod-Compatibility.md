@@ -162,6 +162,10 @@
 * [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
 
 ### K 
+* [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
+  > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`1`|`1`] `2.4.2021`    
 
 ### L
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)   
