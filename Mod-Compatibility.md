@@ -46,6 +46,9 @@
 * [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
   > Tracked Issues: [#371](https://github.com/cseelhoff/RimThreaded/issues/371)
 
+* [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)
+  > Tracked Issues: Too many to list.
+
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues: [#389](https://github.com/cseelhoff/RimThreaded/issues/389)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
