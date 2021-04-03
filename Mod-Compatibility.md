@@ -318,7 +318,11 @@
 ### V
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`2`|`4`|`13`] `28.3.2021`      
+[`2`|`4`|`13`] `3.4.2021`      
+
+* [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`1`|`3`|`4`] `3.4.2021`      
 
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
