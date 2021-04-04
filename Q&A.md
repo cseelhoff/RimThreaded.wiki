@@ -169,7 +169,7 @@
 > ("Wiki" role on discord.)   
 > #### Programmer 
 > Wish to contribute code?    
-> ("Baron" rank on discord.)   
+> ("Duke" rank on discord.)   
 > #### Other  
 > [Donate.](https://ko-fi.com/rimthreaded)
 ----------------------------------------
