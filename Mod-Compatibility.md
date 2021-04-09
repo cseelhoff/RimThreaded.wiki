@@ -27,6 +27,7 @@
 * XML mods are always safe to use with RimThreaded.   
 * Experimental mods not released on the steam workshop should be considered as incompatible. 
 * Do not use incompatible mods even if there are no tracked issues.
+* User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`]
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
@@ -234,7 +235,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`10`|`26`|`2`] `4.4.2021`      
   > Tracked Issues: [#447](https://github.com/cseelhoff/RimThreaded/issues/447)  
-  > Throws some errors.
+  > Throws some errors.   
   > Currently working on compatibility.  
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
@@ -265,7 +266,7 @@
 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`5`|`6`|`1`] `18.3.2021`      
+[`5`|`6`|`1`] `9.4.2021`      
   > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
 
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
