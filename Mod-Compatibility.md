@@ -193,11 +193,11 @@
   > Additional testing is required.   
 
 ### M
-* [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640)  
+* [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640) **(Testers couldn't replicate the issues!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`4`|`3`|`18`] `4.4.2021`      
   > Tracked Issues: [#466](https://github.com/cseelhoff/RimThreaded/issues/466)   
-  > Recent update on their end broke compatibility.   
+  > Additional testing is required.   
 
 ### N
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
