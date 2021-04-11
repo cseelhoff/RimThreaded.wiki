@@ -29,20 +29,6 @@
 [D: The Inspector Tool](#G1D)  
 
 ---
-
-# I don't know what to put here...
-
-a
-
-b
-
-c
-
-d
-
-e
-
----
 # A: The Debug Log
 
 <a name="G1A"/>
