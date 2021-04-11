@@ -1,3 +1,4 @@
+---
 # Ranks
 
 ## Emperor
@@ -129,7 +130,7 @@
   * None
 * Promotion criteria:
   * Doing something that warrants punishment.
-
+---
 # Roles
 
 ## Tester
@@ -150,3 +151,4 @@
   * Editing and maintaining the community modpack.
   * Addressing GitHub issues labeled as "Community Modpack".
   * Keeping Wiki management staff up to date about known issues.
+---
