@@ -1,7 +1,19 @@
 ---
 ## Multithreading
 * RimThreaded enables RimWorld to utilize multiple threads and thus greatly increases the speed of the game.
-* [Settings to configure how many threads the game will use.](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use)
+
+## [Total worker threads](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use)
+* This represents the number of threads that RimThreaded will attempt to utilize from your CPU.
+* It is recommended to keep this number at 1-2 times your CPU core count.
+  * Keep in mind that as you go higher, Thread clashes and race conditions will become much more frequent.
+  * Anything above 16 gives rapidly diminishing returns for performance. 
+
+## Timeout 
+* Default: `8000`
+* This represents the time in milliseconds threads will try to process requests and calls.
+* It is recommended to keep this at the default unless for testing purposes to allow larger requests to be processed and not cause a thread restart.
+  * An example of a large request is an endgame raid.
+  * Do not set this value too high, As it may mask certain errors that might be important from being displayed in the debug log.
 
 ## Speed Controls
 * Settings to configure desired TPS for each speed setting.  
@@ -12,16 +24,6 @@
 | 2 >> | "Fast" | `3` = Fs  | Fs * 60 = Ft | Ft = 180 |
 | 3 >>> | "Superfast | `12` = Ss | Ss * 60 = St | St = 720 |
 | 4 >>>> | "Ultrafast" | `150` = Us | Us * 60 = Ut| Ut = 9000 |
-
-## TPS Meter
-* RimThreaded adds a TPS meter similar to [TicksPerSecond.](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks) (Do not use TicksPerSecond with RimThreaded!)
-
-## Ultra Fast Speed.
-* Press "4" on your keyboard to use.
-* Similar to [Smart Speed.](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) (Do not use Smart Speed with RimThreaded!)
-
-## Bypass Forced Slowdown
-* When a forced slowdown happens just hit your desired speed again.
 
 ## Disable slowdown on combat
 * Default: `False`
@@ -38,4 +40,14 @@
 
 ## Potential RimThreaded mod conflicts  
 * This window will display method names that might conflict or cause issues with RimThreaded. With a medium-to-large modlist, This is probably going to have some things listed. If it's not too bad and you've read the wiki, it should be fine to ignore them.  
+---
+## Bypass Forced Slowdown
+* When a forced slowdown happens just hit your desired speed again.
+
+## TPS Meter
+* RimThreaded adds a TPS meter similar to [TicksPerSecond.](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks) (Do not use TicksPerSecond with RimThreaded!)
+
+## Ultra Fast Speed.
+* Press "4" on your keyboard to use.
+* Similar to [Smart Speed.](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) (Do not use Smart Speed with RimThreaded!)
 ---
