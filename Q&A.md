@@ -14,19 +14,40 @@
 
 ----------------------------------------
 
-* [Basic]()
+* [Basic](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#basic)
+  * [Can RimThreaded be added mid-game?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-rimthreaded-be-added-mid-game)
+  * [Can RimThreaded be removed mid-game?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-rimthreaded-be-removed-mid-game)
+  * [What does this mod do?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-does-this-mod-do)
+  * [Does this mod even work?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#does-this-mod-even-work)
 
-* [Load Order]()
+* [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
+  * [Where in my mod list do i put RimThreaded?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-in-my-mod-list-do-i-put-rimthreaded)
+  * [How do i order my mods?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-order-my-mods)
+  * [Can i just auto sort my mods?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-i-just-auto-sort-my-mods)
+  * [What mod organizer should i use?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-mod-organizer-should-i-use)
 
-* [Compatible Mods]()
+* [Compatible Mods](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#compatible-mods)
+  * [Where can i find a mod list with compatible mods?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-can-i-find-a-mod-list-with-compatible-mods)
+  * [Which mods are incompatible?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#which-mods-are-incompatible)
 
-* [Bug Reporting]()
+* [Bug Reporting](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#bug-reporting)
+  * [How do i make a bug report?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-make-a-bug-report)
+  * [What logs should my bug report include?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-logs-should-my-bug-report-include)
+  * [Where are the error logs?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 
-* [Saves]()
+* [Saves](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#saves)
+  * [My save is broken, What do i do?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#my-save-is-broken-what-do-i-do)
+  * [How do i back-up my saves?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-back-up-my-saves)
 
-* [Settings]()
+* [Settings](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#settings)
+  * [How many threads should i use?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use)
+  * [How do i find out how many cores my PC has?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-find-out-how-many-cores-my-pc-has)
+  * [What delay should i put on the thread timeout?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-delay-should-i-put-on-the-thread-timeout)
 
-* [Other]()
+* [Other](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#other)
+  * [Where is the local mods folder?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-is-the-local-mods-folder)
+  * [How can i help?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-can-i-help)
+
 ----------------------------------------
 
 # Basic
