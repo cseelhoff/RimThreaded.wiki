@@ -1,3 +1,5 @@
+---
+
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * For Users
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
@@ -9,7 +11,6 @@
     * [Recommended Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
-
 
 ----------------------------------------
 
