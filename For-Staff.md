@@ -79,9 +79,9 @@
 **Please see:**
 
 **Our new wiki:**
-https://github.com/cseelhoff/RimThreaded/wiki
+<https://github.com/cseelhoff/RimThreaded/wiki>
 
-#faq , #mod-incompatibility , #misc-mod-incompatibility , #known-issues , #rules .
+#wiki , #mod-incompatibility , #misc-mod-incompatibility , #known-issues , #rules .
 &
 Pinned messages on #troubleshooting for a stable community mod-list & a mod load order guide.
 
@@ -99,9 +99,9 @@ AppData\LocalLow\Ludeon Studios\Rimworld by Ludeon Studios\Player.log
 AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
 
 **Recommended mod management tool:**
-https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158
+<https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158>
 **!!!DO NOT RELY ON AUTO SORTING!!!     FOLLOW THIS GUIDE:**
-https://rwom.fandom.com/wiki/Mod_Order_Guide
+<https://rwom.fandom.com/wiki/Mod_Order_Guide>
 (Rimthreaded at the bottom.)
 ```
 #### For Steam
