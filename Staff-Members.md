@@ -23,6 +23,14 @@
 
 ---
 
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Stellarchs.JPG "")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Consuls.JPG "")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Dukes.JPG "")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Counts.JPG "Admins")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Moderators.JPG "Moderators")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Acolytes.JPG "")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Yeomans.JPG "")
+
 |**Discord**            |**GitHub**       |**Steam**      |**Rank**     |**Role 1** |**Role 2** |**Extra**|
 | --------------------- | --------------- | ------------- | ----------- | --------- | --------- | ------- |
 |Major Hoff#9869        |cseelhoff        |Major Hoff     |Stellarch    |
