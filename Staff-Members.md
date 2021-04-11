@@ -1,5 +1,26 @@
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff%202.jpg "RimThreaded")
 
+---
+
+* [Home](https://github.com/cseelhoff/RimThreaded/wiki)
+* [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
+  * Wiki
+    * [Wiki Files](https://github.com/Niilo007/RimThreaded-Stuff)
+  * Guides
+    * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
+    * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
+    * [dnSpy Guide For RT](https://drive.google.com/file/d/1spCPwnnrcUMkKpIo-SCPNwHocXyYOHAa/view)
+  * Projects
+    * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
+      * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
+    * [Testing To Do List](https://github.com/cseelhoff/RimThreaded/projects/2?fullscreen=true)
+    * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
+  * Staff, Roles & Promotions
+    * [Ranks & Roles](https://github.com/cseelhoff/RimThreaded/wiki/Ranks-&-Roles)
+    * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
+
+---
+
 |**Discord**            |**GitHub**       |**Steam**      |**Rank**     |**Role 1** |**Role 2** |**Extra**|
 | --------------------- | --------------- | ------------- | ----------- | --------- | --------- | ------- |
 |Major Hoff#9869        |cseelhoff        |Major Hoff     |Stellarch    |
@@ -50,3 +71,4 @@
 |                       |                 |               |Visitor      |
 | --------------------- | --------------- | ------------- | ------------| --------- | --------- | ------- |
 |                       |                 |               |Prisoner     |
+---
