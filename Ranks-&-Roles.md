@@ -155,20 +155,20 @@
 
 ## Tester
 * Jobs:
-  * Finding RimThreaded bugs and making GitHub issues.
+  * Finding RimThreaded bugs and [making GitHub issues.](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * Testing reported GitHub issues and leaving comments with more info.
-  * Testing preview versions of RimThreaded and making GitHub issues of bugs.
+  * Testing preview versions of RimThreaded and [making GitHub issues of bugs.](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * Keeping Wiki management staff up to date about known issues.
 
 ## Wiki
 * Jobs:
   * Editing and maintaining the Wiki with relevant and up to date information.
-  * Moderating and sorting GitHub issues.
+  * Moderating and sorting [GitHub issues.](https://github.com/cseelhoff/RimThreaded/issues)
   * Keeping other staff up to date about known issues.
 
 ## Modpack
 * Jobs:
-  * Editing and maintaining the community modpack.
+  * Editing and maintaining the [community modpack.](https://github.com/pastorismylord/Community-Modpack)
   * Addressing GitHub issues labeled as "Community Modpack".
   * Keeping Wiki management staff up to date about known issues.
 ---
