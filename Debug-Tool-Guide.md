@@ -19,14 +19,23 @@
 
 ---
 
+* The Basics
+  * [A: The Debug Log](#G1A)  
+  * [B: The View Settings Menu](#G1B)  
+  * [C: The Debug Actions Menu](#G1C)   
+  * [D: The Inspector Tool](#G1D)  
+
+---
+
 ![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/G1.jpg)
 
 ---
 
-[A: The Debug Log](#G1A)  
-[B: The View Settings Menu](#G1B)  
-[C: The Debug Actions Menu](#G1C)   
-[D: The Inspector Tool](#G1D)  
+* The Basics
+  * A: The Debug Log
+  * [B: The View Settings Menu](#G1B)  
+  * [C: The Debug Actions Menu](#G1C)   
+  * [D: The Inspector Tool](#G1D)  
 
 ---
 # A: The Debug Log
@@ -41,10 +50,11 @@
 
 ---
 
-[A: The Debug Log](#G1A)    
-B: The View Settings Menu    
-[C: The Debug Actions Menu](#G1C)    
-[D: The Inspector Tool](#G1D)   
+* The Basics
+  * [A: The Debug Log](#G1A)  
+  * B: The View Settings Menu 
+  * [C: The Debug Actions Menu](#G1C)   
+  * [D: The Inspector Tool](#G1D)  
 
 ---
 
@@ -59,10 +69,11 @@ B: The View Settings Menu
 
 ---
 
-[A: The Debug Log](#G1A)    
-[B: The View Settings Menu](#G1B)      
-C: The Debug Actions Menu     
-[D: The Inspector Tool](#G1D)    
+* The Basics
+  * [A: The Debug Log](#G1A)  
+  * [B: The View Settings Menu](#G1B)  
+  * C: The Debug Actions Menu  
+  * [D: The Inspector Tool](#G1D)   
 
 ---
 
@@ -78,10 +89,11 @@ C: The Debug Actions Menu
 
 ---
 
-[A: The Debug Log](#G1A)    
-[B: The View Settings Menu](#G1B)    
-[C: The Debug Actions Menu](#G1C)     
-D: The Inspector Tool 
+* The Basics
+  * [A: The Debug Log](#G1A)  
+  * [B: The View Settings Menu](#G1B)  
+  * [C: The Debug Actions Menu](#G1C)   
+  * D: The Inspector Tool
 
 ---
 
@@ -95,9 +107,10 @@ D: The Inspector Tool
 
 ---
 
-[A: The Debug Log](#G1A)  
-[B: The View Settings Menu](#G1B)  
-[C: The Debug Actions Menu](#G1C)   
-[D: The Inspector Tool](#G1D)  
+* The Basics
+  * [A: The Debug Log](#G1A)  
+  * [B: The View Settings Menu](#G1B)  
+  * [C: The Debug Actions Menu](#G1C)   
+  * [D: The Inspector Tool](#G1D)  
 
 ---
