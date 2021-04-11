@@ -1,6 +1,7 @@
 # **Welcome to the RimThreaded wiki!**
 
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RimThreaded%20Logo.jpg "RimThreaded")
+
 ---
 
 * For Users
@@ -32,6 +33,7 @@
     * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 
 ---
+
 ### Videos About RimThreaded
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/RpJzVX9hqJ8/0.jpg)](https://www.youtube.com/watch?v=RpJzVX9hqJ8 "Rimthreaded Showcase")
