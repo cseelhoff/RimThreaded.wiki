@@ -1,10 +1,20 @@
 ---
 ## Multithreading
 * RimThreaded enables RimWorld to utilize multiple threads and thus greatly increases the speed of the game.
+## Bypass Forced Slowdown
+* When a forced slowdown happens just hit your desired speed again.
+
+## TPS Meter
+* RimThreaded adds a TPS meter similar to [TicksPerSecond.](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks) (Do not use TicksPerSecond with RimThreaded!)
+
+## Ultra Fast Speed.
+* Press "4" on your keyboard to use.
+* Similar to [Smart Speed.](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) (Do not use Smart Speed with RimThreaded!)
+---
 
 ## [Total worker threads](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use)
-* This represents the number of threads that RimThreaded will attempt to utilize from your CPU.
-* It is recommended to keep this number at 1-2 times your CPU core count.
+* This represents the number of threads that RimThreaded will attempt to utilize from [your CPU.](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-find-out-how-many-cores-my-pc-has)
+* It is recommended to keep this number at 1-2 times [your CPU core count.](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-find-out-how-many-cores-my-pc-has)
   * Keep in mind that as you go higher, Thread clashes and race conditions will become much more frequent.
   * Anything above 16 gives rapidly diminishing returns for performance. 
 
@@ -40,14 +50,4 @@
 
 ## Potential RimThreaded mod conflicts  
 * This window will display method names that might conflict or cause issues with RimThreaded. With a medium-to-large modlist, This is probably going to have some things listed. If it's not too bad and you've read the wiki, it should be fine to ignore them.  
----
-## Bypass Forced Slowdown
-* When a forced slowdown happens just hit your desired speed again.
-
-## TPS Meter
-* RimThreaded adds a TPS meter similar to [TicksPerSecond.](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks) (Do not use TicksPerSecond with RimThreaded!)
-
-## Ultra Fast Speed.
-* Press "4" on your keyboard to use.
-* Similar to [Smart Speed.](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) (Do not use Smart Speed with RimThreaded!)
 ---
