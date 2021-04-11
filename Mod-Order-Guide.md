@@ -27,34 +27,34 @@
 ---
 
 ## Categories
-1. Pre Core
-2. Core
-3. Special
-4. Libraries
-5. Special
-6. Map Gen
-7. Factions Only
-8. Traits & Trait Slots
-9. Special
-10. Med Bills & Parts
-11. [Special] 
-12. Behaviour /  
-    1. Behaviour / Pawns /
-    2. Behaviour / Behaviour /
-    3. Behaviour / Audio / Music ♫ /
-    4. Behaviour / Settings /
-    5. Behaviour / Comms 📡 /
-    6. Behaviour / Areas /
-    7. Behaviour / Bills /
-    8. Behaviour / Render /
-    9. Behaviour / Events ✉ /
-    10. Behaviour / Menus /
-    11. Behaviour / Textures ░ /
-    12. Behaviour / UI /
-    13. Behaviour / Patch /
-13. Item / Building Mods
-14. Animal Mods
-15. Bottom
+1. [Pre Core](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#1-pre-core)
+2. [Core](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#2-core)
+3. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#3-special)
+4. [Libraries](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#4-libraries)
+5. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#5-special)
+6. [Map Gen](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#6-map-gen)
+7. [Factions Only](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#7-factions-only)
+8. [Traits & Trait Slots](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#8-traits--trait-slots)
+9. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#9-special)
+10. [Med Bills & Parts](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#10-med-bills--parts)
+11. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#11-special)
+12. [Behaviour /  ](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour)
+    1. [Behaviour / Pawns /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--pawns-)
+    2. [Behaviour / Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--behaviour-)
+    3. [Behaviour / Audio / Music ♫ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--audio--music--)
+    4. [Behaviour / Settings /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--settings-)
+    5. [Behaviour / Comms 📡 /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--comms--)
+    6. [Behaviour / Areas /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--areas-)
+    7. [Behaviour / Bills /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--bills-)
+    8. [Behaviour / Render /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--render-)
+    9. [Behaviour / Events ✉ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--events--)
+    10. [Behaviour / Menus /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--menus-)
+    11. [Behaviour / Textures ░ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--textures--)
+    12. [Behaviour / UI /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--ui-)
+    13. [Behaviour / Patch /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--patch-)
+13. [Item / Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)
+14. [Animal Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
+15. [Bottom](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#15-bottom)
 
 ---
 
