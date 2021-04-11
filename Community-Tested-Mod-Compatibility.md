@@ -45,7 +45,7 @@
 #### E
 * [EdB Prepare Carefully]()
 #### F
-* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033&searchtext=Fluffy%27s+Breakdown)
+* []()
 #### G
 * [Giddy-up! Core]()
 * [Giddy-up! Battle Mounts]()
@@ -65,6 +65,7 @@
 #### M
 * []()
 #### N
+* []()
 #### O
 * []()
 #### P
@@ -81,7 +82,6 @@
 * []()
 #### V
 * [Vanilla Traits Expanded]()
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
 #### W
 * []()
 #### X
