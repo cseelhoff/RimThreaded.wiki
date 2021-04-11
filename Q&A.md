@@ -154,7 +154,7 @@
 ----------------------------------------
 
 ### What delay should i put on the thread timeout?
-> We recommend 6000 ms.  
+> We recommend 8000 ms.  
 > If you have issues, Try increasing it.
 
 ----------------------------------------
