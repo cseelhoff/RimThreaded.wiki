@@ -4,8 +4,9 @@
 
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * [Known Issues](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)
-* [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
+* [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
+* [Ranks & Roles](https://github.com/cseelhoff/RimThreaded/wiki/Ranks-&-Roles)
 
 ### Useful Links For Staff
 
@@ -35,73 +36,6 @@
 * Heavily modded RT stability demo
 * Some extreme RT vs vanilla comparisons
 * Showcasing popular mods working with RT
-
-
-
-## Rank Promotion Criteria
-
-### Visitor
-* Joined the community.
-
-### Colonist
-* Is active in the community.  
-/
-* Has submitted at least 1 GitHub issue.  
-/  
-* Is valuable to the community.
-
-### Freeholder
-* Has been Colonist for some time.  
-&
-* Is active in the community.  
-&  
-  * Has submitted at least 1 GitHub issue.  
-  /
-  * Is valuable to the community.
-
-### Yeoman
-* Has been Freeholder for some time.  
-& 
-* Is active in the community.  
-&
-* Has helped new community members by answering questions.  
-&  
-* Has helped with testing or similar. 
-
-### Acolyte
-* Has been Yeoman for some time.  
-& 
-  * Has a "Tester", "Wiki" or "Modpack" role. And is active with the tasks of that role.   
-  /
-  * Has proven them self to be valuable to the community.  
-
-### Knight
-* Has been Acolyte for some time.  
-
-### Praetor
-* Has been Knight for some time.  
-
-### Baron
-* Has been Praetor for some time.  
-& 
-* Has proven them self to be trustworthy & valuable to the community.
-
-### Count
-* Has been Baron for some time.  
-& 
-* Has proven them self to be extraordinarily trustworthy & valuable to the community.
-
-### Duke
-* Has contributed to the development of RimThreaded at least once.
-
-### Consul
-* Has contributed to the development of RimThreaded.
-
-### Stellarch
-* Reserved for Major Hoff
-
-### Emperor
-* Reserved for Tynan Sylvester
 
 ---
 
