@@ -1,6 +1,7 @@
 ---
 ## Multithreading
 * RimThreaded enables RimWorld to utilize multiple threads and thus greatly increases the speed of the game.
+
 ## Bypass Forced Slowdown
 * When a forced slowdown happens just hit your desired speed again.
 
@@ -13,12 +14,14 @@
 ---
 
 ## [Total worker threads](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use)
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Worker%20Threads.JPG "Worker Threads")
 * This represents the number of threads that RimThreaded will attempt to utilize from [your CPU.](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-find-out-how-many-cores-my-pc-has)
 * It is recommended to keep this number at 1-2 times [your CPU core count.](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-find-out-how-many-cores-my-pc-has)
   * Keep in mind that as you go higher, Thread clashes and race conditions will become much more frequent.
   * Anything above 16 gives rapidly diminishing returns for performance. 
 
 ## Timeout 
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Timeout.JPG "Timeout")
 * Default: `8000`
 * This represents the time in milliseconds threads will try to process requests and calls.
 * It is recommended to keep this at the default unless for testing purposes to allow larger requests to be processed and not cause a thread restart.
@@ -26,6 +29,7 @@
   * Do not set this value too high, As it may mask certain errors that might be important from being displayed in the debug log.
 
 ## Speed Controls
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Speed%20Settings.JPG "Speed Controls")
 * Settings to configure desired TPS for each speed setting.  
 
 | Speed || Default Setting | TPS Calculation | Default TPS |
@@ -35,19 +39,23 @@
 | 3 >>> | "Superfast | `12` = Ss | Ss * 60 = St | St = 720 |
 | 4 >>>> | "Ultrafast" | `150` = Us | Us * 60 = Ut| Ut = 9000 |
 
-## Disable slowdown on combat
-* Default: `False`
-* Stops the game from automatically switching to Normal speed when combat occurs.   
-* A form of [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453) is included in RimThreaded. (Do not use No Forced Slowdown with RimThreaded!)
-
 ## Disable alert updates at 4x speed
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Setting1.JPG "4x speed")
 * Default: `False`
 * Self-explanatory, Do not show alerts when in 4x speed.  
 
 ## Disable thread/worker limit (debugging)
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Setting2.JPG "thread/worker limit")
 * Default: `False`
 * Don't touch this unless you know what you're doing.   
 
+## Disable slowdown on combat
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Setting3.JPG "slowdown on combat")
+* Default: `False`
+* Stops the game from automatically switching to Normal speed when combat occurs.   
+* A form of [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453) is included in RimThreaded. (Do not use No Forced Slowdown with RimThreaded!)
+
 ## Potential RimThreaded mod conflicts  
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Conflict%20Box.JPG "Conflicts")
 * This window will display method names that might conflict or cause issues with RimThreaded. With a medium-to-large modlist, This is probably going to have some things listed. If it's not too bad and you've read the wiki, it should be fine to ignore them.  
 ---
