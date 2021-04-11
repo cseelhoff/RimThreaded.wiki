@@ -26,7 +26,7 @@
 
 ---
 
-## Categories
+# Categories
 1. [Pre Core](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#1-pre-core)
 2. [Core](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#2-core)
 3. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#3-special)
