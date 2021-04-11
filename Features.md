@@ -1,6 +1,7 @@
 ---
 ## Multithreading
-* Settings to configure how many threads the game will use.
+* Settings to configure how many threads the game will use.   
+https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-many-threads-should-i-use
 
 ## Speed Controls
 * Ultra fast speed. Similar to [Smart Speed.](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) (Do not use Smart Speed with RimThreaded!)
@@ -19,3 +20,17 @@
 ## TPS Meter
 * RimThreaded adds a TPS meter similar to [TicksPerSecond.](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984&searchtext=ticks) (Do not use TicksPerSecond with RimThreaded!)
 ---
+## Disable Alerts at 4x Speed
+* Self-explanatory, do not show alerts when in 4x speed.  
+* Default False.
+
+## Disable Thread/Worker Limit
+* Don't touch this unless you know what you're doing.   
+* Default False.
+
+## Disable Slowdown on Combat
+* Stop the game from automatically switching to Normal speed when combat occurs.   
+* Default False
+
+## Potential RimThreaded Mod Conflicts
+This window will display method names that might conflict or cause issues with RimThreaded. With a medium-to-large modlist, this is probably going to have some things listed. If it's not too bad and you've read the wiki, it should be fine to ignore them.
