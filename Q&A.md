@@ -1,4 +1,4 @@
----
+----------------------------------------
 
 * [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * For Users
@@ -14,6 +14,23 @@
 
 ----------------------------------------
 
+* [Basic]()
+
+* [Load Order]()
+
+* [Compatible Mods]()
+
+* [Bug Reporting]()
+
+* [Saves]()
+
+* [Settings]()
+
+* [Other]()
+----------------------------------------
+
+# Basic
+
 ### Can RimThreaded be added mid-game?
 
 > Yes!
@@ -26,6 +43,22 @@
 
 ----------------------------------------
 
+### What does this mod do?
+
+> This mod greatly increases performance by multi threading the game.
+>
+> See the [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features) page for more details.
+----------------------------------------
+
+### Does this mod even work?
+
+> Yes.    
+> RimThreaded has come a long way, But there is still a lot of work to do!
+
+----------------------------------------
+
+# Load Order
+
 ### Where in my mod list do i put RimThreaded?
 
 > At the very bottom of the list.
@@ -33,6 +66,29 @@
 > [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
 
 ----------------------------------------
+
+### How do i order my mods?
+
+> [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
+>
+> And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
+
+----------------------------------------
+
+### Can i just auto sort my mods?
+> **DO NOT RELY ON AUTO SORTING!**
+>
+> **FOLLOW [THIS GUIDE!](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
+>
+> Place RimThreaded at the bottom of the list!
+
+----------------------------------------
+
+### What mod organizer should i use?
+> We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
+
+----------------------------------------
+# Compatible Mods
 
 ### Where can i find a mod list with compatible mods?
 
@@ -48,20 +104,7 @@
 
 ----------------------------------------
 
-### What does this mod do?
-
-> This mod greatly increases performance by multi threading the game.
->
-> See the [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features) page for more details.
-
-----------------------------------------
-
-### Does this mod even work?
-
-> Yes.    
-> RimThreaded has come a long way, But there is still a lot of work to do!
-
-----------------------------------------
+# Bug Reporting
 
 ### How do i make a bug report?
 
@@ -95,32 +138,7 @@
 
 ----------------------------------------
 
-### How do i order my mods?
-
-> [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
->
-> And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
-
-----------------------------------------
-
-### What mod organizer should i use?
-> We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
-
-----------------------------------------
-
-### Can i just auto sort my mods?
-> **DO NOT RELY ON AUTO SORTING!**
->
-> **FOLLOW [THIS GUIDE!](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
->
-> Place RimThreaded at the bottom of the list!
-
-----------------------------------------
-
-### Where is the local mods folder?
-> SteamLibrary\steamapps\common\RimWorld\Mods
-
-----------------------------------------
+# Saves
 
 ### My save is broken, What do i do?
 
@@ -143,6 +161,8 @@
 >**To access "AppData" search:** %appdata%
 
 ----------------------------------------
+
+# Settings
 
 ### How many threads should i use?
 > Set the amount of threads according to this:
@@ -170,6 +190,13 @@
 ### What delay should i put on the thread timeout?
 > We recommend 8000 ms.  
 > If you have issues, Try increasing it.
+
+----------------------------------------
+
+# Other
+
+### Where is the local mods folder?
+> SteamLibrary\steamapps\common\RimWorld\Mods
 
 ----------------------------------------
 
