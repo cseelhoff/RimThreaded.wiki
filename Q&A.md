@@ -144,7 +144,7 @@
 > | 4 | 8 | 8 | Goldilocks zone. |
 > | 8 | 8 | 8 | Goldilocks zone. |
 > | 8 | 16 | 8 - 16 | Goldilocks zone. |
-> | 16 | 32 | 8 - 32 | Using more than 16 threads will give diminishing returns. |
+> | 16 | 32 | 8 - 32 | Expect diminishing returns. |
 
 ----------------------------------------
 
