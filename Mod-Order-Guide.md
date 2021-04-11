@@ -26,6 +26,38 @@
 
 ---
 
+## Categories
+1. Pre Core
+2. Core
+3. Special
+4. Libraries
+5. Special
+6. Map Gen
+7. Factions Only
+8. Traits & Trait Slots
+9. Special
+10. Med Bills & Parts
+11. [Special] 
+12. Behaviour /  
+    1. Behaviour / Pawns /
+    2. Behaviour / Behaviour /
+    3. Behaviour / Audio / Music ♫ /
+    4. Behaviour / Settings /
+    5. Behaviour / Comms 📡 /
+    6. Behaviour / Areas /
+    7. Behaviour / Bills /
+    8. Behaviour / Render /
+    9. Behaviour / Events ✉ /
+    10. Behaviour / Menus /
+    11. Behaviour / Textures ░ /
+    12. Behaviour / UI /
+    13. Behaviour / Patch /
+13. Item / Building Mods
+14. Animal Mods
+15. Bottom
+
+---
+
 # Info
  
 * Some mods need to be loaded in a very specific order! **Read the workshop descriptions of the mods you are adding!**  
@@ -187,7 +219,7 @@
 1. Raiders Never Die (Continued)
 1. Hunt for Me
 
-### 12. Behaviour /
+### 12. Behaviour / Behaviour /
 1. The Harvest
 1. Faction Resources
 1. Faster Aging
