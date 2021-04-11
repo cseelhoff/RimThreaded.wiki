@@ -1,73 +1,152 @@
 # Ranks
-## Count
-* Jobs
-  * Contributing code to RimThreaded
-  * Managing the RimThreaded GitHub page
-  * Managing the RimThreaded steam workshop page
-  * Optional secondary jobs (Tester / Wiki)
-## Baron
+
+## Emperor
+* Jobs:
+  * None
+* Promotion criteria:
+  * Reserved for Tynan Sylvester
+
+## Stellarch
+* Jobs:
+  * Contributing code to RimThreaded.
+  * Managing the RimThreaded GitHub page.
+  * Managing the RimThreaded steam workshop page.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Reserved for Major Hoff
+
+## Consul
 #### Mod contributor
-* Jobs
-  * Contributing code to RimThreaded
-  * Optional secondary jobs (Tester / Wiki)
-## Praetor
+* Jobs:
+  * Contributing code to RimThreaded.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has and is contributing to the development of RimThreaded.
+
+## Duke
+#### Mod contributor
+* Jobs:
+  * Contributing code to RimThreaded.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has contributed to the development of RimThreaded.
+
+## Count
 #### Admin
-* Jobs
-  * Moderating the Discord
-  * Editing and maintaining the channels and roles on Discord
-  * Optional secondary jobs (Tester / Wiki)
-## Knight
+* Jobs:
+  * Moderating the Discord.
+  * Editing and maintaining the channels and roles on Discord.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has been Baron for some time.  
+  &
+  * Has proven them self to be extraordinarily trustworthy & valuable to the community.
+
+## Baron
 #### Moderator
-* Jobs
-  * Moderating the Discord
-  * Optional secondary jobs (Tester / Wiki)
-* Promotion criteria
-  * Is doing a lot to help the RimThreaded community in some significant way
-  * Is trusted and has been a part of the community for some time
-  * Is consistently active in the community
+* Jobs:
+  * Moderating the Discord.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has been Praetor for some time.  
+  &
+  * Is doing a lot to help the RimThreaded community in some significant way.  
+  &
+  * Is trusted and has been a part of the community for some time.  
+  &
+  * Is consistently active in the community.  
+  &
+  * Has proven them self to be trustworthy and valuable to the community.  
+
+## Praetor
+* Jobs:
+  *
+* Promotion criteria:
+  * Has been Knight for some time.
+
+## Knight
+* Jobs:
+  *
+* Promotion criteria:
+  * Has been Acolyte for some time.
+
 ## Acolyte
-* Jobs
-  * Helping members above and below them
-  * Optional secondary jobs (Tester / Wiki)
-* Promotion criteria
-  * Is doing a lot to help the RimThreaded community in some significant way
-  * Is active in the community
+* Jobs:
+  * Helping members above and below them.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has been Yeoman for some time.  
+  &
+  * Is doing a lot to help the RimThreaded community in some significant way.  
+  &
+  * Is active in the community.  
+  &
+    * Has a "Tester", "Wiki" or "Modpack" role. And is active with the tasks of that role.  
+    /
+    * Has proven them self to be valuable to the community.  
+
 ## Yeoman
-* Jobs
-  * Helping new community members
-  * Optional secondary jobs (Tester / Wiki)
-* Promotion criteria
-  * Is helping the RimThreaded community in some significant way
+* Jobs:
+  * Helping new community members.
+  * Optional secondary jobs. (Tester / Wiki)
+* Promotion criteria:
+  * Has been Freeholder for some time.  
+  &
+  * Is helping the RimThreaded community in some significant way.  
+  &
+  * Is active in the community.  
+  &
+  * Has helped new community members by answering questions.  
+  &
+  * Has helped with testing or similar.  
+
 ## Freeholder
-* Jobs
-  * Helping new community members
-* Promotion criteria
-  * Submitting at least one GitHub issue
-  * Is helping the RimThreaded community in some way
+* Jobs:
+  * Helping new community members.  
+* Promotion criteria:
+  * Has been Colonist for some time.  
+  &
+  * Is active in the community.  
+  &
+    * Has submitted at least 1 GitHub issue.  
+    / 
+    * Is valuable to the community.  
+
 ## Colonist
-* Promotion criteria
-  * Doing the bare minimum that can be considered helpful
+* Jobs:
+  * None
+* Promotion criteria:
+  * Doing the bare minimum that can be considered helpful.
+
 ## Visitor
-* Promotion criteria
-  * Joining the discord
+* Jobs:
+  * None
+* Promotion criteria:
+  * Joining the discord.
+
 ## Prisoner
-* Promotion criteria
-  * Doing something that warrants punishment
+* Jobs:
+  * None
+* Promotion criteria:
+  * Doing something that warrants punishment.
 
 # Roles
+
 ## Tester
-* Jobs
-  * Finding RimThreaded bugs and making GitHub issues
-  * Testing reported GitHub issues and leaving comments with more info
-  * Testing preview versions of RimThreaded and making GitHub issues of bugs
-  * Keeping Wiki management staff up to date about known issues
+* Jobs:
+  * Finding RimThreaded bugs and making GitHub issues.
+  * Testing reported GitHub issues and leaving comments with more info.
+  * Testing preview versions of RimThreaded and making GitHub issues of bugs.
+  * Keeping Wiki management staff up to date about known issues.
+
 ## Wiki
-* Jobs
-  * Editing and maintaining the Wiki with relevant and up to date information
-  * Moderating and sorting GitHub issues
-  * Keeping other staff up to date about known issues
+* Jobs:
+  * Editing and maintaining the Wiki with relevant and up to date information.
+  * Moderating and sorting GitHub issues.
+  * Keeping other staff up to date about known issues.
+
 ## Modpack
-* Jobs
-  * Editing and maintaining the community modpack
-  * Addressing GitHub issues labeled as "Community Modpack"
-  * Keeping Wiki management staff up to date about known issues
+* Jobs:
+  * Editing and maintaining the community modpack.
+  * Addressing GitHub issues labeled as "Community Modpack".
+  * Keeping Wiki management staff up to date about known issues.
