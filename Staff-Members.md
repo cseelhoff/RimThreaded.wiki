@@ -22,6 +22,87 @@
     * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
 
 ---
+## Stellarch
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Stellarchs.JPG "")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|Major Hoff#9869        |cseelhoff        |Major Hoff     |
+
+## Consul
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Consuls.JPG "")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|Paccy Mad PacMan#1022  |MadPacMan        |               |Tester     |       
+
+
+## Duke
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Dukes.JPG "")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|ken#1397               |                 |               |
+|Jon#6276               |JonM0            |Noj            |    
+|KiameV#4119            |                 |Kiame Vivacity |         
+|bookdude13#0214        |                 |               |
+|JoJo#3054              |                 |               |       
+|Chrislua#8559          |                 |               |  
+
+## Count 
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Counts.JPG "Admins")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|IcyBlackAgeis#0667     |Firebirdss80     |IcyBlackAgeis  |
+|cat#2147               |thefriendlycacti |               |
+
+## Baron 
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Moderators.JPG "Moderators")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|Niilo007 / nikos#5469  |Niilo007         |nikos          |Wiki       |Tester     |
+|Pandemic2020#5501      |Pandemic223      |               |Tester     |Wiki       |
+|ZerosAesyr#3090        |pastorismylord   |ZerosAesyr     |Modpack    |Tester     |         
+|DeamonSol#5241         |                 |               |
+|Shamus O'Reilly#1120   |                 |               |
+|Tschuangtse#5080       |                 |               |
+|Nolo#4325              |                 |               |
+
+## Praetor
+
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|                       |                 |               |           |           |         |
+## Knight       
+
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|                       |                 |               |           |           |         |
+## Acolyte    
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Acolytes.JPG "")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |  
+|Judd#0288              |                 |               |Tester     |
+|callikillme#8744       |bababooeyy       |               |Tester     |
+|Mike_fish.#9317        |                 |               |
+|P4ladin_#0270          |                 |               |
+|Maarx#5247             |                 |               |
+
+## Yeoman   
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Yeomans.JPG "")
+|**Discord**            |**GitHub**       |**Steam**      |**Role 1** |**Role 2** |**Extra**|
+| --------------------- | --------------- | ------------- | --------- | --------- | ------- |
+|blubber dog#1085       |                 |               |
+|Cloudy#6041            |                 |               |
+|Deathawaits4#9569      |                 |               |
+|Imranfish#9521         |                 |               |Tester     |
+|LiterallyAPancake#1449 |                 |               |Tester     |
+|Nextia#0001            |                 |               |
+|Punderful#1739         |                 |               |
+|Deviant#8000           |Eldulac          |               |Tester     |
+
+## Freeholder
+## Colonist     
+## Visitor      
+## Prisoner     
+---
 
 <!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Stellarchs.JPG "")
@@ -33,7 +114,7 @@
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Staff/Yeomans.JPG "")
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
-
+<!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
 |**Discord**            |**GitHub**       |**Steam**      |**Rank**     |**Role 1** |**Role 2** |**Extra**|
 | --------------------- | --------------- | ------------- | ----------- | --------- | --------- | ------- |
 |Major Hoff#9869        |cseelhoff        |Major Hoff     |Stellarch    |
@@ -85,3 +166,4 @@
 | --------------------- | --------------- | ------------- | ------------| --------- | --------- | ------- |
 |                       |                 |               |Prisoner     |
 ---
+##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
