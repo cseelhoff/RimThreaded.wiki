@@ -52,7 +52,7 @@
 | 2 >> | "Fast" | `3` = Fs  | Fs * 60 = Ft | Ft = 180 |
 | 3 >>> | "Superfast | `12` = Ss | Ss * 60 = St | St = 720 |
 | 4 >>>> | "Ultrafast" | `150` = Us | Us * 60 = Ut| Ut = 9000 |
-
+<!--######################################################################################### 2.0 Features
 ## Disable alert updates at 4x speed
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Setting1.JPG "4x speed")
 * Default: `False`
@@ -68,7 +68,7 @@
 * Default: `False`
 * Stops the game from automatically switching to Normal speed when combat occurs.   
 * A form of [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453) is included in RimThreaded. (Do not use No Forced Slowdown with RimThreaded!)
-
+######################################################################################### 2.0 Features -->
 ## Potential RimThreaded mod conflicts  
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/Conflict%20Box.JPG "Conflicts")
 * This window will display method names that might conflict or cause issues with RimThreaded. With a medium-to-large modlist, This is probably going to have some things listed. If it's not too bad and you've read the wiki, it should be fine to ignore them.  
