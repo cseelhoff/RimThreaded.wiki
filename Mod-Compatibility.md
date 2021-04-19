@@ -226,7 +226,7 @@
 ### P
 * [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`2`|`2`] `18.3.2021`      
+[`2`|`1`|`1`] `19.4.2021`      
   > Additional testing is required. 
 
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
