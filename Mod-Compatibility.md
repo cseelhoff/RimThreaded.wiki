@@ -70,7 +70,7 @@
 
 * [Android tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`5`|`1`|`2`] `4.4.2021`    
+[`6`|`1`|`3`] `19.4.2021`    
 
 * [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
@@ -93,7 +93,7 @@
 
 * [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`2`|`1`|`5`] `4.4.2021`    
+[`2`|`1`|`5`] `19.4.2021`    
 
 ### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
@@ -138,7 +138,7 @@
 
 * [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`3`|`10`|`2`] `28.3.2021`    
+[`3`|`10`|`2`] `19.4.2021`    
 
 ### E
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
@@ -188,7 +188,7 @@
 ### K 
 * [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`2`|`1`] `4.4.2021`    
+[`1`|`2`|`2`] `19.4.2021`    
   > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
   > Causes a crash.  
 
@@ -343,11 +343,11 @@
 ### V
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`2`|`4`|`13`] `3.4.2021`      
+[`2`|`4`|`13`] `19.4.2021`      
 
 * [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`3`|`5`] `4.4.2021`      
+[`2`|`4`|`8`] `19.4.2021`      
 
 ### W
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
@@ -374,7 +374,7 @@
 * [Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`7`|`2`] `28.3.2021`      
-  > Tracked Issues: [#425](https://github.com/cseelhoff/RimThreaded/issues/425)   
+  > Tracked Issues: [#337](https://github.com/cseelhoff/RimThreaded/issues/337)   
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
