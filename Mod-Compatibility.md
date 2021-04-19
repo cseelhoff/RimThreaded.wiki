@@ -169,8 +169,9 @@
 ### H
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`6`|`6`|`24`] `28.3.2021`   
-  > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)  
+[`6`|`7`|`26`] `19.4.2021`   
+  > Tracked Issues: [#374](https://github.com/cseelhoff/RimThreaded/issues/374)
+  [#456](https://github.com/cseelhoff/RimThreaded/issues/456)  
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
 
