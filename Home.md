@@ -1,6 +1,6 @@
 # **Welcome to the RimThreaded wiki!**
 
-![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RimThreaded%20Logo.jpg "RimThreaded")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RimThreaded%20Logo%20Wiki.jpg "RimThreaded")
 
 ---
 
