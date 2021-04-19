@@ -72,9 +72,9 @@
 
 ## Flowchart
 <!--
-![Mod Order Flow Chart](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/FlowChart1.JPG)    
+![Mod Order Flow Chart](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/FlowChart1.JPG)    
 -->
-![Mod Order Flow Chart 2](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RTLOAD1.JPG)
+![Mod Order Flow Chart 2](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/RTLOAD1.JPG)
 
 ## Q&A
 
