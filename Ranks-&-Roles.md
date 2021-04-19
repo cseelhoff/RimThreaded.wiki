@@ -1,4 +1,4 @@
-![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/RimThreaded%20Stuff%20Folder/RT%20Staff%202.jpg "RimThreaded")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RT%20Staff%202.jpg "RimThreaded")
 
 ---
 
