@@ -281,11 +281,6 @@
   > Tracked Issues: [#467](https://github.com/cseelhoff/RimThreaded/issues/467)   
   > Causes a crash.  
 
-* [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`5`|`6`|`1`] `9.4.2021`      
-  > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
-
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`7`|`5`|`5`] `18.3.2021`      
@@ -379,6 +374,11 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+* [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
+[`5`|`6`|`1`] `9.4.2021`      
+  > Tracked Issues: [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
 
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580) **(Works with RimThreaded 1.3.0)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
