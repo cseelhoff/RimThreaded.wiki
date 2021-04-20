@@ -134,7 +134,7 @@
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`2`|`3`] `19.4.2021`    
-  > Additional testing is required.  
+  > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
 * [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
@@ -179,7 +179,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`2`|`2`] `28.3.2021`    
   > Tracked Issues: [#458](https://github.com/cseelhoff/RimThreaded/issues/458)  
-  > Causes the game to lock in certain situations.    
+  > Causes the game to lock in certain situations. [`???`](https://discord.com/channels/754090371654483999/789343958727786557/809553705150054450)    
 
 ### I
 
@@ -272,7 +272,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`4`|`4`|`3`] `19.4.2021`   
   > Tracked Issues: [#465](https://github.com/cseelhoff/RimThreaded/issues/465)   
-  > Issues with caravans.  
+  > Issues with caravans. [`???`](https://discord.com/channels/754090371654483999/754599052175343617/821126702951825468)  
 
 ### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
@@ -371,6 +371,8 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
 [`1`|`7`|`2`] `28.3.2021`      
   > Tracked Issues: [#337](https://github.com/cseelhoff/RimThreaded/issues/337)   
+  > Pawns stuck. [`???`](https://discord.com/channels/754090371654483999/754599052175343617/832394735468412939)  
+
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
