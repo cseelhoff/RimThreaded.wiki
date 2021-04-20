@@ -566,7 +566,7 @@
   > [`5`|`6`|`1`] `9.4.2021`      
 
   > Tracked Issues:    
-  > [#397](https://github.com/cseelhoff/RimThreaded/issues/397)   
+  > [#397](https://github.com/cseelhoff/RimThreaded/issues/397) `Closed` `20.4.2021` `15adhami`   
 
 
 
@@ -602,7 +602,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`23`|`2`|`3`] `4.4.2021`    
   > Tracked Issues:   
-  > [#449](https://github.com/cseelhoff/RimThreaded/issues/449)  
+  > [#449](https://github.com/cseelhoff/RimThreaded/issues/449) `Closed` `20.4.2021` `Niilo007`   
 
 
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Door issue seems to have been fixed on their end.)**
@@ -610,8 +610,8 @@
   > [`23`|`5`|`4`] `28.3.2021`    
 
   > Tracked Issues:   
-  > [#416](https://github.com/cseelhoff/RimThreaded/issues/416)  
-  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243)  
+  > [#416](https://github.com/cseelhoff/RimThreaded/issues/416) `Closed` `20.4.2021` `Niilo007` `Nextia-Git`     
+  > [#243](https://github.com/cseelhoff/RimThreaded/issues/243) `Closed` `20.4.2021` `Niilo007`  
 
 
 
@@ -620,7 +620,7 @@
   > [`1`|`1`|`2`] `5.3.2021`    
 
   > Tracked Issues:   
-  > [#446](https://github.com/cseelhoff/RimThreaded/issues/446)  
+  > [#446](https://github.com/cseelhoff/RimThreaded/issues/446) `Closed` `20.4.2021` `Niilo007`  
 
 
 
@@ -635,5 +635,5 @@
   > [`1`|`1`|`1`] `4.4.2021`    
 
   > Tracked Issues:   
-  > [#320](https://github.com/cseelhoff/RimThreaded/issues/320)   
+  > [#320](https://github.com/cseelhoff/RimThreaded/issues/320) `Closed` `20.4.2021` `Eldulac`      
 ------------------------------------------------------
