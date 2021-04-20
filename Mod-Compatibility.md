@@ -43,7 +43,7 @@
 * XML mods are always safe to use with RimThreaded.   
 * Experimental mods not released on the steam workshop should be considered as incompatible. 
 * Do not use incompatible mods even if there are no tracked issues.
-* User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`]
+* User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`] `Last updated`
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
