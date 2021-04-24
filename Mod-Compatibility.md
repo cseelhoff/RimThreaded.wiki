@@ -433,8 +433,8 @@
   > [`2`|`7`|`9`] `19.4.2021`     
  
   > Tracked Issues:     
-  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `20.4.2021`   
-
+  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
+  > Issues with ship to ship combat. Maybe other issues too.
 
 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
