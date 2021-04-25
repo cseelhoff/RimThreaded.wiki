@@ -322,9 +322,13 @@
    
   > Additional testing is required. 
 
+
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`7`|`5`|`1`] `19.4.2021`      
+
+  > Tracked Issues:    
+  > [#501](https://github.com/cseelhoff/RimThreaded/issues/501) `Open` `25.4.2021`      
 
   > Additional testing is required. 
 
