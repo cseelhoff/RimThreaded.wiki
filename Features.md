@@ -46,12 +46,12 @@
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Features/Speed%20Settings.JPG "Speed Controls")
 * Settings to configure desired TPS for each speed setting.  
 
-| Speed || Default Setting | TPS Calculation | Default TPS |
-|-|-|-|-|-|
-| 1 > | "Normal" | `1` = Ns | Ns * 60 = Nt | Nt = 60 |
-| 2 >> | "Fast" | `3` = Fs  | Fs * 60 = Ft | Ft = 180 |
-| 3 >>> | "Superfast | `12` = Ss | Ss * 60 = St | St = 720 |
-| 4 >>>> | "Ultrafast" | `150` = Us | Us * 60 = Ut| Ut = 9000 |
+| Speed  |             | Default Setting | TPS Calculation | Default TPS |
+|-       |-            |-                |-                |-            | 
+| 1 >    | "Normal"    | `1` = Nₛₑₜ       | Nₛₑₜ * 60 = Nₜₚₛ   | Nₜₚₛ = 60     |
+| 2 >>   | "Fast"      | `3` = Fₛₑₜ       | Fₛₑₜ * 60 = Fₜₚₛ   | Fₜₚₛ = 180    |
+| 3 >>>  | "Superfast  | `12` = Sₛₑₜ      | Sₛₑₜ * 60 = Sₜₚₛ   | Sₜₚₛ = 720    |
+| 4 >>>> | "Ultrafast" | `150` = Uₛₑₜ     | Uₛₑₜ * 60 = Uₜₚₛ   | Uₜₚₛ = 9000   |
 <!--######################################################################################### 2.0 Features
 ## Disable alert updates at 4x speed
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Features/Setting1.JPG "4x speed")
