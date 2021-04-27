@@ -56,20 +56,21 @@
 
 > Yes!
 
-----------------------------------------
+
 
 ### Can RimThreaded be removed mid-game?
 
 > Yes!
 
-----------------------------------------
+
 
 ### What does this mod do?
 
 > This mod greatly increases performance by multi threading the game.
 >
 > See the [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features) page for more details.
-----------------------------------------
+
+
 
 ### Does this mod even work?
 
@@ -86,7 +87,7 @@
 >
 > [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
 
-----------------------------------------
+
 
 ### How do i order my mods?
 
@@ -94,7 +95,7 @@
 >
 > And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
 
-----------------------------------------
+
 
 ### Can i just auto sort my mods?
 > **DO NOT RELY ON AUTO SORTING!**
@@ -103,12 +104,13 @@
 >
 > Place RimThreaded at the bottom of the list!
 
-----------------------------------------
+
 
 ### What mod organizer should i use?
 > We recommend [RimPy.](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158)
 
 ----------------------------------------
+
 # Compatible Mods
 
 ### Where can i find a mod list with compatible mods?
@@ -117,7 +119,7 @@
 >
 > You can also find it [here.](https://github.com/pastorismylord/Community-Modpack)
 
-----------------------------------------
+
 
 ### Which mods are incompatible?
 
@@ -133,7 +135,7 @@
 >
 > Please read [this](https://discord.com/channels/754090371654483999/754296368914366546) first.
 
-----------------------------------------
+
 
 ### What logs should my bug report include?
 
@@ -143,9 +145,9 @@
 > * Steps to reproduce the issue. 
 > * Save file with the issue.   
 >  
-> These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) should have enough info!
+> These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) have instructions on what to add to the report!
 
-----------------------------------------
+
 
 ### Where are the error logs?
 
@@ -172,7 +174,7 @@
 >5. Enable Rimthreaded, Restart Rimworld.
 >6. Load save.
 
-----------------------------------------
+
 
 ### How do i back-up my saves?
 > **Go to:** AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
@@ -201,12 +203,12 @@
 > | 8 | 16 | 8 - 16 | Goldilocks zone. |
 > | 16 | 32 | 8 - 32 | Expect diminishing returns. |
 
-----------------------------------------
+
 
 ### How do i find out how many cores my PC has?
 > Read [This.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
 
-----------------------------------------
+
 
 ### What delay should i put on the thread timeout?
 > We recommend 8000 ms.  
@@ -219,7 +221,7 @@
 ### Where is the local mods folder?
 > SteamLibrary\steamapps\common\RimWorld\Mods
 
-----------------------------------------
+
 
 ### How can i help?
 > #### Tester  
