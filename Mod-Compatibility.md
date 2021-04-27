@@ -93,11 +93,11 @@
 
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`8`|`1`] `28.3.2021`   
+  > [`7`|`8`|`1`] `27.4.2021`   
  
   > Tracked Issues:     
-  > [#415](https://github.com/cseelhoff/RimThreaded/issues/415) `Open`   `20.4.2021`       
-  > [#318](https://github.com/cseelhoff/RimThreaded/issues/318) `Open`   `20.4.2021`        
+  > [#415](https://github.com/cseelhoff/RimThreaded/issues/415) `Open` `27.4.2021` `Confirmed`       
+  > [#318](https://github.com/cseelhoff/RimThreaded/issues/318) `Open` `27.4.2021` `Confirmed`        
 
 
 
@@ -107,9 +107,9 @@
 
   > Tracked Issues:     
   > [#443](https://github.com/cseelhoff/RimThreaded/issues/443) `Closed` `20.4.2021`  
-  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461) `Open`   `20.4.2021` `Confirmed` `Nextia-Git`  
-  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477) `Open`   `20.4.2021` `Confirmed` `Nextia-Git`    
-  > [#483](https://github.com/cseelhoff/RimThreaded/issues/483) `Open`   `20.4.2021`    
+  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461) `Open` `20.4.2021` `Confirmed` `Nextia-Git`  
+  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477) `Open` `20.4.2021` `Confirmed` `Nextia-Git`    
+  > [#483](https://github.com/cseelhoff/RimThreaded/issues/483) `Open` `27.4.2021` `Confirmed` `bababooeyy`      
 
 
 
@@ -157,7 +157,7 @@
 ### C
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`1`] `19.4.2021`    
+  > [`1`|`2`|`1`] `27.4.2021`    
 
   > Reportedly ship parts fall thru the map.   
   > Additional testing is required.   
@@ -196,7 +196,7 @@
 ### E
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`14`|`2`] `28.3.2021`      
+  > [`2`|`15`|`2`] `27.4.2021`      
 
   > Issues with the road building feature.  
 
@@ -291,7 +291,7 @@
 
 * [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`1`|`4`] `4.4.2021`    
+  > [`6`|`1`|`4`] `27.4.2021`    
   
   > Tracked Issues:    
   > [#474](https://github.com/cseelhoff/RimThreaded/issues/474) `Closed`   `20.4.2021` `Eldulac`       
@@ -417,7 +417,7 @@
 
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`7`|`5`|`5`] `18.3.2021`     
+  > [`7`|`5`|`4`] `27.4.2021`     
  
   > Could cause saves to break.  
   > Currently working on compatibility.  
