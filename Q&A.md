@@ -115,9 +115,7 @@
 
 ### Where can i find a mod list with compatible mods?
 
-> There is a RimThreaded [community modpack](https://discord.com/channels/754090371654483999/786246936826478622) on our discord.
->
-> You can also find it [here.](https://github.com/pastorismylord/Community-Modpack)
+> There is a RimThreaded [community modpack](https://github.com/pastorismylord/Community-Modpack).
 
 
 
