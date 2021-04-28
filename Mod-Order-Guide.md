@@ -123,6 +123,7 @@
    1. Royalty
 
 ## 3. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+1. SRTS Expanded `Has to be before "HugsLib".`
 1. HugsLib
 1. Mod Manager
 1. Better ModMismatch Window
@@ -131,6 +132,7 @@
 
 ## 4. Libraries
 1. Humanoid Alien Races 2.0
+1. D9 Framework
 1. JecsTools
 1. ToolBox
 1. Vanilla Expanded Framework
@@ -358,7 +360,6 @@
 1. Skilled Stonecutting
 1. NoJobAuthors
 1. Less Arbitrary Surgery (Continued)
-1. D9 Framework
 1. MinifyEverything
 1. ETRT: Room Size Tweaks
 1. Mortar Accuracy
