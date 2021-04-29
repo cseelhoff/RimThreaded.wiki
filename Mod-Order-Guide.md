@@ -40,7 +40,7 @@
 11. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#11-special)
 12. [Behaviour /  ](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour)
     1. [Behaviour / Pawns /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--pawns-)
-    2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--behaviour-)
+    2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour-)
     3. [Behaviour / Audio / Music ♫ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--audio--music--)
     4. [Behaviour / Settings /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--settings-)
     5. [Behaviour / Comms 📡 /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--comms--)
