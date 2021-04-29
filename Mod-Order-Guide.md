@@ -124,7 +124,7 @@
    1. Royalty
 
 ## 3. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
-1. SRTS Expanded `Has to be before "HugsLib".`
+1. **SRTS Expanded** `Has to be before "HugsLib".`
 1. HugsLib
 1. Mod Manager
 1. Better ModMismatch Window
@@ -181,7 +181,7 @@
 1. Expanded Prosthetics and Organ Engineering – Forked
    1. EPOE-Forked: Royalty DLC expansion
    1. EPOE-Forked: Direct crafting only
-1. Medical System Expansion 2 `Needs to be after other bionic mods according to the mod author.`
+1. **Medical System Expansion 2** `Needs to be after other bionic mods according to the mod author.`
 
 ## 11. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Psychology
@@ -224,7 +224,7 @@
 1. Raiders Never Die (Continued)
 1. Hunt for Me
 
-### 12. Behaviour / Behaviour /
+### 12. Behaviour /
 1. The Harvest
 1. Faction Resources
 1. Faster Aging
@@ -283,7 +283,7 @@
 ### 12. Behaviour / Menus /
 1. Nurse Job
 1. Fluffy Breakdowns <a name="EXLO1SC"/> 
-1. Repair Work Type `Needs to be after "Fluffy Breakdowns" according to the mod author.`
+1. **Repair Work Type** `Needs to be after "Fluffy Breakdowns" according to the mod author.`
 1. Relations Tab
 1. ResearchPal – Forked
 1. Animal Tab
@@ -300,7 +300,7 @@
 1. More Planning
 1. Allow Tool
 1. Architect Icons
-1. Optional Icons for Architect Icons
+   1. Optional Icons for Architect Icons
 1. Power Indicators
 1. Phinix
 
@@ -394,17 +394,17 @@
 1. [KV] Trading Spot – 1.1
 1. [KV] RimFridge – 1.0
 1. LWM's Deep Storage <a name="EXLO2SC"/> 
-1. Pick Up And Haul (Continued) `Needs to be after "LWM's Deep Storage" according to the mod author.`
-1. Stockpile Stack Limit (Continued) `Needs to be after "Pick Up And Haul (Continued)".`
+1. **Pick Up And Haul (Continued)** `Needs to be after "LWM's Deep Storage" according to the mod author.`
+1. **Stockpile Stack Limit (Continued)** `Needs to be after "Pick Up And Haul (Continued)".`
 1. Architect Expanded – Fences
-1. More Linkables `Needs to be before "Vanilla Furniture Expanded".`
+1. **More Linkables** `Needs to be before "Vanilla Furniture Expanded".`
 1. Vanilla Furniture Expanded
    1. Vanilla Furniture Expanded - Medical Module
    1. Vanilla Furniture Expanded – Security
    1. Vanilla Furniture Expanded – Production  <a name="EXLO3SC"/> 
    1. Vanilla Furniture Expanded - Spacer Module
    1. Vanilla Furniture Expanded - Props and Decor
-1. [XND] Tiny Tweaks (Continued) `Needs to be after "Vanilla Furniture Expanded – Production".`
+1. **[XND] Tiny Tweaks (Continued)** `Needs to be after "Vanilla Furniture Expanded – Production".`
 1. Vanilla Fishing Expanded
 1. Vanilla Books Expanded
 1. Parallel Power Grid (Parallel Conduits)
@@ -424,7 +424,7 @@
 1. Project RimFactory Lite
 1. Gimmicks (Continued)
 1. Fire Extinguisher (Continued)
-1. Fire Warden (Continued) "Fire Extinguisher (Continued)" according to the mod author.`
+1. **Fire Warden (Continued)** `Needs to be after "Fire Extinguisher (Continued)" according to the mod author.`
 1. Taming Artifact
 1. Combat Training – Forked
 1. Weapon Tech 1.1
@@ -432,7 +432,7 @@
 1. Vanilla Plants Expanded <a name="EXLO2P"/> 
    1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
 1. Vanilla Factions Expanded – Medieval
-1. Vanilla Hair Expanded `Needs to be after "Vanilla Factions Expanded – Medieval".`
+1. **Vanilla Hair Expanded** `Needs to be after "Vanilla Factions Expanded – Medieval".`
    1. Vanilla Hair Expanded – Beards
 
 ## 14. Animal Mods
