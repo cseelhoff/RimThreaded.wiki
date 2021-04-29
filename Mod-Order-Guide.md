@@ -114,6 +114,7 @@
 
 ## 1. Pre Core
 1. Harmony
+1. Prepatcher
 1. BetterLoading
 1. ModCheck (Continued)
 1. RIMMSAssemble
@@ -141,6 +142,8 @@
 1. ModDiff
 
 ## 5. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
+1. Achtung!
+1. Camera+
 1. Giddy-up! Core
    1. Giddy-up! Battle Mounts
    1. Giddy-up! Caravan
@@ -226,8 +229,6 @@
 1. Faction Resources
 1. Faster Aging
 1. Dream and Desire
-1. Achtung!
-1. Camera+
 1. Ignite Everything
 1. Where's My Bed?
 1. Defensive Positions
