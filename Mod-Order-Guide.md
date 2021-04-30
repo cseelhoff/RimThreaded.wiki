@@ -52,7 +52,11 @@
     11. [Behaviour / Textures ░ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--textures--)
     12. [Behaviour / UI /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--ui-)
     13. [Behaviour / Patch /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--patch-)
-13. [Item / Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)
+13. [Item / Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)  
+    13. [Item / Building Mods /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods-)  
+    13. [Item / Building Mods / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--power-)  
+    13. [Item / Building Mods / Weapons /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--weapons-)  
+    13. [Item / Building Mods / Vanilla Expanded /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--vanilla-expanded-)   
 14. [Animal Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
 15. [Bottom](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#15-bottom)
 
