@@ -15,6 +15,7 @@
       * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
     * [Testing To Do List](https://github.com/cseelhoff/RimThreaded/projects/2?fullscreen=true)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
+    * [Issue Categories](https://github.com/cseelhoff/RimThreaded/projects/4?fullscreen=true)
   * Staff, Roles & Promotions
     * [Ranks & Roles](https://github.com/cseelhoff/RimThreaded/wiki/Ranks-&-Roles)
     * [Staff Members](https://github.com/cseelhoff/RimThreaded/wiki/Staff-Members)
