@@ -121,7 +121,24 @@
 
 ### Which mods are incompatible?
 
-> See the [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) page.
+> Experimental mods not released on the steam workshop should be considered as incompatible.   
+>
+> See the [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) page.  
+
+
+### Which mods are compatible?
+
+> Mods that add new items are generally safe to use with RimThreaded.   
+> XML mods are always safe to use with RimThreaded.     
+>
+> See the [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) page.  
+
+
+
+### How do i know if a mod is XML based or not?
+
+> [Here](https://docs.google.com/spreadsheets/d/1jaDxV8F7bcz4E9zeIRmZGKuaX7d0kvWWq28aKckISaY/edit#gid=1144921800) is a spreadsheet that shows what mods are XML based.  
+> Please note that the above spreadsheet is for the multiplayer mod.   
 
 ----------------------------------------
 
