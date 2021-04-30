@@ -67,7 +67,7 @@
         9. [Item & Building Mods / Structures / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--structures--power-)  
     13. [Item & Building Mods / Weapons /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--weapons-)  
     14. [Item & Building Mods / Vanilla Expanded /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--vanilla-expanded-)   
-14. [Animal Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
+14. [Animal & Race Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
 15. [Bottom](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#15-bottom)
 
 ---
@@ -486,7 +486,7 @@
 1. **Vanilla Hair Expanded** `Needs to be after "Vanilla Factions Expanded – Medieval".`
    1. Vanilla Hair Expanded – Beards
 
-## 14. Animal Mods
+## 14. Animal & Race Mods
 1. Vanilla Animals Expanded —  Boreal Forest
 1. Better Infestations 1.0
 
