@@ -38,7 +38,7 @@
 9. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#9-special)
 10. [Med Bills & Parts](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#10-med-bills--parts)
 11. [Special](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#11-special)
-12. [Behaviour /  ](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour)
+12. [Behaviour](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour)
     1. [Behaviour / Pawns /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--pawns-)
     2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour-)
     3. [Behaviour / Audio / Music ♫ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--audio--music--)
