@@ -29,6 +29,8 @@
 * [Compatible Mods](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#compatible-mods)
   * [Where can i find a mod list with compatible mods?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-can-i-find-a-mod-list-with-compatible-mods)
   * [Which mods are incompatible?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#which-mods-are-incompatible)
+  * [Which mods are compatible?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#which-mods-are-compatible)
+  * [How do i know if a mod is XML based or not?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-know-if-a-mod-is-xml-based-or-not)
 
 * [Bug Reporting](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#bug-reporting)
   * [How do i make a bug report?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-make-a-bug-report)
