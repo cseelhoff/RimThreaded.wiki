@@ -41,15 +41,15 @@
 12. [Behaviour](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour)
     1. [Behaviour / Pawns /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--pawns-)
     2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour-)
-    3. [Behaviour / Audio / Music ♫ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--audio--music--)
+    3. [Behaviour / Audio / Music /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--audio--music--)
     4. [Behaviour / Settings /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--settings-)
-    5. [Behaviour / Comms 📡 /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--comms--)
+    5. [Behaviour / Comms /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--comms--)
     6. [Behaviour / Areas /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--areas-)
     7. [Behaviour / Bills /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--bills-)
     8. [Behaviour / Render /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--render-)
-    9. [Behaviour / Events ✉ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--events--)
+    9. [Behaviour / Events /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--events--)
     10. [Behaviour / Menus /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--menus-)
-    11. [Behaviour / Textures ░ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--textures--)
+    11. [Behaviour / Textures /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--textures--)
     12. [Behaviour / UI /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--ui-)
     13. [Behaviour / Patch /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--patch-)
 13. [Item & Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)  
@@ -261,7 +261,7 @@
 1. Locks
    1. Locks (DoorsExpanded)
 
-### 12. Behaviour / Audio / Music ♫ /
+### 12. Behaviour / Audio / Music /
 1. P-Music
 1. Music on the Rim 
 1. [KV] Don't stop the music – 1.1
@@ -273,7 +273,7 @@
 1. Safely Hidden Away
 1. [KV] Adjustable Trade Ships – 1.0
 
-### 12. Behaviour / Comms 📡 /
+### 12. Behaviour / Comms /
 1. Raids For Me
 1. A Petition for Provisions
 
@@ -288,7 +288,7 @@
 1. [WD] Realistic Darkness
 1. [KV] Show Hair With Hats or Hide All Hats – 1.0
 
-### 12. Behaviour / Events ✉ /
+### 12. Behaviour / Events /
 1. More Faction Interaction
 1. Dynamic Diplomacy
 1. Expanded Incidents
@@ -320,7 +320,7 @@
 1. Power Indicators
 1. Phinix
 
-### 12. Behaviour / Textures ░ /
+### 12. Behaviour / Textures /
 1. Greenworld
 1. Snowy Trees
 1. Bionic icons
