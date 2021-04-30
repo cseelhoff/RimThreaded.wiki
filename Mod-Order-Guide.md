@@ -373,6 +373,8 @@
 1. Thick Armor
 
 ## 13. Item / Building Mods
+
+### 13. Item / Building Mods /
 1. Roads of the Rim (Continued)
 1. Auto Seller
 1. Colony Manager
@@ -380,12 +382,6 @@
 1. Rimefeller
 1. Dub's Paint Shop
 1. Empire
-1. RT Fuse
-1. RT Power Switch
-1. RT Solar Flare Shield <a name="EXLO1P"/> 
-   1. Vanilla RT Solar Flare Shield Retexture `Patch for "RT Solar Flare Shield".`
-1. Power Logic
-1. Power++
 1. Expanded Roofing
 1. Signs and Memorials (Continued)
 1. Floored - Yellow and Striped Tiles Only [1.0]
@@ -397,19 +393,6 @@
 1. **Pick Up And Haul (Continued)** `Needs to be after "LWM's Deep Storage" according to the mod author.`
 1. **Stockpile Stack Limit (Continued)** `Needs to be after "Pick Up And Haul (Continued)".`
 1. Architect Expanded – Fences
-1. **More Linkables** `Needs to be before "Vanilla Furniture Expanded".`
-1. Vanilla Furniture Expanded
-   1. Vanilla Furniture Expanded - Medical Module
-   1. Vanilla Furniture Expanded – Security
-   1. Vanilla Furniture Expanded – Production  <a name="EXLO3SC"/> 
-   1. Vanilla Furniture Expanded - Spacer Module
-   1. Vanilla Furniture Expanded - Props and Decor
-1. **[XND] Tiny Tweaks (Continued)** `Needs to be after "Vanilla Furniture Expanded – Production".`
-1. Vanilla Fishing Expanded
-1. Vanilla Books Expanded
-1. Parallel Power Grid (Parallel Conduits)
-1. Subsurface Conduit
-1. Wall Light
 1. Harvest Organs Post Mortem
 1. Tilled Soil
 1. ED-Embrasures
@@ -422,12 +405,37 @@
 1. Amnabi's Flags
 1. Insulation (Continued)
 1. Project RimFactory Lite
+
+### 13. Item / Building Mods / Power /
+1. RT Fuse
+1. RT Power Switch
+1. RT Solar Flare Shield <a name="EXLO1P"/> 
+   1. Vanilla RT Solar Flare Shield Retexture `Patch for "RT Solar Flare Shield".`
+1. Power Logic
+1. Power++
+1. Parallel Power Grid (Parallel Conduits)
+1. Subsurface Conduit
+1. Wall Light
+
+### 13. Item / Building Mods / Weapons /
 1. Gimmicks (Continued)
 1. Fire Extinguisher (Continued)
 1. **Fire Warden (Continued)** `Needs to be after "Fire Extinguisher (Continued)" according to the mod author.`
 1. Taming Artifact
 1. Combat Training – Forked
 1. Weapon Tech 1.1
+
+### 13. Item / Building Mods / Vanilla Expanded /
+1. **More Linkables** `Needs to be before "Vanilla Furniture Expanded".`
+1. Vanilla Furniture Expanded
+   1. Vanilla Furniture Expanded - Medical Module
+   1. Vanilla Furniture Expanded – Security
+   1. Vanilla Furniture Expanded – Production  <a name="EXLO3SC"/> 
+   1. Vanilla Furniture Expanded - Spacer Module
+   1. Vanilla Furniture Expanded - Props and Decor
+1. **[XND] Tiny Tweaks (Continued)** `Needs to be after "Vanilla Furniture Expanded – Production".`
+1. Vanilla Fishing Expanded
+1. Vanilla Books Expanded
 1. Vanilla Apparel Expanded
 1. Vanilla Plants Expanded <a name="EXLO2P"/> 
    1. VPE - No Tilled Soil `Patch for "Vanilla Plants Expanded".`
