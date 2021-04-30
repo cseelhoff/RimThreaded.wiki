@@ -52,11 +52,11 @@
     11. [Behaviour / Textures ░ /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--textures--)
     12. [Behaviour / UI /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--ui-)
     13. [Behaviour / Patch /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--patch-)
-13. [Item / Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)  
-    13. [Item / Building Mods /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods-)  
-    13. [Item / Building Mods / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--power-)  
-    13. [Item / Building Mods / Weapons /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--weapons-)  
-    13. [Item / Building Mods / Vanilla Expanded /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--vanilla-expanded-)   
+13. [Item & Building Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods)  
+    13. [Item & Building Mods /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods-)  
+    13. [Item & Building Mods / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--power-)  
+    13. [Item & Building Mods / Weapons /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--weapons-)  
+    13. [Item & Building Mods / Vanilla Expanded /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--vanilla-expanded-)   
 14. [Animal Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
 15. [Bottom](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#15-bottom)
 
@@ -376,9 +376,9 @@
 1. [WD] Partially-Passable Wind Turbines
 1. Thick Armor
 
-## 13. Item / Building Mods
+## 13. Item & Building Mods
 
-### 13. Item / Building Mods /
+### 13. Item & Building Mods /
 1. Roads of the Rim (Continued)
 1. Auto Seller
 1. Colony Manager
@@ -410,7 +410,7 @@
 1. Insulation (Continued)
 1. Project RimFactory Lite
 
-### 13. Item / Building Mods / Power /
+### 13. Item & Building Mods / Power /
 1. RT Fuse
 1. RT Power Switch
 1. RT Solar Flare Shield <a name="EXLO1P"/> 
@@ -421,7 +421,7 @@
 1. Subsurface Conduit
 1. Wall Light
 
-### 13. Item / Building Mods / Weapons /
+### 13. Item & Building Mods / Weapons /
 1. Gimmicks (Continued)
 1. Fire Extinguisher (Continued)
 1. **Fire Warden (Continued)** `Needs to be after "Fire Extinguisher (Continued)" according to the mod author.`
@@ -429,7 +429,7 @@
 1. Combat Training – Forked
 1. Weapon Tech 1.1
 
-### 13. Item / Building Mods / Vanilla Expanded /
+### 13. Item & Building Mods / Vanilla Expanded /
 1. **More Linkables** `Needs to be before "Vanilla Furniture Expanded".`
 1. Vanilla Furniture Expanded
    1. Vanilla Furniture Expanded - Medical Module
