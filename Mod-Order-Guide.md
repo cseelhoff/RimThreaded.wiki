@@ -148,10 +148,12 @@
 ## 5. [Special](https://rwom.fandom.com/wiki/Mod_Order_Guide)
 1. Achtung!
 1. Camera+
+1. What the hack?!
 1. Giddy-up! Core
    1. Giddy-up! Battle Mounts
    1. Giddy-up! Caravan
    1. Giddy-up! Ride and Roll
+   1. Giddy-up! Mechanoids
 
 ## 6. Map Gen
 1. More Vanilla Biomes
@@ -378,37 +380,64 @@
 
 ## 13. Item & Building Mods
 
-### 13. Item & Building Mods /
+### 13. Item & Building Mods / Apparel /
+1. Communicable Diseases [1.1]
+1. Amnabi's Flags
+1. Field Medic [1.0]
+1. [Ods] Third Reich – Uniforms
+1. Slave Outfits [1.0] 
+
+### 13. Item & Building Mods / Other /
+1. Dub's Paint Shop
+
+### 13. Item & Building Mods / Structures /
+1. Architect Expanded – Fences
+1. ED-Embrasures
+1. Door Curtains
+1. Signs and Memorials (Continued)
 1. Roads of the Rim (Continued)
 1. Auto Seller
 1. Colony Manager
+1. Empire
 1. Rimatomics
 1. Rimefeller
-1. Dub's Paint Shop
-1. Empire
-1. Expanded Roofing
-1. Signs and Memorials (Continued)
-1. Floored - Yellow and Striped Tiles Only [1.0]
-1. Stuffed Floors 
-1. Trade Ships Drop Spot
-1. [KV] Trading Spot – 1.1
+
+### 13. Item & Building Mods / Structures / Ship /
+1. Save Our Ship 2 
+1. RimHeli
+
+### 13. Item & Building Mods / Structures / Security /
+1. Simple Turrets
+
+### 13. Item & Building Mods / Structures / Production /
+1. Project RimFactory Lite
+1. Omni Core Drill
+1. Quarry 1.1
+1. Harvest Organs Post Mortem
+1. Commercial Server
+
+### 13. Item & Building Mods / Structures / Storage /
 1. [KV] RimFridge – 1.0
 1. LWM's Deep Storage <a name="EXLO2SC"/> 
 1. **Pick Up And Haul (Continued)** `Needs to be after "LWM's Deep Storage" according to the mod author.`
 1. **Stockpile Stack Limit (Continued)** `Needs to be after "Pick Up And Haul (Continued)".`
-1. Architect Expanded – Fences
-1. Harvest Organs Post Mortem
+
+### 13. Item & Building Mods / Structures / Roofs /
+1. Expanded Roofing
+
+### 13. Item & Building Mods / Structures / Floors /
+1. Floored - Yellow and Striped Tiles Only [1.0]
+1. Stuffed Floors 
+1. Desire Paths
 1. Tilled Soil
-1. ED-Embrasures
-1. Door Curtains
-1. Simple Turrets
-1. Commercial Server
+
+### 13. Item & Building Mods / Structures / Spots /
+1. Trade Ships Drop Spot
+1. [KV] Trading Spot – 1.1
+
+### 13. Item & Building Mods / Structures / Temp /
 1. ProgrammableVents
-1. Omni Core Drill
-1. Quarry 1.1
-1. Amnabi's Flags
 1. Insulation (Continued)
-1. Project RimFactory Lite
 
 ### 13. Item & Building Mods / Power /
 1. RT Fuse
