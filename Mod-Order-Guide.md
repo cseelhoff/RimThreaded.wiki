@@ -412,44 +412,44 @@
 1. Rimatomics
 1. Rimefeller
 
-### 13. Item & Building Mods / Structures / Ship /
+#### 13. Item & Building Mods / Structures / Ship /
 1. Save Our Ship 2 
 1. RimHeli
 
-### 13. Item & Building Mods / Structures / Security /
+#### 13. Item & Building Mods / Structures / Security /
 1. Simple Turrets
 
-### 13. Item & Building Mods / Structures / Production /
+#### 13. Item & Building Mods / Structures / Production /
 1. Project RimFactory Lite
 1. Omni Core Drill
 1. Quarry 1.1
 1. Harvest Organs Post Mortem
 1. Commercial Server
 
-### 13. Item & Building Mods / Structures / Storage /
+#### 13. Item & Building Mods / Structures / Storage /
 1. [KV] RimFridge – 1.0
 1. LWM's Deep Storage <a name="EXLO2SC"/> 
 1. **Pick Up And Haul (Continued)** `Needs to be after "LWM's Deep Storage" according to the mod author.`
 1. **Stockpile Stack Limit (Continued)** `Needs to be after "Pick Up And Haul (Continued)".`
 
-### 13. Item & Building Mods / Structures / Roofs /
+#### 13. Item & Building Mods / Structures / Roofs /
 1. Expanded Roofing
 
-### 13. Item & Building Mods / Structures / Floors /
+#### 13. Item & Building Mods / Structures / Floors /
 1. Floored - Yellow and Striped Tiles Only [1.0]
 1. Stuffed Floors 
 1. Desire Paths
 1. Tilled Soil
 
-### 13. Item & Building Mods / Structures / Spots /
+#### 13. Item & Building Mods / Structures / Spots /
 1. Trade Ships Drop Spot
 1. [KV] Trading Spot – 1.1
 
-### 13. Item & Building Mods / Structures / Temp /
+#### 13. Item & Building Mods / Structures / Temp /
 1. ProgrammableVents
 1. Insulation (Continued)
 
-### 13. Item & Building Mods / Power /
+#### 13. Item & Building Mods / Structures / Power /
 1. RT Fuse
 1. RT Power Switch
 1. RT Solar Flare Shield <a name="EXLO1P"/> 
