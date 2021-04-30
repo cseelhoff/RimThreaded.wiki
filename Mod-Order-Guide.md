@@ -64,7 +64,7 @@
         6. [Item & Building Mods / Structures / Floors /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--structures--floors-)   
         7. [Item & Building Mods / Structures / Spots /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--structures--spots-)   
         8. [Item & Building Mods / Structures / Temp /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--structures--temp-)   
-        9. [Item & Building Mods / Structures / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--power-)  
+        9. [Item & Building Mods / Structures / Power /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--structures--power-)  
     13. [Item & Building Mods / Weapons /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--weapons-)  
     14. [Item & Building Mods / Vanilla Expanded /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#13-item--building-mods--vanilla-expanded-)   
 14. [Animal Mods](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#14-animal-mods)
