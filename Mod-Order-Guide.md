@@ -1,14 +1,7 @@
 <!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
-* []() **()**
-  > Tracked Issues: [#]()    
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)
-[`1`|`1`|`1`] `00.0.2021`    
 
-* []() **()**
-  > Additional testing is required.  
 
-* []() **()**
-  > Feature included in RimThreaded.  
+
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 ---
 
