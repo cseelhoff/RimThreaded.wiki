@@ -10,7 +10,7 @@
 | Mod miss match window | ModDiff | Better ModMismatch Window |  
 | Terrain texture | [SYR] Terrain | Greenworld |  
 | Show the mod an item belongs to | What's That Mod | ShowModDesignators |  
-| Plant don't get fully eaten | [Kit] Graze up | Grazing Lands|  
+| Plants don't get fully eaten | [Kit] Graze up | Grazing Lands|  
 | Search bar | Rimworld Search Agency (Continued) | Simple Search Bar |  
 | Color coded mood bars | [LTO] Colony Groups | CM Color Coded Mood Bar [1.1] |  
 | Show equipped weapons | [LTO] Colony Groups | Show Draftees Weapon |  
