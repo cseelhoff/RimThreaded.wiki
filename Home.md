@@ -21,6 +21,7 @@
     * [Wiki Files](https://github.com/Niilo007/RimThreaded-Stuff)
     * Experimental Wiki Pages
       * [Duplicate Mod Features](https://github.com/cseelhoff/RimThreaded/wiki/Duplicate-Mod-Features)
+      * [Technical Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Technical-Mod-Order-Guide)
   * Guides
     * [Debug Tool Guide](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide)
     * [Video Explaining The Region System By: Tynan Sylvester](https://www.youtube.com/watch?v=RMBQn_sg7DA&ab_channel=TynanSylvester)
