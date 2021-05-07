@@ -358,6 +358,15 @@
 
 
 ### R
+* [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`1`|`1`] `7.5.2021`      
+
+  > RocketMan is not compatible and it's unlikely to ever be compatible.   
+
+
+
+
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`10`|`27`|`1`] `19.4.2021`      
