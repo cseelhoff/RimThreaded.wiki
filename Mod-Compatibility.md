@@ -18,6 +18,7 @@
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
   * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
   * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
+    * [Community Modpack Wiki](https://github.com/pastorismylord/Community-Modpack/wiki)
   * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
     * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * [Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide)
