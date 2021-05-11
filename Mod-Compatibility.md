@@ -35,6 +35,12 @@
   * [Previously Incompatible Mods](#PIncompatible) 
 
 ------------------------------------------------------
+
+# **Attention!**
+## Do not harass other modders about RimThreaded compatibility!
+## Most compatibility issues need to be solved on our end.
+
+------------------------------------------------------
 # General Compatibility <a name="GCompatibility"/>
 
 * You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
