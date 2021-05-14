@@ -248,18 +248,7 @@
   > Visitors might be unable to leave.  
   > Errors especially appear when entertain and make friends with guest are enabled.  
 
-
-
-* [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#458](https://github.com/cseelhoff/RimThreaded/issues/458) `Closed`   `20.4.2021` `Eldulac`    
-
-  > Causes the game to lock in certain situations. [`???`](https://discord.com/channels/754090371654483999/789343958727786557/809553705150054450)    
-
-
+ 
 
 ### I
 
@@ -577,6 +566,17 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+
+* [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#458](https://github.com/cseelhoff/RimThreaded/issues/458) `Closed`   `20.4.2021` `Eldulac`    
+
+  > Causes the game to lock in certain situations. [`???`](https://discord.com/channels/754090371654483999/789343958727786557/809553705150054450)   
+
 
 
 * [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640) **(Testers couldn't replicate the issues!)**  
