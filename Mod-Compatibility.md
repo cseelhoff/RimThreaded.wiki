@@ -307,14 +307,7 @@
   > Additional testing is required.   
 
 ### M
-* [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640) **(Testers couldn't replicate the issues!)**  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`5`|`3`|`17`] `7.5.2021` `1.3.X`    
-    
-  > Tracked Issues:    
-  >[#466](https://github.com/cseelhoff/RimThreaded/issues/466) `Closed`   `20.4.2021` `bababooeyy` `Eldulac`        
 
-  > Additional testing is required.   
 
 ### N
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
@@ -583,6 +576,18 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+
+* [More Faction Interaction (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2379076640) **(Testers couldn't replicate the issues!)**  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`5`|`3`|`17`] `7.5.2021` `1.3.X`    
+    
+  > Tracked Issues:    
+  >[#466](https://github.com/cseelhoff/RimThreaded/issues/466) `Closed`   `20.4.2021` `bababooeyy` `Eldulac`        
+
+  > Additional testing is required.   
+
+
 
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
