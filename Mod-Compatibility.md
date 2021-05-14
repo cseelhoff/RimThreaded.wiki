@@ -74,15 +74,6 @@
 
 
 
-* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`3`|`1`] `7.5.2021` `1.3.X`    
-
-  > Tracked Issues:    
-  > [#371](https://github.com/cseelhoff/RimThreaded/issues/371) `Closed`   `20.4.2021`        
-
-
-
 * [Android tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`9`|`1`|`3`] `7.5.2021` `1.3.X`      
@@ -566,6 +557,14 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+
+* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`3`|`1`] `7.5.2021` `1.3.X`    
+
+  > Tracked Issues:    
+  > [#371](https://github.com/cseelhoff/RimThreaded/issues/371) `Closed`   `20.4.2021`        
 
 
 * [Hair Modding Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2114832515)  
