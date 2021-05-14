@@ -449,6 +449,7 @@
  
   > Tracked Issues:     
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
+
   > Issues with ship to ship combat. Maybe other issues too.
 
 
