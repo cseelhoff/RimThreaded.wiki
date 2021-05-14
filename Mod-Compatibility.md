@@ -295,13 +295,6 @@
 ### O
 
 ### P
-* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
-   
-  > Additional testing is required. 
-
-
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`8`|`5`|`1`] `7.5.2021` `1.3.X`     
@@ -556,6 +549,14 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+
+* [Power++](https://steamcommunity.com/sharedfiles/filedetails/?id=1771402217)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
+   
+  > Additional testing is required. 
+
 
 
 * [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614)
