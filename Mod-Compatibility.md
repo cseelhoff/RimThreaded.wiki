@@ -246,7 +246,6 @@
 
 
 ### J
-* [JecsTools](https://steamcommunity.com/sharedfiles/filedetails/?id=932008009) **(The unofficial version works fine!)**
 
 
 
