@@ -47,10 +47,22 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 * [SYR] Scar Removal Plus
 * Questionable Ethics Enhanced
 * Life Support Continued [1.1][1.2]
+* Medical Supplements (Continued)
+* Medical System Expansion 2
+* Prison Labor
+* Dubs Bad Hygiene
+* Simple sidearms
+* Yayo's Combat 3
+* Brrr and Phew (Continued)
+* Use Bedrolls
+* Smart Medicine
+* Meals On Wheels
+* Replace Stuff
+* Share The Load
 * 
 * 
 * 
-* 
+
 ---
 
 # Pre:
