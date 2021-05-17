@@ -27,7 +27,23 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+* Load Order
+  * Pre Core
+    * Harmony
+  * Core
+    * Royalty
+  * Libraries
+    * HugsLib
+  * Harmony Mods
+    * Post
+    * Pre
+    * Trans
+  * ?
+  * ?
+  * Bottom
+    * RimThreaded
 
+---
 # Harmony Mods
 
 ![Harmony](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Harmony1.JPG)
