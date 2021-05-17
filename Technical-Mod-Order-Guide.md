@@ -28,13 +28,10 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 ---
 
-
-
-
 # Pre:
 
 <details>
-<summary>Races</summary>  
+<summary>AlienRace</summary>  
 
 * AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
 * Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
@@ -42,26 +39,17 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 </details>   
 
-BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
-BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+<details>
+<summary>SOS2</summary>    
 
-SRTS.HarmonyTest_dp.Prefix,
+* SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ShipPartIsDestroyed
+* SaveOurShip2.FixOutdoorTemp+EggsDontHatch.Nope
+* SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.BlockExecution
+* SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.Nope
+* SaveOurShip2.FixOutdoorTemp+HardpointsHelpTurrets.Prefix
+* SaveOurShip2.FixOutdoorTemp+NoVentingToSpace.Prefix
 
-MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
-[10]MapReroll.Patches.DeterministicGenerationPatcher.DeterministicBeachSetup
-MapReroll.Patches.CaravanEnterMapUtility_Enter_Patch.RecordPlayerAddedMapThings
-
-ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
-
-AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
-AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAreaSelectorPrefix
-AreaInclusionExclusion.Patches.AreaManagerPatches.NotifyEveryoneAreaRemovedPrefix
-
-TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
-TD_Enhancement_Pack.NeverHomeArea.Prefix
-
-DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
-DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
+</details>  
 
 <details>
 <summary>VE</summary>    
@@ -72,6 +60,32 @@ DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
 * VFESecurity.Patch_Building_TurretGun+TryStartShootSomething.Prefix   
 
 </details>  
+
+<details>
+<summary>MapReroll</summary>  
+
+* MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
+* [10]MapReroll.Patches.DeterministicGenerationPatcher.DeterministicBeachSetup
+* MapReroll.Patches.CaravanEnterMapUtility_Enter_Patch.RecordPlayerAddedMapThings
+
+</details>   
+
+<details>
+<summary>TD_Enhancement</summary>  
+
+* TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
+* TD_Enhancement_Pack.NeverHomeArea.Prefix
+
+</details>   
+
+ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
+
+AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
+AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAreaSelectorPrefix
+AreaInclusionExclusion.Patches.AreaManagerPatches.NotifyEveryoneAreaRemovedPrefix
+
+DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
+DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
 
 AvoidFriendlyFire.AttackTargetFinder_BestAttackTarget_Patch.Prefix
 
@@ -87,13 +101,6 @@ PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.
 Replace_Stuff.PlaceBridges.CancelBlueprint.Prefix,
 Replace_Stuff.DestroyedRestore.BlueprintRemoval.Prefix
 Replace_Stuff.Replace.DisableTurret.Prefix,
-
-SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ShipPartIsDestroyed
-SaveOurShip2.FixOutdoorTemp+EggsDontHatch.Nope
-SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.BlockExecution
-SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.Nope
-SaveOurShip2.FixOutdoorTemp+HardpointsHelpTurrets.Prefix
-SaveOurShip2.FixOutdoorTemp+NoVentingToSpace.Prefix
 
 UseBedrolls.BedDeSpawnRemove.Prefix
 UseBedrolls.CaravanBedrollSharer.Prefix,
@@ -119,25 +126,73 @@ Cities.CaravanEnterMapUtility_GetEnterCell.Prefix
 
 GiddyUpCaravan.Harmony.CaravanTicksPerMoveUtility_GetTicksPerMove.Prefix
 
+BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
+BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+
+SRTS.HarmonyTest_dp.Prefix
+
 # Post:
 
-AlienRace.HarmonyPatches.CanBingeNowPostfix
-AlienRace.HarmonyPatches.RandomHediffsToGainOnBirthdayPostfix
-AlienRace.HarmonyPatches.PawnAllowedToStartAnewPostfix
+<details>
+<summary>AlienRace</summary> 
+
+* AlienRace.HarmonyPatches.CanBingeNowPostfix
+* AlienRace.HarmonyPatches.RandomHediffsToGainOnBirthdayPostfix
+* AlienRace.HarmonyPatches.PawnAllowedToStartAnewPostfix
+
+</details>  
+
+<details>
+<summary>SOS2</summary>    
+
+* SaveOurShip2.FixOutdoorTemp+NoClaimingEnemyShip.Nope
+* SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ReplaceShipPart
+* SaveOurShip2.FixOutdoorTemp+TorpedoesCanBeLoaded.CheckThisOneToo
+* SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsB.UpdateIt
+* SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.CrittersCanSleepToo
+* SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.AlsoNope
+* SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsA.UpdateIt
+* SaveOurShip2.OtherGizmoFix.AddTheStuffToTheYieldReturnedEnumeratorThingy
+
+</details>  
+
+<details>
+<summary>VE</summary>    
+
+* VFESecurity.Patch_Building+PreApplyDamage.Postfix
+* VFESecurity.Patch_Building_TurretGun+DrawExtraSelectionOverlays.Postfix
+* VFESecurity.Patch_Building_TurretGun+OrderAttack.Postfix
+* VFE.Mechanoids.HarmonyPatches.MachinesCannotJoinCaravans.Postfix
+* VanillaTraitsExpanded.GetTicksPerMove_Patch.Postfix
+
+</details>  
+
+<details>
+<summary>MapReroll</summary>  
+
+* [-10]MapReroll.Patches.DeterministicGenerationPatcher.PopDeterministicRandState
+
+</details>  
+
+
+<details>
+<summary>TD_Enhancement</summary>   
+
+* TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Food.Postfix
+* TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Medicine.Postfix
+* TD_Enhancement_Pack.NotifyEveryoneAreaRemoved_Patch.Postfix
+* TD_Enhancement_Pack.TryMakeNewAllowed_Patch.Postfix
+* TD_Enhancement_Pack.AreaOrder.Postfix
+* TD_Enhancement_Pack.DoNotHarvest_Building_Gizmo.Postfix
+* TD_Enhancement_Pack.BuildingStorage_GetGizmos_Patch.InsertUrgentRefillGizmos,
+
+</details>  
 
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetExplanation.Postfix
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetReport.Postfix
 
 SimpleSidearms.intercepts.Alert_HunterLacksRangedWeapon_HuntersWithoutRangedWeapon_Postfix.HuntersWithoutRangedWeapon
 SimpleSidearms.intercepts.AutoUndrafter_AutoUndraftTick_Postfix.AutoUndraftTick
-
-TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Food.Postfix
-TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Medicine.Postfix
-TD_Enhancement_Pack.NotifyEveryoneAreaRemoved_Patch.Postfix
-TD_Enhancement_Pack.TryMakeNewAllowed_Patch.Postfix
-TD_Enhancement_Pack.AreaOrder.Postfix
-TD_Enhancement_Pack.DoNotHarvest_Building_Gizmo.Postfix
-TD_Enhancement_Pack.BuildingStorage_GetGizmos_Patch.InsertUrgentRefillGizmos,
 
 SmartMedicine.StockUp.LowMedicineWarning.Postfix
 
@@ -169,8 +224,6 @@ Rimefeller.HarmonyPatches+Harmony_IsCheapWallStuff.Postfix
 
 Bubbles.Patch.Verse_BattleLog_Add.Postfix
 
-[-10]MapReroll.Patches.DeterministicGenerationPatcher.PopDeterministicRandState
-
 QEthics.HarmonyPatches+AddBill_Patch.AddBillPostfix
 QEthics.HarmonyPatches+DeleteBill_Patch.DeleteBillPostfix,
 
@@ -184,28 +237,8 @@ QualityOfBuilding.QualityOfBuildingBlueprint_InstallPatch.Postfix
 DubsBadHygiene.Patches.HarmonyPatches.ForceAllowPlaceOver_Postfix
 DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerCanAcceptSowNow_Postfix
 
-SaveOurShip2.FixOutdoorTemp+NoClaimingEnemyShip.Nope
-SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ReplaceShipPart
-SaveOurShip2.FixOutdoorTemp+TorpedoesCanBeLoaded.CheckThisOneToo
-SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsB.UpdateIt
-SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.CrittersCanSleepToo
-SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.AlsoNope
-SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsA.UpdateIt
-SaveOurShip2.OtherGizmoFix.AddTheStuffToTheYieldReturnedEnumeratorThingy
-
 SaveStorageSettings.Patch_Building_GetGizmos.Postfix
 SaveStorageSettings.Patch_BuildingStorage_GetGizmos.Postfix
-
-<details>
-<summary>VE</summary>    
-
-* VFESecurity.Patch_Building+PreApplyDamage.Postfix
-* VFESecurity.Patch_Building_TurretGun+DrawExtraSelectionOverlays.Postfix
-* VFESecurity.Patch_Building_TurretGun+OrderAttack.Postfix
-* VFE.Mechanoids.HarmonyPatches.MachinesCannotJoinCaravans.Postfix
-* VanillaTraitsExpanded.GetTicksPerMove_Patch.Postfix
-
-</details>  
 
 UseBedrolls.TempBedGizmo.Postfix,
 UseBedrolls.TravelerBedGizmo.Postfix
@@ -230,19 +263,14 @@ RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 
 # Trans:
 
-TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
+<details>
+<summary>AlienRace</summary>  
 
-AlienRace.HarmonyPatches.BodyReferenceTranspiler
-AlienRace.HarmonyPatches.BodyReferenceTranspiler
-AlienRace.HarmonyPatches.BodyReferenceTranspiler
+* AlienRace.HarmonyPatches.BodyReferenceTranspiler
+* AlienRace.HarmonyPatches.BodyReferenceTranspiler
+* AlienRace.HarmonyPatches.BodyReferenceTranspiler
 
-TD_Enhancement_Pack.DoAreaSelector_Patch.Transpiler
-TD_Enhancement_Pack.DoAllowedAreaSelectors_Patch.Transpiler,
-TD_Enhancement_Pack.ZoomToMouse.Transpiler
-TD_Enhancement_Pack.TradeRequestWorstFirst.Transpiler
-
-AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAllowedAreaSelectorsTranspiler
-AreaInclusionExclusion.Patches.AreaPatches.ItemPropertyGetterTranspiler
+</details>  
 
 <details>
 <summary>VE</summary>    
@@ -253,6 +281,21 @@ AreaInclusionExclusion.Patches.AreaPatches.ItemPropertyGetterTranspiler
 * VFESecurity.Patch_Building_Trap+Spring.Transpiler  
 
 </details>  
+
+<details>
+<summary>TD_Enhancement</summary>   
+
+* TD_Enhancement_Pack.DoAreaSelector_Patch.Transpiler
+* TD_Enhancement_Pack.DoAllowedAreaSelectors_Patch.Transpiler
+* TD_Enhancement_Pack.ZoomToMouse.Transpiler
+* TD_Enhancement_Pack.TradeRequestWorstFirst.Transpiler
+
+</details>  
+
+TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
+
+AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAllowedAreaSelectorsTranspiler
+AreaInclusionExclusion.Patches.AreaPatches.ItemPropertyGetterTranspiler
 
 ThickArmor.GetPostArmorDamage_Patch.Transpiler
 
