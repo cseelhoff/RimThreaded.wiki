@@ -27,6 +27,31 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+# Harmony Mods
+* Prepatcher
+* BetterLoading
+* ModCheck (Continued)
+* SRTS Expanded
+* HugsLib
+* Mod Manager
+* D9 Framework
+* Vanilla Expanded Framework
+* RWLayout
+* ModDiff
+* Camera+
+* More Vanilla Biomes
+* Prepare Landing
+* Better Map Sizes
+* [KV] More Trait Slots
+* [KV] Consolidated Traits
+* [SYR] Scar Removal Plus
+* Questionable Ethics Enhanced
+* Life Support Continued [1.1][1.2]
+* 
+* 
+* 
+* 
+---
 
 # Pre:
 
