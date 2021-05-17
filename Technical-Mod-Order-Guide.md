@@ -129,6 +129,10 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 * HugsLib
 * Hunt for Me
+* [Humanoid Alien Races 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)
+  * Post
+  * Pre
+  * Trans
 
 ## I
 
@@ -180,7 +184,10 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 * Power++
 * Prepare Landing
 * Prepatcher
-* Prison Labor
+* [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310)
+  * Post
+  * Pre
+  * Trans
 * Project RimFactory Lite
 
 ## Q
@@ -208,7 +215,9 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 ## S
 
 * Safely Hidden Away
-* Save Our Ship 2
+* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+  * Post
+  * Pre
 * Selectable Sculpture Graphic
 * Share The Load
 * Show Draftees Weapon
