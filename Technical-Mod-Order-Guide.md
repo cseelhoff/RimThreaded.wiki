@@ -59,9 +59,100 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 * Meals On Wheels
 * Replace Stuff
 * Share The Load
-* 
-* 
-* 
+* Build From Inventory
+* Smarter Construction
+* Jobs of Opportunity (While You're Up)
+* Billy's Improved Caravan Formation (Continued)
+* Common Sense
+* Ugh You Got Me
+* Stabilize
+* Dubs Break Mod
+* Suppression
+* Use Minified Buildings
+* [KV] Path Avoid
+* Guards For Me
+* Raiders Never Die (Continued)
+* Hunt for Me
+* Ignite Everything
+* Where's My Bed?
+* [SYR] Set Up Camp
+* Auto-Cut Blight
+* [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings
+* Selectable Sculpture Graphic
+* QualityBuilder
+* 4M Mehni's Misc Modifications [1.2]
+* Locks
+* [D] Ignorance Is Bliss
+* Safely Hidden Away
+* Area Inclusion & Exclusion
+* [KV] Show Hair With Hats or Hide All Hats
+* Vanilla Events Expanded
+* Fluffy Breakdowns
+* ResearchPal - Forked
+* Animal Tab
+* Work Tab
+* Grouped Pawns Lists
+* Pharmacist
+* Drug Response (Continued)
+* Blueprints
+* More Planning
+* World Map Beautification Project
+* No Debris 1.1/1.2
+* Interaction Bubbles
+* RenameColony
+* TD Enhancement Pack
+* CM Color Coded Mood Bar [1.1+]
+* Pawn Badge Fan Fork
+* Show Draftees Weapon
+* Wearing Armor Info
+* Compact Hediffs
+* Better Message Placement (Continued)
+* Food Alert (Continued)
+* Rimworld Search Agency (Continued)
+* Reorderer
+* Level Up!
+* Drug Policy Fix (Continued)
+* Immunities Reset (Continued)
+* Grazing Lands
+* Less Arbitrary Surgery (Continued)
+* Loading In Progress
+* Thick Armor
+* Amnabi's Flags
+* Dub's Paint Shop
+* Architect Expanded - Fences
+* Roads of the Rim (Continued)
+* Auto Seller
+* Colony Manager
+* Empire
+* Rimatomics
+* Rimefeller
+* Save Our Ship 2
+* Project RimFactory Lite
+* Omni Core Drill
+* [KV] RimFridge
+* Pick Up And Haul (Continued)
+* Stockpile Stack Limit (Continued)
+* Expanded Roofing
+* Stuffed Floors
+* Trade Ships Drop Spot
+* Insulation (Continued)
+* RT Fuse
+* RT Solar Flare Shield
+* Power Logic
+* Power++
+* Parallel Power Grid (Parallel Conduits)
+* Gimmicks (Continued)
+* Fire Extinguisher (Continued)
+* Fire Warden (Continued)
+* Combat Training - Forked
+* [XND] Tiny Tweaks (Continued)
+* Vanilla Fishing Expanded
+* Vanilla Plants Expanded
+* Vanilla Factions Expanded - Medieval
+* Better Infestations 1.2
+* Vanilla Textures Expanded
+* Quality Of Building
+* RimThreaded [1.2]
 
 ---
 
