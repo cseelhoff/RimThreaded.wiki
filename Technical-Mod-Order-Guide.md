@@ -329,7 +329,7 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 </details>  
 
 <details>
-<summary>Prison Labor</summary>  
+<summary>[Prison Labor]</summary>  
 
 * PrisonLabor.HarmonyPatches.Patches_LaborArea.AddLaborAreaPatch.Postfix
 * PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_ExposeBillGroup.Postfix
@@ -457,7 +457,7 @@ RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 </details>   
 
 <details>
-<summary>Prison Labor</summary>  
+<summary>[Prison Labor]</summary>  
 
 * PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
 
@@ -546,7 +546,7 @@ SRTS.HarmonyTest_dp.Prefix
 </details>  
 
 <details>
-<summary>Prison Labor</summary>  
+<summary>[Prison Labor]</summary>  
 
 * PrisonLabor.HarmonyPatches.Patches_AssignBed.Patch_AssignPrisonersToBed.Transpiler
 
