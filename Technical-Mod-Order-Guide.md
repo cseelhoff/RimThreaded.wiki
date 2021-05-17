@@ -30,6 +30,8 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 # Harmony Mods
 
+![Harmony](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Harmony1.JPG)
+
 ## ?
 
 * [D] Ignorance Is Bliss
