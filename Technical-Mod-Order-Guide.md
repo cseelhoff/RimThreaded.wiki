@@ -27,3 +27,30 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+
+# Pre:
+
+BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
+
+SRTS.HarmonyTest_dp.Prefix,
+MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
+
+AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
+
+Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
+
+# Post:
+
+AlienRace.HarmonyPatches.CanBingeNowPostfix
+AlienRace.HarmonyPatches.RandomHediffsToGainOnBirthdayPostfix
+
+RoadsOfTheRim.Patch_Alert_CaravanIdle_GetExplanation.Postfix
+RoadsOfTheRim.Patch_Alert_CaravanIdle_GetReport.Postfix
+
+SimpleSidearms.intercepts.Alert_HunterLacksRangedWeapon_HuntersWithoutRangedWeapon_Postfix.HuntersWithoutRangedWeapon
+
+# Trans:
+
+TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
+
+AlienRace.HarmonyPatches.BodyReferenceTranspiler
