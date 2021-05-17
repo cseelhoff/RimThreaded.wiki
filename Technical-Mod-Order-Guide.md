@@ -274,7 +274,7 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 # Post:
 
 <details>
-<summary>AlienRace</summary> 
+<summary>[Humanoid Alien Races 2.0]</summary> 
 
 * AlienRace.HarmonyPatches.CanBingeNowPostfix
 * AlienRace.HarmonyPatches.RandomHediffsToGainOnBirthdayPostfix
@@ -316,7 +316,7 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 
 <details>
-<summary>TD_Enhancement</summary>   
+<summary>[TD Enhancement Pack]</summary>   
 
 * TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Food.Postfix
 * TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Medicine.Postfix
@@ -409,7 +409,7 @@ RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 # Pre:
 
 <details>
-<summary>AlienRace</summary>  
+<summary>[Humanoid Alien Races 2.0]</summary>  
 
 * AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
 * Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
@@ -449,7 +449,7 @@ RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 </details>   
 
 <details>
-<summary>TD_Enhancement</summary>  
+<summary>[TD Enhancement Pack]</summary>  
 
 * TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
 * TD_Enhancement_Pack.NeverHomeArea.Prefix
@@ -517,7 +517,7 @@ SRTS.HarmonyTest_dp.Prefix
 # Trans:
 
 <details>
-<summary>AlienRace</summary>  
+<summary>[Humanoid Alien Races 2.0]</summary>  
 
 * AlienRace.HarmonyPatches.BodyReferenceTranspiler
 * AlienRace.HarmonyPatches.BodyReferenceTranspiler
@@ -536,7 +536,7 @@ SRTS.HarmonyTest_dp.Prefix
 </details>  
 
 <details>
-<summary>TD_Enhancement</summary>   
+<summary>[TD Enhancement Pack]</summary>   
 
 * TD_Enhancement_Pack.DoAreaSelector_Patch.Transpiler
 * TD_Enhancement_Pack.DoAllowedAreaSelectors_Patch.Transpiler
