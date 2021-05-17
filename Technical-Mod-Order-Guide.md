@@ -223,7 +223,10 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 ## T
 
-* TD Enhancement Pack
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272)
+  * Post
+  * Pre
+  * Trans
 * Thick Armor
 * Trade Ships Drop Spot
 
@@ -258,114 +261,6 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 ## Z
 
 ---
-
-# Pre:
-
-<details>
-<summary>AlienRace</summary>  
-
-* AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
-* Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
-* Androids.HarmonyPatches.Patch_Caravan_NightResting
-
-</details>   
-
-<details>
-<summary>SOS2</summary>    
-
-* SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ShipPartIsDestroyed
-* SaveOurShip2.FixOutdoorTemp+EggsDontHatch.Nope
-* SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.BlockExecution
-* SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.Nope
-* SaveOurShip2.FixOutdoorTemp+HardpointsHelpTurrets.Prefix
-* SaveOurShip2.FixOutdoorTemp+NoVentingToSpace.Prefix
-
-</details>  
-
-<details>
-<summary>VE</summary>    
-
-* VFECore.Patch_ArmorUtility+GetPostArmorDamage.Prefix   
-* VFEMedieval.Patch_BackCompatibility+BackCompatibleDefName.Prefix      
-* VanillaTraitsExpanded.PawnAllowedToStartAnew_Patch.Prefix     
-* VFESecurity.Patch_Building_TurretGun+TryStartShootSomething.Prefix   
-
-</details>  
-
-<details>
-<summary>MapReroll</summary>  
-
-* MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
-* [10]MapReroll.Patches.DeterministicGenerationPatcher.DeterministicBeachSetup
-* MapReroll.Patches.CaravanEnterMapUtility_Enter_Patch.RecordPlayerAddedMapThings
-
-</details>   
-
-<details>
-<summary>TD_Enhancement</summary>  
-
-* TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
-* TD_Enhancement_Pack.NeverHomeArea.Prefix
-
-</details>   
-
-<details>
-<summary>Prison Labor</summary>  
-
-* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
-
-</details>   
-
-ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
-
-AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
-AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAreaSelectorPrefix
-AreaInclusionExclusion.Patches.AreaManagerPatches.NotifyEveryoneAreaRemovedPrefix
-
-DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
-DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
-
-AvoidFriendlyFire.AttackTargetFinder_BestAttackTarget_Patch.Prefix
-
-VanillaBiomes.VanillaBiomesPatches.BeachMaker_Prefix,
-
-LWM.DeepStorage.PatchBeautyUtilityCellBeauty.Prefix
-[800]LWM.DeepStorage.Patch_Building_DeSpawn_For_Building_Storage.Prefix
-
-QEthics.HarmonyPatches+GetWorkgiver_Patch.GetWorkgiver_Prefix
-
-Replace_Stuff.PlaceBridges.CancelBlueprint.Prefix,
-Replace_Stuff.DestroyedRestore.BlueprintRemoval.Prefix
-Replace_Stuff.Replace.DisableTurret.Prefix,
-
-UseBedrolls.BedDeSpawnRemove.Prefix
-UseBedrolls.CaravanBedrollSharer.Prefix,
-
-RimFridge.Patch_Building_NutrientPasteDispenser_FindFeedInAnyHopper.Prefix
-RimFridge.Patch_Building_NutrientPasteDispenser_HasEnoughFeedstockInHoppers.Prefix
-
-D9Framework.OrbitalTradeHook+TradeableCellsPatch.Prefix
-
-ProjectRimFactory.Common.HarmonyPatches.Patch_Building_Storage_Accepts.Prefix
-
-yayoCombat.patch_Building_TurretGun_MakeGun.Prefix,
-yayoCombat.patch_Building_TurretGun_MakeGun.Prefix
-
-[800]FireExt.BTG_TryFindNewTarget_PrePatch.PreFix
-
-SuppressionMod.Patch_Bullet_Impact.BulletImpactStuff
-
-CameraPlus.CameraDriver_CurrentZoom_Patch.Prefix
-
-Cities.CaravanArrivalAction_OfferGifts_CanOfferGiftsTo.Prefix
-Cities.CaravanEnterMapUtility_GetEnterCell.Prefix
-
-GiddyUpCaravan.Harmony.CaravanTicksPerMoveUtility_GetTicksPerMove.Prefix
-
-BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
-BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
-
-SRTS.HarmonyTest_dp.Prefix
 
 # Post:
 
@@ -501,6 +396,114 @@ Syrchalis_SetUpCamp.GetGizmosPatch.GetGizmosPostfix,
 
 RoadsOfTheRim.Patch_Caravan_GetGizmos.Postfix,
 RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
+
+# Pre:
+
+<details>
+<summary>AlienRace</summary>  
+
+* AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
+* Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
+* Androids.HarmonyPatches.Patch_Caravan_NightResting
+
+</details>   
+
+<details>
+<summary>SOS2</summary>    
+
+* SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ShipPartIsDestroyed
+* SaveOurShip2.FixOutdoorTemp+EggsDontHatch.Nope
+* SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.BlockExecution
+* SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.Nope
+* SaveOurShip2.FixOutdoorTemp+HardpointsHelpTurrets.Prefix
+* SaveOurShip2.FixOutdoorTemp+NoVentingToSpace.Prefix
+
+</details>  
+
+<details>
+<summary>VE</summary>    
+
+* VFECore.Patch_ArmorUtility+GetPostArmorDamage.Prefix   
+* VFEMedieval.Patch_BackCompatibility+BackCompatibleDefName.Prefix      
+* VanillaTraitsExpanded.PawnAllowedToStartAnew_Patch.Prefix     
+* VFESecurity.Patch_Building_TurretGun+TryStartShootSomething.Prefix   
+
+</details>  
+
+<details>
+<summary>MapReroll</summary>  
+
+* MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
+* [10]MapReroll.Patches.DeterministicGenerationPatcher.DeterministicBeachSetup
+* MapReroll.Patches.CaravanEnterMapUtility_Enter_Patch.RecordPlayerAddedMapThings
+
+</details>   
+
+<details>
+<summary>TD_Enhancement</summary>  
+
+* TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
+* TD_Enhancement_Pack.NeverHomeArea.Prefix
+
+</details>   
+
+<details>
+<summary>Prison Labor</summary>  
+
+* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
+
+</details>   
+
+ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
+
+AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
+AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAreaSelectorPrefix
+AreaInclusionExclusion.Patches.AreaManagerPatches.NotifyEveryoneAreaRemovedPrefix
+
+DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
+DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
+
+AvoidFriendlyFire.AttackTargetFinder_BestAttackTarget_Patch.Prefix
+
+VanillaBiomes.VanillaBiomesPatches.BeachMaker_Prefix,
+
+LWM.DeepStorage.PatchBeautyUtilityCellBeauty.Prefix
+[800]LWM.DeepStorage.Patch_Building_DeSpawn_For_Building_Storage.Prefix
+
+QEthics.HarmonyPatches+GetWorkgiver_Patch.GetWorkgiver_Prefix
+
+Replace_Stuff.PlaceBridges.CancelBlueprint.Prefix,
+Replace_Stuff.DestroyedRestore.BlueprintRemoval.Prefix
+Replace_Stuff.Replace.DisableTurret.Prefix,
+
+UseBedrolls.BedDeSpawnRemove.Prefix
+UseBedrolls.CaravanBedrollSharer.Prefix,
+
+RimFridge.Patch_Building_NutrientPasteDispenser_FindFeedInAnyHopper.Prefix
+RimFridge.Patch_Building_NutrientPasteDispenser_HasEnoughFeedstockInHoppers.Prefix
+
+D9Framework.OrbitalTradeHook+TradeableCellsPatch.Prefix
+
+ProjectRimFactory.Common.HarmonyPatches.Patch_Building_Storage_Accepts.Prefix
+
+yayoCombat.patch_Building_TurretGun_MakeGun.Prefix,
+yayoCombat.patch_Building_TurretGun_MakeGun.Prefix
+
+[800]FireExt.BTG_TryFindNewTarget_PrePatch.PreFix
+
+SuppressionMod.Patch_Bullet_Impact.BulletImpactStuff
+
+CameraPlus.CameraDriver_CurrentZoom_Patch.Prefix
+
+Cities.CaravanArrivalAction_OfferGifts_CanOfferGiftsTo.Prefix
+Cities.CaravanEnterMapUtility_GetEnterCell.Prefix
+
+GiddyUpCaravan.Harmony.CaravanTicksPerMoveUtility_GetTicksPerMove.Prefix
+
+BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
+BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+
+SRTS.HarmonyTest_dp.Prefix
 
 # Trans:
 
