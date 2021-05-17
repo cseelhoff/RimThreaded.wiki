@@ -28,30 +28,28 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 ---
 
+
+
+
 # Pre:
 
+<details>
+<summary>Races</summary>  
+
+* AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
+* Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
+* Androids.HarmonyPatches.Patch_Caravan_NightResting
+
+</details>   
+
 BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
+BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
 
 SRTS.HarmonyTest_dp.Prefix,
 
 MapReroll.Patches.ActiveDropPod_PodOpen_Patch.RecordPodContents
-
-AlienRace.HarmonyPatches.GenerateRandomOldAgeInjuriesPrefix
-
-Androids.HarmonyPatches.CompatPatch_Boredom_GetReport
-
-RimThreaded.Alert_MinorBreakRisk_Patch.GetReport
-RimThreaded.AlertsReadout_Patch.AlertsReadoutUpdate
-RimThreaded.AmbientSoundManager_Patch.EnsureWorldAmbientSoundCreated
-RimThreaded.AttackTargetReservationManager_Patch.FirstReservationFor
-RimThreaded.AttackTargetReservationManager_Patch.GetReservationsCount
-RimThreaded.AttackTargetReservationManager_Patch.IsReservedBy
-RimThreaded.AttackTargetReservationManager_Patch.ReleaseAllClaimedBy
-RimThreaded.AttackTargetReservationManager_Patch.ReleaseAllForTarget
-RimThreaded.AttackTargetReservationManager_Patch.ReleaseClaimedBy
-RimThreaded.AttackTargetReservationManager_Patch.Reserve
-RimThreaded.RimThreadedHarmony.ReplaceFieldsTranspiler
-RimThreaded.AttackTargetsCache_Patch.DeregisterTarget
+[10]MapReroll.Patches.DeterministicGenerationPatcher.DeterministicBeachSetup
+MapReroll.Patches.CaravanEnterMapUtility_Enter_Patch.RecordPlayerAddedMapThings
 
 ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
 
@@ -63,26 +61,83 @@ TD_Enhancement_Pack.AreaManager_CanMakeNewAllowed.Prefix
 TD_Enhancement_Pack.NeverHomeArea.Prefix
 
 DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
+DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
 
-VFECore.Patch_ArmorUtility+GetPostArmorDamage.Prefix
+<details>
+<summary>VE</summary>    
+
+* VFECore.Patch_ArmorUtility+GetPostArmorDamage.Prefix   
+* VFEMedieval.Patch_BackCompatibility+BackCompatibleDefName.Prefix      
+* VanillaTraitsExpanded.PawnAllowedToStartAnew_Patch.Prefix     
+* VFESecurity.Patch_Building_TurretGun+TryStartShootSomething.Prefix   
+
+</details>  
 
 AvoidFriendlyFire.AttackTargetFinder_BestAttackTarget_Patch.Prefix
+
+VanillaBiomes.VanillaBiomesPatches.BeachMaker_Prefix,
+
+LWM.DeepStorage.PatchBeautyUtilityCellBeauty.Prefix
+[800]LWM.DeepStorage.Patch_Building_DeSpawn_For_Building_Storage.Prefix
+
+QEthics.HarmonyPatches+GetWorkgiver_Patch.GetWorkgiver_Prefix
+
+PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
+
+Replace_Stuff.PlaceBridges.CancelBlueprint.Prefix,
+Replace_Stuff.DestroyedRestore.BlueprintRemoval.Prefix
+Replace_Stuff.Replace.DisableTurret.Prefix,
+
+SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ShipPartIsDestroyed
+SaveOurShip2.FixOutdoorTemp+EggsDontHatch.Nope
+SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.BlockExecution
+SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.Nope
+SaveOurShip2.FixOutdoorTemp+HardpointsHelpTurrets.Prefix
+SaveOurShip2.FixOutdoorTemp+NoVentingToSpace.Prefix
+
+UseBedrolls.BedDeSpawnRemove.Prefix
+UseBedrolls.CaravanBedrollSharer.Prefix,
+
+RimFridge.Patch_Building_NutrientPasteDispenser_FindFeedInAnyHopper.Prefix
+RimFridge.Patch_Building_NutrientPasteDispenser_HasEnoughFeedstockInHoppers.Prefix
+
+D9Framework.OrbitalTradeHook+TradeableCellsPatch.Prefix
+
+ProjectRimFactory.Common.HarmonyPatches.Patch_Building_Storage_Accepts.Prefix
+
+yayoCombat.patch_Building_TurretGun_MakeGun.Prefix,
+yayoCombat.patch_Building_TurretGun_MakeGun.Prefix
+
+[800]FireExt.BTG_TryFindNewTarget_PrePatch.PreFix
+
+SuppressionMod.Patch_Bullet_Impact.BulletImpactStuff
+
+CameraPlus.CameraDriver_CurrentZoom_Patch.Prefix
+
+Cities.CaravanArrivalAction_OfferGifts_CanOfferGiftsTo.Prefix
+Cities.CaravanEnterMapUtility_GetEnterCell.Prefix
+
+GiddyUpCaravan.Harmony.CaravanTicksPerMoveUtility_GetTicksPerMove.Prefix
 
 # Post:
 
 AlienRace.HarmonyPatches.CanBingeNowPostfix
 AlienRace.HarmonyPatches.RandomHediffsToGainOnBirthdayPostfix
+AlienRace.HarmonyPatches.PawnAllowedToStartAnewPostfix
 
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetExplanation.Postfix
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetReport.Postfix
 
 SimpleSidearms.intercepts.Alert_HunterLacksRangedWeapon_HuntersWithoutRangedWeapon_Postfix.HuntersWithoutRangedWeapon
+SimpleSidearms.intercepts.AutoUndrafter_AutoUndraftTick_Postfix.AutoUndraftTick
 
 TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Food.Postfix
 TD_Enhancement_Pack.Alerts.AlertPatchNameMap_Medicine.Postfix
 TD_Enhancement_Pack.NotifyEveryoneAreaRemoved_Patch.Postfix
 TD_Enhancement_Pack.TryMakeNewAllowed_Patch.Postfix
 TD_Enhancement_Pack.AreaOrder.Postfix
+TD_Enhancement_Pack.DoNotHarvest_Building_Gizmo.Postfix
+TD_Enhancement_Pack.BuildingStorage_GetGizmos_Patch.InsertUrgentRefillGizmos,
 
 SmartMedicine.StockUp.LowMedicineWarning.Postfix
 
@@ -94,30 +149,125 @@ AreaInclusionExclusion.Patches.AreaManagerPatches.AreaManagerUpdatePostfix
 AreaInclusionExclusion.Patches.AreaManagerPatches.ExposeDataPostfix
 
 PrisonLabor.HarmonyPatches.Patches_LaborArea.AddLaborAreaPatch.Postfix
+PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_ExposeBillGroup.Postfix
+PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_RemoveBillFromUtility.Postfix
+PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Postfix
+PrisonLabor.HarmonyPatches.Patches_Construction.Patch_BlueprintsForPlayerFaction.Postfix
 
 GiddyUpCore.Harmony.ArmorUtility_ApplyArmor.Postfix,
 GiddyUpCore.Harmony.ArmorUtility_ApplyArmor.Postfix
+GiddyUpCore.Harmony.Building_Door_get_BlockedOpenMomentary.Postfix
+
+Mehni.Misc.Modifications.HarmonyPatches.StayWhereIPutYou_Postfix
+
+MSE2.BackCompatibility.ConvertDefNames.Convert
+MSE2.HarmonyPatches.Bill_IsFixedOrAllowedIngredient.CheckForTargetLimb
+
+BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+
+Rimefeller.HarmonyPatches+Harmony_IsCheapWallStuff.Postfix
+
+Bubbles.Patch.Verse_BattleLog_Add.Postfix
+
+[-10]MapReroll.Patches.DeterministicGenerationPatcher.PopDeterministicRandState
+
+QEthics.HarmonyPatches+AddBill_Patch.AddBillPostfix
+QEthics.HarmonyPatches+DeleteBill_Patch.DeleteBillPostfix,
+
+Replace_Stuff.NewThing.NewThingDeconstructWork_Blueprint.Postfix
+Replace_Stuff.Replace.DisableWorkbench.Postfix
+
+MinifyEverything.MinifyEverything.AfterInstall
+
+QualityOfBuilding.QualityOfBuildingBlueprint_InstallPatch.Postfix
+
+DubsBadHygiene.Patches.HarmonyPatches.ForceAllowPlaceOver_Postfix
+DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerCanAcceptSowNow_Postfix
+
+SaveOurShip2.FixOutdoorTemp+NoClaimingEnemyShip.Nope
+SaveOurShip2.FixOutdoorTemp+NotifyCombatManager.ReplaceShipPart
+SaveOurShip2.FixOutdoorTemp+TorpedoesCanBeLoaded.CheckThisOneToo
+SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsB.UpdateIt
+SaveOurShip2.FixOutdoorTemp+AllowCrittersleepCaskets.CrittersCanSleepToo
+SaveOurShip2.FixOutdoorTemp+CantEnterCryptonest.AlsoNope
+SaveOurShip2.FixOutdoorTemp+UpdateCasketGraphicsA.UpdateIt
+SaveOurShip2.OtherGizmoFix.AddTheStuffToTheYieldReturnedEnumeratorThingy
+
+SaveStorageSettings.Patch_Building_GetGizmos.Postfix
+SaveStorageSettings.Patch_BuildingStorage_GetGizmos.Postfix
+
+<details>
+<summary>VE</summary>    
+
+* VFESecurity.Patch_Building+PreApplyDamage.Postfix
+* VFESecurity.Patch_Building_TurretGun+DrawExtraSelectionOverlays.Postfix
+* VFESecurity.Patch_Building_TurretGun+OrderAttack.Postfix
+* VFE.Mechanoids.HarmonyPatches.MachinesCannotJoinCaravans.Postfix
+* VanillaTraitsExpanded.GetTicksPerMove_Patch.Postfix
+
+</details>  
+
+UseBedrolls.TempBedGizmo.Postfix,
+UseBedrolls.TravelerBedGizmo.Postfix
+UseBedrolls.RemoveAllOwners_Patch.Postfix
+
+DubRoss.Harmony_BedColour.Postfix
+
+Locks.HarmonyPatches.Patch_RemoveLockData.Postfix
+Locks.HarmonyPatches.Patch_AddLockDataToSave.Postfix
+
+LWM.DeepStorage.PatchDisplay_Notify_ReceivedThing.Postfix
+LWM.DeepStorage.PatchDisplay_SpawnSetup.Postfix
+
+CameraPlus.CameraDriver_CalculateCurInputDollyVect_Patch.Postfix
+
+SRTS.StartUp.LaunchAndBombGizmosPassthrough,
+
+Syrchalis_SetUpCamp.GetGizmosPatch.GetGizmosPostfix,
+
+RoadsOfTheRim.Patch_Caravan_GetGizmos.Postfix,
+RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 
 # Trans:
 
 TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
 
 AlienRace.HarmonyPatches.BodyReferenceTranspiler
+AlienRace.HarmonyPatches.BodyReferenceTranspiler
+AlienRace.HarmonyPatches.BodyReferenceTranspiler
 
 TD_Enhancement_Pack.DoAreaSelector_Patch.Transpiler
 TD_Enhancement_Pack.DoAllowedAreaSelectors_Patch.Transpiler,
+TD_Enhancement_Pack.ZoomToMouse.Transpiler
+TD_Enhancement_Pack.TradeRequestWorstFirst.Transpiler
 
 AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAllowedAreaSelectorsTranspiler
 AreaInclusionExclusion.Patches.AreaPatches.ItemPropertyGetterTranspiler
 
-VFECore.Patch_ArmorUtility+ApplyArmor.Transpiler
+<details>
+<summary>VE</summary>    
 
-VFESecurity.Patch_AttackTargetFinder+manual_BestAttackTarget.Transpiler,
-VFESecurity.Patch_AttackTargetFinder+BestShootTargetFromCurrentPosition.Transpiler
+* VFECore.Patch_ArmorUtility+ApplyArmor.Transpiler
+* VFESecurity.Patch_AttackTargetFinder+manual_BestAttackTarget.Transpiler,  
+* VFESecurity.Patch_AttackTargetFinder+BestShootTargetFromCurrentPosition.Transpiler  
+* VFESecurity.Patch_Building_Trap+Spring.Transpiler  
+
+</details>  
 
 ThickArmor.GetPostArmorDamage_Patch.Transpiler
 
-RimThreaded.RimThreadedHarmony.ReplaceFieldsTranspiler
-RimThreaded.RimThreadedHarmony.ReplaceFieldsTranspiler
-RimThreaded.RimThreadedHarmony.ReplaceFieldsTranspiler
-RimThreaded.RimThreadedHarmony.ReplaceFieldsTranspiler
+Replace_Stuff.OverMineable.BlueprintToFrameUnderRock.Transpiler
+Replace_Stuff.CoolersOverWalls.WideVentLocationTemp.Transpiler
+
+PrisonLabor.HarmonyPatches.Patches_AssignBed.Patch_AssignPrisonersToBed.Transpiler
+
+Locks.HarmonyPatches.Patch_AddLockGizmoToDoors.Transpiler
+Locks.HarmonyPatches.Patch_InjectLockCheck.Transpiler
+
+CommonSense.RandomIngredients+GenRecipe_TryDispenseFood_CommonSensePatch.CleanIngList
+
+CameraPlus.CameraDriver_ApplyPositionToGameObject_Patch.Transpiler
+CameraPlus.CameraDriver_Update_Patch.Transpiler,
+CameraPlus.CameraDriver_CurrentViewRect_Patch.Transpiler
+
+GiddyUpRideAndRoll.Harmony.CaravanEnterMapUtility_Enter.Transpiler
