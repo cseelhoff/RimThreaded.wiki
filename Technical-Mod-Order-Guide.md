@@ -526,3 +526,5 @@ CameraPlus.CameraDriver_Update_Patch.Transpiler,
 CameraPlus.CameraDriver_CurrentViewRect_Patch.Transpiler
 
 GiddyUpRideAndRoll.Harmony.CaravanEnterMapUtility_Enter.Transpiler
+
+---
