@@ -27,132 +27,134 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+
 # Harmony Mods
-* Prepatcher
-* BetterLoading
-* ModCheck (Continued)
-* SRTS Expanded
-* HugsLib
-* Mod Manager
-* D9 Framework
-* Vanilla Expanded Framework
-* RWLayout
-* ModDiff
-* Camera+
-* More Vanilla Biomes
-* Prepare Landing
-* Better Map Sizes
-* [KV] More Trait Slots
-* [KV] Consolidated Traits
-* [SYR] Scar Removal Plus
-* Questionable Ethics Enhanced
-* Life Support Continued [1.1][1.2]
-* Medical Supplements (Continued)
-* Medical System Expansion 2
-* Prison Labor
-* Dubs Bad Hygiene
-* Simple sidearms
-* Yayo's Combat 3
-* Brrr and Phew (Continued)
-* Use Bedrolls
-* Smart Medicine
-* Meals On Wheels
-* Replace Stuff
-* Share The Load
-* Build From Inventory
-* Smarter Construction
-* Jobs of Opportunity (While You're Up)
-* Billy's Improved Caravan Formation (Continued)
-* Common Sense
-* Ugh You Got Me
-* Stabilize
-* Dubs Break Mod
-* Suppression
-* Use Minified Buildings
-* [KV] Path Avoid
-* Guards For Me
-* Raiders Never Die (Continued)
-* Hunt for Me
-* Ignite Everything
-* Where's My Bed?
-* [SYR] Set Up Camp
-* Auto-Cut Blight
-* [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings
-* Selectable Sculpture Graphic
-* QualityBuilder
-* 4M Mehni's Misc Modifications [1.2]
-* Locks
+
 * [D] Ignorance Is Bliss
-* Safely Hidden Away
-* Area Inclusion & Exclusion
-* [KV] Show Hair With Hats or Hide All Hats
-* Vanilla Events Expanded
-* Fluffy Breakdowns
-* ResearchPal - Forked
-* Animal Tab
-* Work Tab
-* Grouped Pawns Lists
-* Pharmacist
-* Drug Response (Continued)
-* Blueprints
-* More Planning
-* World Map Beautification Project
-* No Debris 1.1/1.2
-* Interaction Bubbles
-* RenameColony
-* TD Enhancement Pack
-* CM Color Coded Mood Bar [1.1+]
-* Pawn Badge Fan Fork
-* Show Draftees Weapon
-* Wearing Armor Info
-* Compact Hediffs
-* Better Message Placement (Continued)
-* Food Alert (Continued)
-* Rimworld Search Agency (Continued)
-* Reorderer
-* Level Up!
-* Drug Policy Fix (Continued)
-* Immunities Reset (Continued)
-* Grazing Lands
-* Less Arbitrary Surgery (Continued)
-* Loading In Progress
-* Thick Armor
-* Amnabi's Flags
-* Dub's Paint Shop
-* Architect Expanded - Fences
-* Roads of the Rim (Continued)
-* Auto Seller
-* Colony Manager
-* Empire
-* Rimatomics
-* Rimefeller
-* Save Our Ship 2
-* Project RimFactory Lite
-* Omni Core Drill
+* [KV] Consolidated Traits
+* [KV] More Trait Slots
+* [KV] Path Avoid
 * [KV] RimFridge
-* Pick Up And Haul (Continued)
-* Stockpile Stack Limit (Continued)
+* [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings
+* [KV] Show Hair With Hats or Hide All Hats
+* [SYR] Scar Removal Plus
+* [SYR] Set Up Camp
+* [XND] Tiny Tweaks (Continued)
+* 4M Mehni's Misc Modifications [1.2]
+* Amnabi's Flags
+* Animal Tab
+* Architect Expanded - Fences
+* Area Inclusion & Exclusion
+* Auto Seller
+* Auto-Cut Blight
+* Better Infestations 1.2
+* Better Map Sizes
+* Better Message Placement (Continued)
+* BetterLoading
+* Billy's Improved Caravan Formation (Continued)
+* Blueprints
+* Brrr and Phew (Continued)
+* Build From Inventory
+* Camera+
+* CM Color Coded Mood Bar [1.1+]
+* Colony Manager
+* Combat Training - Forked
+* Common Sense
+* Compact Hediffs
+* D9 Framework
+* Drug Policy Fix (Continued)
+* Drug Response (Continued)
+* Dub's Paint Shop
+* Dubs Bad Hygiene
+* Dubs Break Mod
+* Empire
 * Expanded Roofing
-* Stuffed Floors
-* Trade Ships Drop Spot
-* Insulation (Continued)
-* RT Fuse
-* RT Solar Flare Shield
-* Power Logic
-* Power++
-* Parallel Power Grid (Parallel Conduits)
-* Gimmicks (Continued)
 * Fire Extinguisher (Continued)
 * Fire Warden (Continued)
-* Combat Training - Forked
-* [XND] Tiny Tweaks (Continued)
+* Fluffy Breakdowns
+* Food Alert (Continued)
+* Gimmicks (Continued)
+* Grazing Lands
+* Grouped Pawns Lists
+* Guards For Me
+* HugsLib
+* Hunt for Me
+* Ignite Everything
+* Immunities Reset (Continued)
+* Insulation (Continued)
+* Interaction Bubbles
+* Jobs of Opportunity (While You're Up)
+* Less Arbitrary Surgery (Continued)
+* Level Up!
+* Life Support Continued [1.1][1.2]
+* Loading In Progress
+* Locks
+* Meals On Wheels
+* Medical Supplements (Continued)
+* Medical System Expansion 2
+* Mod Manager
+* ModCheck (Continued)
+* ModDiff
+* More Planning
+* More Vanilla Biomes
+* No Debris 1.1/1.2
+* Omni Core Drill
+* Parallel Power Grid (Parallel Conduits)
+* Pawn Badge Fan Fork
+* Pharmacist
+* Pick Up And Haul (Continued)
+* Power Logic
+* Power++
+* Prepare Landing
+* Prepatcher
+* Prison Labor
+* Project RimFactory Lite
+* Quality Of Building
+* QualityBuilder
+* Questionable Ethics Enhanced
+* Raiders Never Die (Continued)
+* RenameColony
+* Reorderer
+* Replace Stuff
+* ResearchPal - Forked
+* Rimatomics
+* Rimefeller
+* RimThreaded [1.2]
+* Rimworld Search Agency (Continued)
+* Roads of the Rim (Continued)
+* RT Fuse
+* RT Solar Flare Shield
+* RWLayout
+* Safely Hidden Away
+* Save Our Ship 2
+* Selectable Sculpture Graphic
+* Share The Load
+* Show Draftees Weapon
+* Simple sidearms
+* Smart Medicine
+* Smarter Construction
+* SRTS Expanded
+* Stabilize
+* Stockpile Stack Limit (Continued)
+* Stuffed Floors
+* Suppression
+* TD Enhancement Pack
+* Thick Armor
+* Trade Ships Drop Spot
+* Ugh You Got Me
+* Use Bedrolls
+* Use Minified Buildings
+* Vanilla Events Expanded
+* Vanilla Expanded Framework
+* Vanilla Factions Expanded - Medieval
 * Vanilla Fishing Expanded
 * Vanilla Plants Expanded
-* Vanilla Factions Expanded - Medieval
-* Better Infestations 1.2
 * Vanilla Textures Expanded
-* Quality Of Building
-* RimThreaded [1.2]
+* Wearing Armor Info
+* Where's My Bed?
+* Work Tab
+* World Map Beautification Project
+* Yayo's Combat 3
 
 ---
 
