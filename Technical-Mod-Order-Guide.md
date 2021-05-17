@@ -31,9 +31,12 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
   * Pre Core
     * Harmony
   * Core
+    * Core
     * Royalty
   * Libraries
     * HugsLib
+    * JecsTools
+    * ToolBox
   * Harmony Mods
     * Post
     * Pre
