@@ -290,6 +290,13 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 </details>   
 
+<details>
+<summary>Prison Labor</summary>  
+
+* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
+
+</details>   
+
 ProstheticNoMissingBodyParts.Patch_ApparelUtility_HasPartsToWear.Prefix
 
 AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
@@ -307,8 +314,6 @@ LWM.DeepStorage.PatchBeautyUtilityCellBeauty.Prefix
 [800]LWM.DeepStorage.Patch_Building_DeSpawn_For_Building_Storage.Prefix
 
 QEthics.HarmonyPatches+GetWorkgiver_Patch.GetWorkgiver_Prefix
-
-PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Prefix
 
 Replace_Stuff.PlaceBridges.CancelBlueprint.Prefix,
 Replace_Stuff.DestroyedRestore.BlueprintRemoval.Prefix
@@ -400,6 +405,17 @@ SRTS.HarmonyTest_dp.Prefix
 
 </details>  
 
+<details>
+<summary>Prison Labor</summary>  
+
+* PrisonLabor.HarmonyPatches.Patches_LaborArea.AddLaborAreaPatch.Postfix
+* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_ExposeBillGroup.Postfix
+* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_RemoveBillFromUtility.Postfix
+* PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Postfix
+* PrisonLabor.HarmonyPatches.Patches_Construction.Patch_BlueprintsForPlayerFaction.Postfix
+
+</details>   
+
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetExplanation.Postfix
 RoadsOfTheRim.Patch_Alert_CaravanIdle_GetReport.Postfix
 
@@ -414,12 +430,6 @@ AreaInclusionExclusion.Patches.AreaPatches.InvertPostfix
 AreaInclusionExclusion.Patches.AreaPatches.MarkDirtyPostfix
 AreaInclusionExclusion.Patches.AreaManagerPatches.AreaManagerUpdatePostfix
 AreaInclusionExclusion.Patches.AreaManagerPatches.ExposeDataPostfix
-
-PrisonLabor.HarmonyPatches.Patches_LaborArea.AddLaborAreaPatch.Postfix
-PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_ExposeBillGroup.Postfix
-PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_RemoveBillFromUtility.Postfix
-PrisonLabor.HarmonyPatches.Patches_BillAssignation.Patch_Bill_ProductionWithUft.Postfix
-PrisonLabor.HarmonyPatches.Patches_Construction.Patch_BlueprintsForPlayerFaction.Postfix
 
 GiddyUpCore.Harmony.ArmorUtility_ApplyArmor.Postfix,
 GiddyUpCore.Harmony.ArmorUtility_ApplyArmor.Postfix
@@ -504,6 +514,13 @@ RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
 
 </details>  
 
+<details>
+<summary>Prison Labor</summary>  
+
+* PrisonLabor.HarmonyPatches.Patches_AssignBed.Patch_AssignPrisonersToBed.Transpiler
+
+</details>   
+
 TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
 
 AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAllowedAreaSelectorsTranspiler
@@ -513,8 +530,6 @@ ThickArmor.GetPostArmorDamage_Patch.Transpiler
 
 Replace_Stuff.OverMineable.BlueprintToFrameUnderRock.Transpiler
 Replace_Stuff.CoolersOverWalls.WideVentLocationTemp.Transpiler
-
-PrisonLabor.HarmonyPatches.Patches_AssignBed.Patch_AssignPrisonersToBed.Transpiler
 
 Locks.HarmonyPatches.Patch_AddLockGizmoToDoors.Transpiler
 Locks.HarmonyPatches.Patch_InjectLockCheck.Transpiler
