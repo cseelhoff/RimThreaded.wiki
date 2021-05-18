@@ -533,62 +533,62 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 </details>
 
 #### Colony Manager
-<details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
 
 #### Combat Training - Forked
-<details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
 
 #### Common Sense
 <details>
 <summary>Post</summary> 
 
-* 
+* CommonSense.IngredientPriority+FoodUtility_FoodOptimality.Postfix
+* CommonSense.GenPlace_TryDropSpawn_NewTmp_CommonSensePatch.Postfix
+* CommonSense.JobGiver_Wander_TryGiveJob_CommonSensePatch.Postfix
+* CommonSense.JobGiver_GetJoy_TryGiveJob_CommonSensePatch.Postfix
+* CommonSense.Need_NeedInterval_CommonSensePatch.Postfix
+* CommonSense.RCellFinder_CanWanderToCell_CommonSensePatch.Postfix
+* CommonSense.MealStacking+CompIngredients_CanStackWith_CommonSensePatch.Postfix
+* CommonSense.RandomIngredients+ThingMaker_MakeThing_CommonSensePatch.Postfix,
+* CommonSense.ThingOwnerThing_TryAdd_CommonSensePatch.Postfix
+* CommonSense.ThingWithComps_ExposeData_CommonSensePatch.Postfix
+* CommonSense.IngredientPriority+WorkGiver_DoBill_TryStartNewDoBillJob_CommonSensePatch.Postfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-* 
+* CommonSense.FoodUtility_WillIngestFromInventoryNow_CommonSensePatch.Prefix
+* CommonSense.ITab_Pawn_Gear_DrawThingRow_CommonSensePatch.Prefix
+* CommonSense.JobDriver_DoBill_MakeNewToils_CommonSensePatch.Prefix
+* CommonSense.JobDriver_PrepareToIngestToils_ToolUser_CommonSensePatch.Prefix
+* CommonSense.JobDriver_SocialRelax_MakeNewToils_CommonSensePatch.Prefix
+* CommonSense.PatchBadHy+JobGiver_DrinkWater_GetPriority_CommonSensePatch.Prefix
+* CommonSense.CravingForOutdoors+JobGiver_GetJoy_TryGiveJob_CommonSensePatch.Prefix,
+* CommonSense.PatchBadHy+JobGiver_HaveWash_GetPriority_CommonSensePatch.Prefix
+* CommonSense.JoyPriority+JobGiver_PackFood_TryGiveJob_CommonSensePatch.Prefix
+* CommonSense.JobGiver_UnloadYourInventory_TryGiveJob_CommonSensePatch.Prefix
+* CommonSense.PatchBadHy+JobGiver_UseToilet_GetPriority_CommonSensePatch.Prefix
+* CommonSense.JobGiver_Wander_TryGiveJob_CommonSensePatch.Prefix
+* CommonSense.DrugPolicy+Pawn_DrugPolicyTracker_AllowedToTakeScheduledNow_CommonSensePatch.Prefix
+* CommonSense.OpportunisticTasks+Pawn_JobTracker_EndCurrentJob_CommonSensePatch.Prefix,
+* CommonSense.OpportunisticTasks+Pawn_JobTracker_StartJob_CommonSensePatch.Prefix,
+* CommonSense.ITab_Pawn_Gear_DrawThingRow_CommonSensePatch.Prefix
+* CommonSense.TextChanges+ThingFilter_SetAllowAllWhoCanMake_CommonSensePatch.Prefix
+* CommonSense.TextChanges+ThingFilter_Summary_CommonSensePatch.Prefix
+* CommonSense.WorkGiver_ClearSnow_Patch+WorkGiver_ClearSnow_ShouldSkip_CommonSensePatch.Prefix
+* CommonSense.WorkGiver_VisitSickPawn_JobOnThing_CommonSensePatch.Prefix
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-* 
+* CommonSense.RandomIngredients+GenRecipe_TryDispenseFood_CommonSensePatch.CleanIngList
+* CommonSense.RandomIngredients+GenRecipe_MakeRecipeProducts_CommonSensePatch.CleanIngList,
+* CommonSense.JobDriver_Goto_MoveNext_CommonSensePatch.Transpiler
+* CommonSense.PutBackToBackpack+Pawn_CleanupCurrentJob_CommonSensePatch.Transpiler
+* CommonSense.TextChanges+StatsReportUtility_DrawStatsReport_CommonSensePatch.Transpiler
+* CommonSense.RandomIngredients+Thing_SplitOff_CommonSensePatch.CleanIngList
+* CommonSense.JoyPriority+ThinkNode_Priority_GetJoy_GetPriority_CommonSensePatch.Transpiler
+* CommonSense.IngredientPriority+WorkGiver_DoBill_TryFindBestBillIngredientsInSet_AllowMix_CommonSensePatch.AddSort
 
 </details>
 
@@ -596,19 +596,20 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-* 
+* PeteTimesSix.CompactHediffs.HarmonyPatches.HealthCardUtility_VisibleHediffGroupsInOrder.HealthCardUtility_VisibleHediffGroupsInOrder_Postfix
+* PeteTimesSix.CompactHediffs.HarmonyPatches.ITab_Pawn_Health_Patches.ITab_Pawn_Health_Patches_ctor_Postifx
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-* 
+* PeteTimesSix.CompactHediffs.HarmonyPatches.HealthCardUtility_DrawHediffRow.HealthCardUtility_DrawHediffRow_DestructivePrefix
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-* 
+* PeteTimesSix.CompactHediffs.HarmonyPatches.HealthCardUtility_DrawPawnHealthCard.HealthCardUtility_DrawPawnHealthCard_Transpiler
 
 </details>
 
@@ -619,19 +620,28 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-* 
+* D9Framework.NegativeFertilityPatch+NegativeFertilityPostfix.GrowthRateFactor_FertilityPostfix
+* D9Framework.CompFromStuff+AddCompPostfix.MakeThingPostfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-* 
+* D9Framework.OrbitalTradeHook+TradeableCellsPatch.Prefix
+* D9Framework.DeconstructReturnFix+CalcFix.DoLeavingsForPrefix
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-* 
+* D9Framework.CMFHarmonyPatch.ITab_Pawn_Gear_DrawThingRowTranspiler,
+* D9Framework.CMFHarmonyPatch.MassUtility_CapacityTranspiler
+* D9Framework.CMFHarmonyPatch.MassUtility_CountToPickUpUntilOverEncumberedTranspiler
+* D9Framework.CMFHarmonyPatch.MassUtility_GearMassTranspiler
+* D9Framework.CMFHarmonyPatch.MassUtility_InventoryMassTranspiler
+* D9Framework.CMFHarmonyPatch.MassUtility_WillBeOverEncumberedAfterPickingUpTranspiler
+* D9Framework.CMFHarmonyPatch.StatWorker_GetBaseValueForTranspiler
+* D9Framework.CMFHarmonyPatch.StatWorker_GetExplanationUnfinalizedTranspiler
 
 </details>
 
@@ -639,142 +649,98 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
+* [0]DrugPolicyFix.MakeNewDrugPolicy_Patch.Postfix
 
 </details>
 
 #### Drug Response (Continued)
-<details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
 
 #### Dub's Paint Shop
-<details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
 
 #### Dubs Bad Hygiene
 <details>
 <summary>Post</summary> 
 
-* 
+* DubsBadHygiene.Patches.HarmonyPatches.ForceAllowPlaceOver_Postfix
+* DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerCanAcceptSowNow_Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_InappropriateForTitle.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+H_WillIngestFromInventoryNow.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_FinalizeInit.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+H_MouseoverReadoutOnGUI.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_WillSoonHaveBasicNeed.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches.TryPickupFilth_Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_ShouldHaveNeed.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_SetupMoveIntoNextCell.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_QuestPart_FeedPawns.Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_CanWanderToCell.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches.GetScore_Postfix
+* DubsBadHygiene.Patches.HarmonyPatches+H_DoTerrainChangedEffects.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_Ingested.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_ThingSetMaker_ResourcePod.Postfix,
+* DubsBadHygiene.Patches.HarmonyPatches.CanRefuelThing_Postfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-* 
+* DubsBadHygiene.Patches.HarmonyPatches+H_UpdateAllAreasLinks.Prefix
+* DubsBadHygiene.Patches.HarmonyPatches.PlantGrowerTickRare_Prefix
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_TrySatisfyPawnNeeds.Prefix
+* DubsBadHygiene.Patches.HarmonyPatches+H_DefFromNode.Prefix
+* DubsBadHygiene.Patches.HarmonyPatches.CanBuildOnTerrain_Prefix
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_DropUnusedInventory.Prefix,
+* DubsBadHygiene.Patches.HarmonyPatches.GridRegen_Prefix,
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_ClearAllMapsAndWorld.Prefix,
+* DubsBadHygiene.Patches.HarmonyPatches+Patch_PawnRenderer.Prefix,
+* DubsBadHygiene.Patches.HarmonyPatches+Harmony_TerrainPostLoad.Prefix
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-* 
+* DubsBadHygiene.Patches.HarmonyPatches+H_CalculateFertilityAt.Transpiler
+* DubsBadHygiene.Patches.HarmonyPatches+H_MouseoverReadoutOnGUI.Transpiler,
 
 </details>
 
 #### Dubs Break Mod
 <details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
 <summary>Pre</summary> 
 
-* 
+* DubsBreakMod.Harmony_CurrentPossibleMoodBreaks.Prefix
 
 </details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
-
 
 ## E
 
 #### Empire
-<details>
-<summary>Post</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-* 
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-* 
-
-</details>
 
 #### Expanded Roofing
 <details>
 <summary>Post</summary> 
 
-* 
+* ExpandedRoofing.HarmonyPatches.GameInited,
+* ExpandedRoofing.HarmonyPatches.BuildingRepairedPostfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-* 
+* ExpandedRoofing.HarmonyPatches.RoofLeavings
+* ExpandedRoofing.RoofGridCellBoolGiver.RoofGridColorDetour
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-* 
+* ExpandedRoofing.HarmonyPatches.TransparentRoofOutputFactorFix
+* ExpandedRoofing.HarmonyPatches.FixClearBuildingArea
+* ExpandedRoofing.HarmonyPatches.PlantLightingFix
+* ExpandedRoofing.HarmonyPatches.ThickRoofInfestationFix
+* ExpandedRoofing.FixFinishFrameBuildOrder.Transpiler
+* ExpandedRoofing.RoofGridCellBoolGiver.RoofGridExtraColorDetour
+* ExpandedRoofing.RoofMaintenance_Patches.SetRoofTranspiler
+* ExpandedRoofing.HarmonyPatches.TransparentRoofLightingOverlayFix
 
 </details>
 
