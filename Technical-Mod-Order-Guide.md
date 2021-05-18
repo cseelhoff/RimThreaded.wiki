@@ -253,59 +253,51 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-
+* AnimalTab.Patch_GenerateImpliedDefs_PreResolve.Postfix
+* AnimalTab.Patch_InjectTrainerSettingsComp.Postfix
+* AnimalTab.Patch_InjectTrainerSettingsGizmo.Postfix,
+* AnimalTab.Patch_WorkGiver_Tame_JobOnThing.Postfix
+* AnimalTab.Patch_WorkGiver_Train_JobOnThing.Postfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-
+* AnimalTab.Patch_ThingSelectionUtility+Pre_SelectNextColonist.Prefix
+* AnimalTab.Patch_ThingSelectionUtility+Pre_SelectPreviousColonist.Prefix
 
 </details>
 
 #### Architect Expanded - Fences
-<details>
-<summary>Post</summary> 
-
-
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-
-
-</details>
 
 #### Area Inclusion & Exclusion
 <details>
 <summary>Post</summary> 
 
-
+* AreaInclusionExclusion.Patches.AreaPatches.InvertPostfix
+* AreaInclusionExclusion.Patches.AreaPatches.MarkDirtyPostfix
+* AreaInclusionExclusion.Patches.AreaManagerPatches.AreaManagerUpdatePostfix
+* AreaInclusionExclusion.Patches.AreaManagerPatches.ExposeDataPostfix
+* AreaInclusionExclusion.Patches.LoadIDsWantedBankPatches.RegisterLoadIDReadFromXmlPostfix
+* AreaInclusionExclusion.Patches.GamePatches.MapRemovedPostfix
+* AreaInclusionExclusion.Patches.PlayerSettingsPatches.NotifyAreaRemovedPostfix
 
 </details>
 <details>
 <summary>Pre</summary> 
 
-
+* AreaInclusionExclusion.Patches.AreaPatches.MarkForDrawPrefix
+* AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAreaSelectorPrefix,
+* AreaInclusionExclusion.Patches.AreaManagerPatches.NotifyEveryoneAreaRemovedPrefix
+* AreaInclusionExclusion.Patches.DebugLoadIDsSavingErrorsCheckerPatches.RegisterReferencedPrefix
+* AreaInclusionExclusion.Patches.PlayerSettingsPatches.AreaRestrictionSetterPrefix
 
 </details>
 <details>
 <summary>Trans</summary> 
 
-
+* AreaInclusionExclusion.Patches.AreaPatches.ItemPropertyGetterTranspiler
+* AreaInclusionExclusion.Patches.AreaAllowedGUIPatches.DoAllowedAreaSelectorsTranspiler
 
 </details>
 
@@ -313,19 +305,7 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-
+* RWAutoSell.MergePatcher.MergeAllowedTradeableMatching,
 
 </details>
 
@@ -333,55 +313,471 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 <details>
 <summary>Post</summary> 
 
-
-
-</details>
-<details>
-<summary>Pre</summary> 
-
-
-
-</details>
-<details>
-<summary>Trans</summary> 
-
-
+* AnotherRimworldMod.Plant_CropBlighted.Postfix
 
 </details>
 
 ## B
 
 #### Better Infestations 1.2
+<details>
+<summary>Post</summary> 
+
+* BetterInfestations.Patches+Patch_FactionGenerator_GenerateFactionsIntoWorld.Postfix,
+* BetterInfestations.Patches+Patch_Pawn_HealthTracker_PreApplyDamage.Postfix
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* BetterInfestations.Patches+Patch_HiveUtility_AnyHivePreventsClaiming.Prefix
+* BetterInfestations.Patches+Patch_InfestationCellFinder_DebugDraw.Prefix
+* BetterInfestations.Patches+Patch_InfestationCellFinder_GetScoreAt.Prefix
+* BetterInfestations.Patches+Patch_InfestationCellFinder_TryFindCell.Prefix
+* BetterInfestations.Patches+Patch_InspectPaneFiller_DrawInspectStringFor.Prefix
+* BetterInfestations.Patches+Patch_Lord_CanExistWithoutPawns.Prefix
+* BetterInfestations.Patches+Patch_PathFinder_GetBuildingCost.Prefix
+* BetterInfestations.Patches+Patch_Pawn_MindState_StartFleeingBecauseOfPawnAction.Prefix
+* BetterInfestations.Patches+Patch_Pawn_NativeVerbs_CheckCreateVerbProperties.Prefix
+* BetterInfestations.Patches+Patch_Site_CheckAllEnemiesDefeated.Prefix
+* BetterInfestations.Patches+Patch_Site_PostMapGenerate.Prefix
+* BetterInfestations.Patches+Patch_Site_ShouldRemoveMapNow.Prefix
+
+</details>
+
 #### Better Map Sizes
+<details>
+<summary>Post</summary> 
+
+* CustomMapSizes.Patch_Page_SelectStartingSite_PostOpen.Postfix
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* CustomMapSizes.HarmonyPatches.Patch_Dialog_AdvancedGameConfig_DoWindowContents.Transpiler
+* CustomMapSizes.HarmonyPatches.Patch_Game_InitNewGame.Transpiler,
+
+</details>
+
 #### Better Message Placement (Continued)
+<details>
+<summary>Trans</summary> 
+
+* Better_Message_Placement.Better_Message_Placement+HarmonyPatches+Messages_MessagesDoGUI_Patch.Transpiler
+
+</details>
+
 #### BetterLoading
+<details>
+<summary>Post</summary> 
+
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageResolveDefDatabases.PostMOGT
+* BetterLoading.Stage.InitialLoad.StageConstructDefs.ThreadSafeGetTypeInAnyAssembly
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostEnumerateChildren
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostLRI
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageReadXML.AlternativeLoadModXml
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageReadXML.OnLoadDefsComplete
+* BetterLoading.Stage.InitialLoad.StageApplyPatches.PostLoadPatches,
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Stage.InitialLoad.StageApplyPatches.PostApplyPatch
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostUpdateCheck
+* BetterLoading.Stage.InitialLoad.StageUnifyXML.PostGetDocumentElement
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PostDefsLoaded
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* BetterLoading.Stage.InitialLoad.StageInitMods.OnActivatorCreateInstance
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageResolveDefDatabases.PreGenImplied
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageConstructDefs.PreDefFromNode
+* BetterLoading.Stage.InitialLoad.StageResolveDefDatabases.PreMOGT
+* BetterLoading.Utils.HarmonyPatchCancelMethod
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageApplyPatches.PreApplyPatches
+* BetterLoading.Stage.InitialLoad.StageUnifyXML.PreUnifyXML
+* BetterLoading.Utils.HarmonyPatchCancelMethod
+* BetterLoading.Stage.InitialLoad.StageRegisterDefs.PreParseProcXml,
+* BetterLoading.Stage.InitialLoad.StageConstructDefs.PreParseProcXml
+* BetterLoading.Stage.InitialLoad.StageRunPostLoadPreFinalizeCallbacks.PreExecToExecWhenFinished,
+* BetterLoading.Stage.InitialLoad.StageRunPostFinalizeCallbacks.PreExecToExecWhenFinished
+* BetterLoading.BetterLoadingMain.DisableVanillaLoadScreen
+* BetterLoading.Stage.InitialLoad.StageRunPostLoadPreFinalizeCallbacks.PreUpdateCurrentSynchronousEvent,
+* BetterLoading.Stage.InitialLoad.StageRunPostFinalizeCallbacks.PreUpdateCurrentSynchronousEvent
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Stage.InitialLoad.StageApplyPatches.PreLoadPatches
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.BetterLoadingMain.OnClearPlayData
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreChildInit
+* BetterLoading.Stage.InitialLoad.StageRunStaticCctors.PreCallAll
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreUpdateCheck
+* BetterLoading.Stage.InitialLoad.StageRegisterDefs.PreRegisterDef
+* BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
+
+</details>
+
 #### Billy's Improved Caravan Formation (Continued)
+<details>
+<summary>Post</summary> 
+
+* BillysCaravanFormation.PatchLordJob_FormAndSendCaravan_CreateGraph.Postfix
+
+</details>
+
 #### Blueprints
+
 #### Brrr and Phew (Continued)
+
 #### Build From Inventory
+<details>
+<summary>Post</summary> 
+
+* Build_From_Inventory.JobTargetDrop.Postfix
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* Build_From_Inventory.Mod.EnsureInitializedInCtorPrefix
+* Build_From_Inventory.NothingNearbyDummy.Prefix
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* Build_From_Inventory.UseInventory.Transpiler
+
+</details>
 
 ## C
 
 #### Camera+
+<details>
+<summary>Post</summary> 
+
+* CameraPlus.CameraDriver_CalculateCurInputDollyVect_Patch.Postfix
+* CameraPlus.Game_FinalizeInit_Patch.Postfix,
+* CameraPlus.PawnRenderer_RenderPawnAt_Patch.Postfix
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* CameraPlus.CameraDriver_CurrentZoom_Patch.Prefix
+* [10000]CameraPlus.GenMapUI_DrawPawnLabel_Patch.Prefix
+* [10000]CameraPlus.GenMapUI_DrawThingLabel_Patch.Prefix
+* CameraPlus.MoteMaker_ThrowText_Patch.Prefix
+* [10000]CameraPlus.PawnRenderer_RenderPawnAt_Patch.Prefix
+* [10000]CameraPlus.PawnUIOverlay_DrawPawnGUIOverlay_Patch.Prefix,
+* CameraPlus.TimeControls_DoTimeControlsGUI_Patch.Prefix
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* CameraPlus.CameraDriver_ApplyPositionToGameObject_Patch.Transpiler
+* CameraPlus.CameraDriver_Update_Patch.Transpiler,
+* CameraPlus.CameraDriver_CurrentViewRect_Patch.Transpiler
+* CameraPlus.GenMapUI_DrawThingLabel_Patch.Transpiler
+* CameraPlus.PawnUIOverlay_DrawPawnGUIOverlay_Patch.Transpiler
+
+</details>
+
 #### CM Color Coded Mood Bar [1.1+]
+<details>
+<summary>Pre</summary> 
+
+* MoodBarPatch.MoodPatch.Prefix
+* MoodBarPatch.MoodPatch2.Prefix
+
+</details>
+
 #### Colony Manager
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Combat Training - Forked
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Common Sense
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Compact Hediffs
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 
 ## D
 
 #### D9 Framework
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Drug Policy Fix (Continued)
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Drug Response (Continued)
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Dub's Paint Shop
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Dubs Bad Hygiene
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Dubs Break Mod
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 
 ## E
 
 #### Empire
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 #### Expanded Roofing
+<details>
+<summary>Post</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* 
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* 
+
+</details>
+
 
 ## F
 
