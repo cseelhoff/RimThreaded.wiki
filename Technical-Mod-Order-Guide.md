@@ -53,219 +53,491 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 
 ## ?
 
-* [D] Ignorance Is Bliss
-* [KV] Consolidated Traits
-* [KV] More Trait Slots
-* [KV] Path Avoid
-* [KV] RimFridge
-* [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings
-* [KV] Show Hair With Hats or Hide All Hats
-* [SYR] Scar Removal Plus
-* [SYR] Set Up Camp
-* [XND] Tiny Tweaks (Continued)
+#### [D] Ignorance Is Bliss
+<details>
+<summary>Post</summary> 
+
+* DIgnoranceIsBliss.Core_Patches.Patch_PawnsArriveCanFireNowSub_Postfix.Postfix
+* DIgnoranceIsBliss.Core_Patches.Patch_FactionCanBeGroupSource_Postfix.Postfix
+* DIgnoranceIsBliss.Core_Patches.Patch_FinishProject_Postfix.Postfix
+* DIgnoranceIsBliss.Core_Patches.Patch_UsableIncidentsInCategory_Postfix.Postfix
+
+</details>  
+<details>
+<summary>Pre</summary> 
+
+* DIgnoranceIsBliss.Patch_TryGetRandomFactionForCombatPawnGroup_Prefix.Prefix
+* DIgnoranceIsBliss.Core_Patches.Patch_CanRun_Prefix.Prefix
+
+</details>  
+
+#### [KV] Consolidated Traits
+<details>
+<summary>Post</summary> 
+
+* ConsolidatedTraits.Patch_GameComponentUtility_LoadedGame.Postfix
+* ConsolidatedTraits.Patch_GameComponentUtility_StartedNewGame.Postfix
+
+</details>  
+
+#### [KV] More Trait Slots
+<details>
+<summary>Trans</summary> 
+
+* [700]MoreTraitSlots.PawnGenerator_GenerateTraits.Transpiler,
+
+</details>  
+
+#### [KV] Path Avoid
+<details>
+<summary>Post</summary> 
+
+* [800]PathAvoid.Patch_Game_InitNewGame.Postfix
+* PathAvoid.Patch_PawnUtility_GetAvoidGrid.Postfix
+* [800]PathAvoid.Patch_SavedGameLoaderNow_LoadGameFromSaveFileNow.Postfix
+
+</details>  
+<details>
+<summary>Pre</summary> 
+
+* PathAvoid.Patch_Map_ExposeData.Prefix
+* PathAvoid.Patch_MapGenerator_GenerateMap.Prefix
+
+</details>  
+
+#### [KV] RimFridge
+<details>
+<summary>Post</summary> 
+
+* RimFridge.Patch_FoodUtility_TryFindBestFoodSourceFor.Postfix,
+* RimFridge.Patch_GameComponentUtility_LoadedGame.Postfix
+* RimFridge.Patch_GameComponentUtility_StartedNewGame.Postfix
+* RimFridge.Patch_PassingShip_TryOpenComms.Postfix
+
+</details>  
+<details>
+<summary>Pre</summary> 
+
+* RimFridge.Patch_Building_NutrientPasteDispenser_FindFeedInAnyHopper.Prefix
+* RimFridge.Patch_Building_NutrientPasteDispenser_HasEnoughFeedstockInHoppers.Prefix
+* RimFridge.Patch_ReachabilityUtility_CanReach.Prefix
+* RimFridge.Patch_Thing_AmbientTemperature.Prefix
+
+</details>  
+
+#### [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings
+<details>
+<summary>Post</summary> 
+
+* SaveStorageSettings.Patch_Building_GetGizmos.Postfix
+* SaveStorageSettings.Patch_BuildingStorage_GetGizmos.Postfix
+* SaveStorageSettings.Patch_Dialog_Dialog_ManageDrugPolicies.Postfix
+* SaveStorageSettings.Patch_Dialog_ManageOutfits_DoWindowContents.Postfix
+* SaveStorageSettings.Patch_Pawn_GetGizmos.Postfix,
+* SaveStorageSettings.Patch_Zone_Stockpile_GetGizmos.Postfix
+
+</details>  
+
+#### [KV] Show Hair With Hats or Hide All Hats
+<details>
+<summary>Post</summary> 
+
+* ShowHair.Patch_Game_InitNewGame.Postfix
+* ShowHair.Patch_PawnRenderer_RenderPawnInternal.Postfix
+* [0]ShowHair.Patch_SavedGameLoader_LoadGameFromSaveFileNow.Postfix
+
+</details>  
+<details>
+<summary>Pre</summary> 
+
+* ShowHair.Patch_PawnRenderer_RenderPawnInternal.Prefix
+
+</details>  
+<details>
+<summary>Trans</summary> 
+
+* [600]ShowHair.Patch_PawnRenderer_RenderPawnInternal.Transpiler
+
+</details>  
+
+#### [SYR] Scar Removal Plus
+
+#### [SYR] Set Up Camp
+<details>
+<summary>Post</summary> 
+
+* Syrchalis_SetUpCamp.GetGizmosPatch.GetGizmosPostfix,
+
+</details>  
+
+#### [XND] Tiny Tweaks (Continued)
+<details>
+<summary>Post</summary> 
+
+* TinyTweaks.Patch_CompLaunchable+TryLaunch.Postfix
+* TinyTweaks.Patch_CompTerrainPump+CompTickRare.Postfix
+* TinyTweaks.Patch_HediffSet+CalculateBleedRate.Postfix
+* TinyTweaks.NightOwl_Patches+InteractionWorker_RecruitAttempt_DoRecruit.Postfix
+* TinyTweaks.Patch_Pawn_PlayerSettings+Ctor.Postfix
+* TinyTweaks.Patch_SkillRecord+Learn.Postfix
+* TinyTweaks.NightOwl_Patches+Thing_SpawnSetup.Postfix
+* TinyTweaks.Patch_ThingDef+AllRecipes_Getter.Postfix,
+* TinyTweaks.Patch_WITab_Caravan_Items+FillTab.Postfix
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* TinyTweaks.Patch_CompTerrainPump+CompTickRare.Prefix
+* TinyTweaks.Patch_SkillRecord+Interval.Prefix
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* TinyTweaks.Patch_Alert_ColonistNeedsTend+Get_NeedingColonists.Transpiler
+* TinyTweaks.Patch_Dialog_AdvancedGameConfig+DoWindowContents.Transpiler
+* TinyTweaks.Patch_VerbProperties+AdjustedArmorPenetration.Transpiler
+
+</details>
 
 ## 1
 
-* 4M Mehni's Misc Modifications [1.2]
+#### 4M Mehni's Misc Modifications [1.2]
+<details>
+<summary>Post</summary> 
+
+* Mehni.Misc.Modifications.HarmonyPatches.StayWhereIPutYou_Postfix
+* Mehni.Misc.Modifications.HarmonyPatches.YesImAModderStopAskingMe
+* Mehni.Misc.Modifications.HarmonyPatches.GetPreyScoreFor_Postfix
+* Mehni.Misc.Modifications.HarmonyPatches.FleeTrigger_PostFix
+* Mehni.Misc.Modifications.HarmonyPatches.DrawPawnGUIOverlay_Postfix,
+* Mehni.Misc.Modifications.HarmonyPatches.HumanFilthChancePerCell_Postfix
+* Mehni.Misc.Modifications.HarmonyPatches.DisplayYieldInfo
+* Mehni.Misc.Modifications.HarmonyPatches.CanInteractWithAnimal_Postfix
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+* Mehni.Misc.Modifications.HarmonyPatches.Notify_MessageReceivedThreadedInternal_Prefix
+* Mehni.Misc.Modifications.HarmonyPatches.BigManhunterPackFix
+* Mehni.Misc.Modifications.HarmonyPatches.ConfigureStartingPawnsDoNextPrefix
+* Mehni.Misc.Modifications.HarmonyPatches.NotifyPlayerOfKilledAnimal_Prefix
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+* Mehni.Misc.Modifications.HarmonyPatches.TranspileDebugSpawn
+* Mehni.Misc.Modifications.HarmonyPatches.DoWindowContents_Transpiler
+* Mehni.Misc.Modifications.HarmonyPatches.BigHerds_Transpiler
+* Mehni.Misc.Modifications.HarmonyPatches.DoThingDef_Transpiler
+* Mehni.Misc.Modifications.HarmonyPatches.NewGeneratedStartingPawns_Transpiler
+
+</details>
 
 ## A
 
-* Amnabi's Flags
-* Animal Tab
-* Architect Expanded - Fences
-* Area Inclusion & Exclusion
-* Auto Seller
-* Auto-Cut Blight
+#### Amnabi's Flags
+<details>
+<summary>Post</summary> 
+
+* Amnabi.Harmony_Flags.ExpandableWorldObjectsOnGUI
+* Amnabi.Harmony_Flags.WearPostPatch
+* Amnabi.Harmony_Flags.GenerateFlags
+
+</details>
+
+#### Animal Tab
+<details>
+<summary>Post</summary> 
+
+
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+
+
+</details>
+
+#### Architect Expanded - Fences
+<details>
+<summary>Post</summary> 
+
+
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+
+
+</details>
+
+#### Area Inclusion & Exclusion
+<details>
+<summary>Post</summary> 
+
+
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+
+
+</details>
+
+#### Auto Seller
+<details>
+<summary>Post</summary> 
+
+
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+
+
+</details>
+
+#### Auto-Cut Blight
+<details>
+<summary>Post</summary> 
+
+
+
+</details>
+<details>
+<summary>Pre</summary> 
+
+
+
+</details>
+<details>
+<summary>Trans</summary> 
+
+
+
+</details>
 
 ## B
 
-* Better Infestations 1.2
-* Better Map Sizes
-* Better Message Placement (Continued)
-* BetterLoading
-* Billy's Improved Caravan Formation (Continued)
-* Blueprints
-* Brrr and Phew (Continued)
-* Build From Inventory
+#### Better Infestations 1.2
+#### Better Map Sizes
+#### Better Message Placement (Continued)
+#### BetterLoading
+#### Billy's Improved Caravan Formation (Continued)
+#### Blueprints
+#### Brrr and Phew (Continued)
+#### Build From Inventory
 
 ## C
 
-* Camera+
-* CM Color Coded Mood Bar [1.1+]
-* Colony Manager
-* Combat Training - Forked
-* Common Sense
-* Compact Hediffs
+#### Camera+
+#### CM Color Coded Mood Bar [1.1+]
+#### Colony Manager
+#### Combat Training - Forked
+#### Common Sense
+#### Compact Hediffs
 
 ## D
 
-* D9 Framework
-* Drug Policy Fix (Continued)
-* Drug Response (Continued)
-* Dub's Paint Shop
-* Dubs Bad Hygiene
-* Dubs Break Mod
+#### D9 Framework
+#### Drug Policy Fix (Continued)
+#### Drug Response (Continued)
+#### Dub's Paint Shop
+#### Dubs Bad Hygiene
+#### Dubs Break Mod
 
 ## E
 
-* Empire
-* Expanded Roofing
+#### Empire
+#### Expanded Roofing
 
 ## F
 
-* Fire Extinguisher (Continued)
-* Fire Warden (Continued)
-* Fluffy Breakdowns
-* Food Alert (Continued)
+#### Fire Extinguisher (Continued)
+#### Fire Warden (Continued)
+#### Fluffy Breakdowns
+#### Food Alert (Continued)
 
 ## G
 
-* Gimmicks (Continued)
-* Grazing Lands
-* Grouped Pawns Lists
-* Guards For Me
+#### Gimmicks (Continued)
+#### Grazing Lands
+#### Grouped Pawns Lists
+#### Guards For Me
 
 ## H
 
-* HugsLib
-* Hunt for Me
-* [Humanoid Alien Races 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)
+#### HugsLib
+#### Hunt for Me
+#### [Humanoid Alien Races 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)
   * Post
   * Pre
   * Trans
 
 ## I
 
-* Ignite Everything
-* Immunities Reset (Continued)
-* Insulation (Continued)
-* Interaction Bubbles
+#### Ignite Everything
+#### Immunities Reset (Continued)
+#### Insulation (Continued)
+#### Interaction Bubbles
 
 ## J
 
-* Jobs of Opportunity (While You're Up)
+#### Jobs of Opportunity (While You're Up)
 
 ## K
 
 ## L
 
-* Less Arbitrary Surgery (Continued)
-* Level Up!
-* Life Support Continued [1.1][1.2]
-* Loading In Progress
-* Locks
+#### Less Arbitrary Surgery (Continued)
+#### Level Up!
+#### Life Support Continued [1.1][1.2]
+#### Loading In Progress
+#### Locks
 
 ## M
 
-* Meals On Wheels
-* Medical Supplements (Continued)
-* Medical System Expansion 2
-* Mod Manager
-* ModCheck (Continued)
-* ModDiff
-* More Planning
-* More Vanilla Biomes
+#### Meals On Wheels
+#### Medical Supplements (Continued)
+#### Medical System Expansion 2
+#### Mod Manager
+#### ModCheck (Continued)
+#### ModDiff
+#### More Planning
+#### More Vanilla Biomes
 
 ## N
 
-* No Debris 1.1/1.2
+#### No Debris 1.1/1.2
 
 ## O
 
-* Omni Core Drill
+#### Omni Core Drill
 
 ## P
 
-* Parallel Power Grid (Parallel Conduits)
-* Pawn Badge Fan Fork
-* Pharmacist
-* Pick Up And Haul (Continued)
-* Power Logic
-* Power++
-* Prepare Landing
-* Prepatcher
-* [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310)
+#### Parallel Power Grid (Parallel Conduits)
+#### Pawn Badge Fan Fork
+#### Pharmacist
+#### Pick Up And Haul (Continued)
+#### Power Logic
+#### Power++
+#### Prepare Landing
+#### Prepatcher
+#### [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310)
   * Post
   * Pre
   * Trans
-* Project RimFactory Lite
+#### Project RimFactory Lite
 
 ## Q
 
-* Quality Of Building
-* QualityBuilder
-* Questionable Ethics Enhanced
+#### Quality Of Building
+#### QualityBuilder
+#### Questionable Ethics Enhanced
 
 ## R
 
-* Raiders Never Die (Continued)
-* RenameColony
-* Reorderer
-* Replace Stuff
-* ResearchPal - Forked
-* Rimatomics
-* Rimefeller
-* RimThreaded [1.2]
-* Rimworld Search Agency (Continued)
-* Roads of the Rim (Continued)
-* RT Fuse
-* RT Solar Flare Shield
-* RWLayout
+#### Raiders Never Die (Continued)
+#### RenameColony
+#### Reorderer
+#### Replace Stuff
+#### ResearchPal - Forked
+#### Rimatomics
+#### Rimefeller
+#### RimThreaded [1.2]
+#### Rimworld Search Agency (Continued)
+#### Roads of the Rim (Continued)
+#### RT Fuse
+#### RT Solar Flare Shield
+#### RWLayout
 
 ## S
 
-* Safely Hidden Away
-* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+#### Safely Hidden Away
+#### [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   * Post
   * Pre
-* Selectable Sculpture Graphic
-* Share The Load
-* Show Draftees Weapon
-* Simple sidearms
-* Smart Medicine
-* Smarter Construction
-* SRTS Expanded
-* Stabilize
-* Stockpile Stack Limit (Continued)
-* Stuffed Floors
-* Suppression
+#### Selectable Sculpture Graphic
+#### Share The Load
+#### Show Draftees Weapon
+#### Simple sidearms
+#### Smart Medicine
+#### Smarter Construction
+#### SRTS Expanded
+#### Stabilize
+#### Stockpile Stack Limit (Continued)
+#### Stuffed Floors
+#### Suppression
 
 ## T
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272)
+#### [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272)
   * Post
   * Pre
   * Trans
-* Thick Armor
-* Trade Ships Drop Spot
+#### Thick Armor
+#### Trade Ships Drop Spot
 
 ## U
 
-* Ugh You Got Me
-* Use Bedrolls
-* Use Minified Buildings
+#### Ugh You Got Me
+#### Use Bedrolls
+#### Use Minified Buildings
 
 ## V
 
-* Vanilla Events Expanded
-* Vanilla Expanded Framework
-* Vanilla Factions Expanded - Medieval
-* Vanilla Fishing Expanded
-* Vanilla Plants Expanded
-* Vanilla Textures Expanded
+#### Vanilla Events Expanded
+#### Vanilla Expanded Framework
+#### Vanilla Factions Expanded - Medieval
+#### Vanilla Fishing Expanded
+#### Vanilla Plants Expanded
+#### Vanilla Textures Expanded
 
 ## W
 
-* Wearing Armor Info
-* Where's My Bed?
-* Work Tab
-* World Map Beautification Project
+#### Wearing Armor Info
+#### Where's My Bed?
+#### Work Tab
+#### World Map Beautification Project
 
 ## X
 
 ## Y
 
-* Yayo's Combat 3
+#### Yayo's Combat 3
 
 ## Z
 
@@ -313,7 +585,6 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 * [-10]MapReroll.Patches.DeterministicGenerationPatcher.PopDeterministicRandState
 
 </details>  
-
 
 <details>
 <summary>[TD Enhancement Pack]</summary>   
@@ -405,6 +676,15 @@ Syrchalis_SetUpCamp.GetGizmosPatch.GetGizmosPostfix,
 
 RoadsOfTheRim.Patch_Caravan_GetGizmos.Postfix,
 RoadsOfTheRim.Patch_Caravan_GetInspectString.Postfix
+
+MOARANDROIDS.Alert_ColonistNeedsRescuing_Patch+ColonistsNeedingRescue_Patch.Listener
+MOARANDROIDS.Apparel_Patch+Notify_PawnKilled_Patch.Listener
+MOARANDROIDS.ApparelUtility_Patch+CanWearTogether_Patch.Listener
+MOARANDROIDS.ApparelUtility_Patch+HasPartsToWear_Patch.Listener,
+
+WhatTheHack.Harmony.ApparelUtility_HasPartsToWear.Postfix
+
+Children.ChildrenHarmony+AreaManager_AddStartingAreas_Patch.AddStartingAreas_Post
 
 # Pre:
 
@@ -514,6 +794,12 @@ BetterLoading.Compat.HugsLib.StageHugsLibInit.PreDefsLoaded
 
 SRTS.HarmonyTest_dp.Prefix
 
+Hospitality.Harmony.AddictionUtility_Patch+CanBingeOnNow.Prefix
+
+MOARANDROIDS.Alert_NeedColonistBeds_Patch+NeedColonistBeds_Patch.Listener
+
+Children.ChildrenHarmony+AreaAllowedGUI_DoAreaSelector_Patch.AreaAllowedGUI_Pre
+
 # Trans:
 
 <details>
@@ -572,5 +858,9 @@ CameraPlus.CameraDriver_Update_Patch.Transpiler,
 CameraPlus.CameraDriver_CurrentViewRect_Patch.Transpiler
 
 GiddyUpRideAndRoll.Harmony.CaravanEnterMapUtility_Enter.Transpiler
+
+BestMix.Patch_Bill_DoInterface.Transpiler
+BestMix.Patch_BillStack_DoListing.Transpiler
+BestMix.Patches.Patch_WorkGiver_DoBill.Transpiler_TryFindBestBillIngredients
 
 ---
