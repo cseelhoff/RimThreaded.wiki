@@ -52,21 +52,25 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
 # Checking For Harmony Patches
 
 ## 1. Open RimPy.
-## 2. Load Rimworld with mods.
-## 3. Press `Control` + `Alt` + `F12`.
-## 4. Press `Log analyzer` in RimPy.
+![RimPy](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/RimPy.JPG)
 
+## 2. Load Rimworld with mods.
+* Load Rimworld with all the mods that you plan to play with.
+
+## 3. Press `Control` + `Alt` + `F12`.
+* When Rimworld is done loading, Press `Control` + `Alt` + `F12` in the main menu.
+
+## 4. Press `Log analyzer` in RimPy.
 ![Log analyzer](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/RimPyLog%20(2).JPG)
 
 ## 5. Go to Harmony patches.
-
 ![Harmony patches](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Rimpy%20Harmony.jpg)
 
-## 6. You can search for patches and patch methods. 
+## 6. You can now see all the things that your mods patch.
+![All Patches](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/All%20Harmony%20Patches.JPG)
 
+## 7. You can search for patches or mods.
 ![Hospitality](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Hospitality%20Harmony.JPG)
-
-
 
 ---
 
