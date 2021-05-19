@@ -147,7 +147,7 @@
   > [`2`|`7`|`3`] `7.5.2021` `1.3.X`      
  
   > Tracked Issues:    
-  > [#448](https://github.com/cseelhoff/RimThreaded/issues/448) `Open`   `20.4.2021` `15adhami` `Eldulac`   
+  > [#448](https://github.com/cseelhoff/RimThreaded/issues/448) `Closed` `19.5.2021` `15adhami` `Eldulac`   
 
 
 
