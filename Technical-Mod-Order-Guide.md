@@ -27,6 +27,7 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+
 * Load Order
   * Pre Core
     * Harmony
@@ -47,6 +48,28 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * RimThreaded
 
 ---
+
+# Checking For Harmony Patches
+
+## 1. Open RimPy.
+## 2. Load Rimworld with mods.
+## 3. Press `Control` + `Alt` + `F12`.
+## 4. Press `Log analyzer` in RimPy.
+
+![Log analyzer](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/RimPyLog%20(2).JPG)
+
+## 5. Go to Harmony patches.
+
+![Harmony patches](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Rimpy%20Harmony.jpg)
+
+## 6. You can search for patches and patch methods. 
+
+![Hospitality](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Hospitality%20Harmony.JPG)
+
+
+
+---
+
 # Harmony Mods
 
 ![Harmony](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Order%20Guide/Harmony1.JPG)
