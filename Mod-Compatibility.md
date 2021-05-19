@@ -301,7 +301,7 @@
   > [`8`|`5`|`1`] `7.5.2021` `1.3.X`     
 
   > Tracked Issues:    
-  > [#501](https://github.com/cseelhoff/RimThreaded/issues/501) `Open` `25.4.2021`      
+  > [#501](https://github.com/cseelhoff/RimThreaded/issues/501) `Closed` `19.5.2021`      
 
   > Additional testing is required. 
 
