@@ -44,8 +44,30 @@ the ones doing prefixes, you probably want to load last. And the ones doing tran
     * Trans
   * ?
   * ?
-  * Bottom
+   <details>
+   <summary>Texture Replacers</summary> 
+
+  *
+     * Greenworld
+     * Snowy Trees
+     * Bionic icons
+     * More Sculpture
+     * World Map Beautification Project
+       * World Map Beautification Project - for More Vanilla Biomes
+     * Better Vanilla Masking
+     * Better Roads
+     * High quality textures
+     * No Debris 1.1/1.2
+   </details>
+   <details>
+   <summary>Bottom</summary> 
+
+  *
     * RimThreaded
+   </details>
+    
+
+
 
 ---
 
