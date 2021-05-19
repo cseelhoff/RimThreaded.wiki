@@ -1,16 +1,22 @@
 <!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
-
-
+-------------------------------------------------------------------
 you load it, then check the hugslib log, it'll show the harmony initialization with all the methods being patched and how those patches happen
-
 
 those are harmony mods, generally speaking should go with the rest of the harmony mods for initialization purpuses but yayo, simple side arms, prison labor, are relatively small and not overencompasing that could be loaded "latter"
 dubs bad hygiene is large, needs to be initialized relatively soon.
 
-
 now, all those harmony mods, you need to know if they're doing prefixes, postfixes or transpiles. The ones doing postfixes, can overwrite each other
 the ones doing prefixes, you probably want to load last. And the ones doing transpiles are going to be a challenge. The only 2 mods i've seen doing transpiles are Rimthreaded and RJW
+-------------------------------------------------------------------
 
+
+
+Please leave notes here!
+
+
+
+
+-------------------------------------------------------------------
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 ---
 
