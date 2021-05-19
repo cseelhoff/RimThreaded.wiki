@@ -171,6 +171,7 @@
   > [#373](https://github.com/cseelhoff/RimThreaded/issues/373) `Open`   `20.4.2021`    
   > [#370](https://github.com/cseelhoff/RimThreaded/issues/370) `Open`   `20.4.2021`   
   > [#369](https://github.com/cseelhoff/RimThreaded/issues/369) `Open`   `20.4.2021`    
+  > [#504](https://github.com/cseelhoff/RimThreaded/issues/504) `Open`   `19.5.2021`    
 
   > Additional testing is required.   
 
