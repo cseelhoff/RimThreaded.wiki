@@ -160,23 +160,7 @@
       
 
 
-* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`    
 
-  > Additional testing is required.   
-
-
-
-* [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`1`|`4`] `7.5.2021` `1.3.X`     
-  
-  > Tracked Issues:    
-  > [#474](https://github.com/cseelhoff/RimThreaded/issues/474) `Closed`   `20.4.2021` `Eldulac`       
-
-  > Reported to cause a crash.  
-  > Additional testing is required.   
 
 ### M
 
@@ -418,6 +402,22 @@
 
   > Currently working on compatibility.  
   > Additional testing is required.  
+
+* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`    
+
+  > Additional testing is required.   
+
+* [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`6`|`1`|`4`] `7.5.2021` `1.3.X`     
+  
+  > Tracked Issues:    
+  > [#474](https://github.com/cseelhoff/RimThreaded/issues/474) `Closed`   `20.4.2021` `Eldulac`       
+
+  > Reported to cause a crash.  
+  > Additional testing is required.   
 
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
