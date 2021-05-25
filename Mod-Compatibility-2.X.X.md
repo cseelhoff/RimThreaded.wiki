@@ -300,18 +300,6 @@
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 
-
-* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:     
-  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`     
-
-  > Causes the game to lock in certain situations.       
-
-
-
 ### U 
 
 
@@ -320,11 +308,7 @@
 
 
 
-
 ### W
-
-
-
 
 
 
