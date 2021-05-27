@@ -45,10 +45,9 @@
 
 * You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 * **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
-* Mods that change the behavior of path finding or jobs are more likely to be incompatible with RimThreaded, Than mods that don't.
 * Mods that add new items are generally safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.   
-* Experimental mods not released on the steam workshop should be considered as incompatible. 
+* Experimental mods not released on the steam workshop should be considered incompatible. 
 * Do not use incompatible mods even if there are no tracked issues.
 * User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`] `Last updated` `RimThreaded version`
 ------------------------------------------------------
@@ -78,8 +77,6 @@
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Open`   `20.4.2021` `Confirmed`   
 
   > Breaks path finding.   
-
-
 
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -118,21 +115,11 @@
 
 
 
-
-
-
-
-
 ### G
-* [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
 
-  > Basically breaks everything.     
-  > Additional testing is required.    
+
 
 ### H
-
 
  
 
@@ -273,16 +260,10 @@
   > Tracked Issues:     
   > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
 
-  > Additional testing is required. 
-
-
 
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
-
-  > Additional testing is required. 
-
 
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
@@ -291,9 +272,6 @@
 
   > Tracked Issues:    
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed` `Eldulac`       
-
-  > Breaks path finding.   
-
 
 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
@@ -341,7 +319,6 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`     
 
-
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`7`|`3`] `7.5.2021` `1.3.X`      
@@ -355,14 +332,11 @@
 
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
-
-
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
 
   > Issues with the road building feature.  
-
 
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -377,6 +351,53 @@
 
   > Additional testing is required.   
 
+* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
+
+  > Additional testing is required.  
+
+* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:    
+  > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
+
+  > Throws some errors.   
+  > Currently working on compatibility.  
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
+ 
+  > Additional testing is required.  
+
+* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:     
+  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`     
+
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`3`|`4`|`14`] `7.5.2021` `1.3.X`      
+
+* [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
+
+  
+------------------------------------------------------
+
+# Previously Incompatible <a name="PIncompatible"/>
+
+2.2.17
+* [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
+
 * [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`6`|`1`|`4`] `7.5.2021` `1.3.X`     
@@ -390,63 +411,6 @@
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`4`|`2`] `7.5.2021` `1.3.X`  
-
-* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
-
-  > Additional testing is required.  
-
-
-* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:    
-  > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
-
-  > Throws some errors.   
-  > Currently working on compatibility.  
-
-
-
-
-
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
- 
-  > Additional testing is required.  
-
-
-* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:     
-  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`     
-
-  > Causes the game to lock in certain situations.       
-
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`3`|`4`|`14`] `7.5.2021` `1.3.X`      
-
-* [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
-
-  
-
-
-
-
-
-------------------------------------------------------
-
-# Previously Incompatible <a name="PIncompatible"/>
-
-2.2.17
 
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
