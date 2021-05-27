@@ -345,12 +345,6 @@
   > Thread restarts when wild animals fight.  
   > Additional testing is required.    
 
-* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`    
-
-  > Additional testing is required.   
-
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
@@ -394,6 +388,12 @@
 # Previously Incompatible <a name="PIncompatible"/>
 
 2.2.17
+
+* [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`    
+
+
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
