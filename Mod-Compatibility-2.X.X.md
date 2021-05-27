@@ -355,9 +355,7 @@
 
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
-* [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`11`|`2`] `7.5.2021` `1.3.X`     
+
 
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -372,13 +370,6 @@
 
   > Thread restarts when wild animals fight.  
   > Additional testing is required.    
-
-* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`8`|`8`|`7`] `7.5.2021` `1.3.X`     
-
-  > Currently working on compatibility.  
-  > Additional testing is required.  
 
 * [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -418,12 +409,8 @@
   > Currently working on compatibility.  
 
 
-* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`7`|`5`|`1`] `7.5.2021` `1.3.X`      
 
-  > Might cause HUD issues and crashes.  
-  > Additional testing is required. 
+
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -449,15 +436,9 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
 
-* [Where is my weapon?](https://steamcommunity.com/sharedfiles/filedetails/?id=1539028008) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`6`|`3`|`2`] `7.5.2021` `1.3.X`      
- 
-  > Tracked Issues:    
-  > [#273](https://github.com/cseelhoff/RimThreaded/issues/273) `Closed` `20.4.2021` `Niilo007`     
-  > [#377](https://github.com/cseelhoff/RimThreaded/issues/377) `Closed` `20.4.2021` `Niilo007`      
+  
 
-  > Additional testing is required.  
+
 
 
 
@@ -466,6 +447,26 @@
 # Previously Incompatible <a name="PIncompatible"/>
 
 2.2.17
+
+* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`8`|`8`|`7`] `7.5.2021` `1.3.X`     
+
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`7`|`5`|`1`] `7.5.2021` `1.3.X`      
+
+* [Where is my weapon?](https://steamcommunity.com/sharedfiles/filedetails/?id=1539028008) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`6`|`3`|`2`] `7.5.2021` `1.3.X`      
+ 
+  > Tracked Issues:    
+  > [#273](https://github.com/cseelhoff/RimThreaded/issues/273) `Closed` `20.4.2021` `Niilo007`     
+  > [#377](https://github.com/cseelhoff/RimThreaded/issues/377) `Closed` `20.4.2021` `Niilo007`    
+
+* [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`6`|`11`|`2`] `7.5.2021` `1.3.X`     
 
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
