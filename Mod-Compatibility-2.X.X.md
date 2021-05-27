@@ -349,13 +349,6 @@
   > Tracked Issues:    
   > [#448](https://github.com/cseelhoff/RimThreaded/issues/448) `Closed` `19.5.2021` `15adhami` `Eldulac`   
 
-* [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`1`] `7.5.2021` `1.3.X`    
-
-  > Reportedly ship parts fall thru the map.   
-  > Additional testing is required.   
-
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
@@ -471,6 +464,15 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+2.2.17
+
+* [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`1`] `7.5.2021` `1.3.X`    
+
+  > Reportedly ship parts fall thru the map.   
+  > Additional testing is required.   
 
 2.2.8
 
