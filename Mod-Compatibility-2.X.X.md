@@ -182,16 +182,22 @@
 
 
 ### R
+
+* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:    
+  > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
+
+  > Throws some errors.   
+  > Currently working on compatibility.  
+
 * [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`1`] `7.5.2021` `1.3.X`    
 
   > RocketMan is not compatible and it's unlikely to ever be compatible.   
-
-
-
-
-
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
@@ -268,6 +274,12 @@
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
+* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:     
+  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`  
 
 ### U 
 
@@ -342,16 +354,6 @@
 
   > Additional testing is required.  
 
-* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:    
-  > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
-
-  > Throws some errors.   
-  > Currently working on compatibility.  
-
 
 * RJW
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -369,12 +371,7 @@
  
   > Additional testing is required.  
 
-* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
 
-  > Tracked Issues:     
-  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`     
 
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
