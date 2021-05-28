@@ -204,15 +204,6 @@
 
 
 
-* RJW
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`12`|`3`|`7`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
-  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
-
-  > Most issues seem to be related to the animations.
 
 
 
@@ -301,7 +292,7 @@
 ### Z
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`1`|`5`] `7.5.2021` `1.3.X`     
+  > [`1`|`1`|`5`] `7.5.2021` `1.3.X`     Suspected incompatible, no real world data to support compatibility.
 
 ------------------------------------------------------
 
@@ -360,6 +351,17 @@
 
   > Throws some errors.   
   > Currently working on compatibility.  
+
+
+* RJW
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`12`|`3`|`7`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
+  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
+
+  > Deep testing in progress
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
