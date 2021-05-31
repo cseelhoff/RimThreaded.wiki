@@ -283,13 +283,7 @@ Not required with RimThreaded (Feature Overlap)
  
   > Additional testing is required.  
 
-* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`3`|`4`|`14`] `7.5.2021` `1.3.X`      
 
-* [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
 
   
 ------------------------------------------------------
@@ -315,6 +309,14 @@ Not required with RimThreaded (Feature Overlap)
 
   > Tracked Issues:     
   > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`  
+
+* [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`3`|`4`|`14`] `7.5.2021` `1.3.X`      
+
+* [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
 
 2.2.17
 
