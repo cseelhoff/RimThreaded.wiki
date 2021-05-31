@@ -280,12 +280,6 @@
 
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
-* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:     
-  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`  
 
 ### U 
 
@@ -380,6 +374,12 @@
   > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
   > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
 
+* [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:     
+  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`  
 
 2.2.17
 
