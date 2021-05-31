@@ -274,6 +274,12 @@
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
+* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
+
+  > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
+
 * [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
@@ -329,12 +335,6 @@
   > Tracked Issues:    
   > [#448](https://github.com/cseelhoff/RimThreaded/issues/448) `Closed` `19.5.2021` `15adhami` `Eldulac`   
 
-* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
-
-  > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
-
 * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
@@ -348,30 +348,11 @@
   > Thread restarts when wild animals fight.  
   > Additional testing is required.    
 
-* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
-
-  > Additional testing is required.  
-
-
-* RJW
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`12`|`3`|`7`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
-  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
-
-  > Deep testing in progress
-
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
  
   > Additional testing is required.  
-
-
 
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -385,6 +366,20 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+2.2.19
+* [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
+
+* RJW
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`12`|`3`|`7`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
+  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
+
 
 2.2.17
 
