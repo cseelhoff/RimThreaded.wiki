@@ -224,6 +224,7 @@ Not required with RimThreaded (Feature Overlap)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
 
+  > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
 ### U 
