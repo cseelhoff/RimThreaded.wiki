@@ -13,19 +13,6 @@
 
 ---
 
-* [Home](https://github.com/cseelhoff/RimThreaded/wiki)
-* For Users
-  * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
-  * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
-  * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
-    * [Community Modpack Wiki](https://github.com/pastorismylord/Community-Modpack/wiki)
-  * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
-    * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
-  * [Mod Order Guide](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide)
-    * [Recommended Mod Order Guide](https://rwom.fandom.com/wiki/Mod_Order_Guide)  
-  * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
-    * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
-
 ---
 
 * Table of Contents
@@ -45,7 +32,7 @@
 
 * You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 * **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
-* Mods that add new items are generally safe to use with RimThreaded.
+* Mods that alter World tick are not safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.   
 * Experimental mods not released on the steam workshop should be considered incompatible. 
 * Do not use incompatible mods even if there are no tracked issues.
@@ -78,11 +65,6 @@ Not required with RimThreaded (Feature Overlap)
 #### *See "Tracked Issues" for details!
 
 
-### A
-
-
-
-### B
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`1`|`4`] `7.5.2021` `1.3.X`    
@@ -102,31 +84,12 @@ Not required with RimThreaded (Feature Overlap)
 
   > Completely breaks bills.  
 
-
-### C
-
-### D
-
-### E
-
-### F
-
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
 
-  > Thread restarts when wild animals fight.  
-  > Additional testing is required.    
+  > It does not work, throws red errors when trying to stabilize a pawn
 
-### G
-
-### H
-
-### I
-
-### J
-
-### K 
 * [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`3`|`2`] `7.5.2021` `1.3.X`    
@@ -135,16 +98,6 @@ Not required with RimThreaded (Feature Overlap)
   > [#467](https://github.com/cseelhoff/RimThreaded/issues/467) `Open` `20.4.2021` `Confirmed` `bababooeyy`      
 
   > Causes a crash.  
-
-### L
-
-### M
-
-### N
-
-### O
-
-### P
 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -155,10 +108,6 @@ Not required with RimThreaded (Feature Overlap)
 
   > Causes a crash.  
 
-### Q
-
-### R
-
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
@@ -166,7 +115,7 @@ Not required with RimThreaded (Feature Overlap)
   > Tracked Issues:    
   > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
 
-  > Throws some errors.   
+  > Minor issue: Throws red errors when building the replaced structure.   
 
 * [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -183,8 +132,6 @@ Not required with RimThreaded (Feature Overlap)
 
   > Rim War is not safe to use with RimThreaded because they add their own multithreading.
 
-
-### S
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
@@ -194,7 +141,6 @@ Not required with RimThreaded (Feature Overlap)
 
   > Causes a crash.  
 
-
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
@@ -202,7 +148,7 @@ Not required with RimThreaded (Feature Overlap)
   > Tracked Issues:     
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
 
-  > Issues with ship to ship combat. Maybe other issues too.
+  > Issues with ship to ship combat. Maybe other issues too as it extensively changes pathing.
 
 ### T
 
@@ -234,17 +180,6 @@ Not required with RimThreaded (Feature Overlap)
   > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
-### U 
-
-### V
-
-### W
-
-### X
-
-### Y
-
-### Z
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`5`] `7.5.2021` `1.3.X`     Suspected incompatible, no real world data to support compatibility.
@@ -271,7 +206,7 @@ Not required with RimThreaded (Feature Overlap)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
  
-  > Additional testing is required.  
+  > Alters world tick
 
 
 
