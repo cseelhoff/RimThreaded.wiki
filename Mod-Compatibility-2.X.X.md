@@ -111,6 +111,13 @@ Not required with RimThreaded (Feature Overlap)
 
 ### F
 
+* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
+
+  > Thread restarts when wild animals fight.  
+  > Additional testing is required.    
+
 ### G
 
 ### H
@@ -271,12 +278,7 @@ Not required with RimThreaded (Feature Overlap)
 
   > Issues with the road building feature.  
 
-* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
 
-  > Thread restarts when wild animals fight.  
-  > Additional testing is required.    
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
