@@ -261,24 +261,11 @@ Not required with RimThreaded (Feature Overlap)
   > Tracked Issues:    
   > [#410](https://github.com/cseelhoff/RimThreaded/issues/410) `Open`   `20.4.2021`    
 
-* [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`1`|`5`] `7.5.2021` `1.3.X`     
-
-* [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`7`|`3`] `7.5.2021` `1.3.X`      
- 
-  > Tracked Issues:    
-  > [#448](https://github.com/cseelhoff/RimThreaded/issues/448) `Closed` `19.5.2021` `15adhami` `Eldulac`   
-
-* [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
+ * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
 
   > Issues with the road building feature.  
-
-
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -294,6 +281,15 @@ Not required with RimThreaded (Feature Overlap)
 # Previously Incompatible <a name="PIncompatible"/>
 
 2.2.19
+
+* [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`1`|`5`] `7.5.2021` `1.3.X`     
+
+* [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`7`|`3`] `7.5.2021` `1.3.X` 
+
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
