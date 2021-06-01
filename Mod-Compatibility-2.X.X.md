@@ -11,9 +11,7 @@
   > Feature included in RimThreaded.  
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
----
 
----
 
 * Table of Contents
   * [General Compatibility](#GCompatibility)  
@@ -149,8 +147,6 @@ Not required with RimThreaded (Feature Overlap)
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
 
   > Issues with ship to ship combat. Maybe other issues too as it extensively changes pathing.
-
-### T
 
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
