@@ -160,6 +160,12 @@ Not required with RimThreaded (Feature Overlap)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
 
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
+ 
+  > Alters world tick
+  > Errors related to ticking world pawns every 3 seconds.
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -197,15 +203,6 @@ Not required with RimThreaded (Feature Overlap)
   > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
 
   > Issues with the road building feature.  
-
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
- 
-  > Alters world tick
-
-
-
   
 ------------------------------------------------------
 
