@@ -56,8 +56,27 @@ Not required with RimThreaded (Feature Overlap)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
 
 
+Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
 
+* [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`1`|`1`] `7.5.2021` `1.3.X`    
 
+  > RocketMan is not compatible and it's unlikely to ever be compatible.   
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
+ 
+  > Alters world tick
+  > Errors related to ticking world pawns every 3 seconds.
+
+* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
+
+  > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
+  > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
 # Incompatible* <a name="Incompatible"/>    
 #### *See "Tracked Issues" for details!
@@ -115,12 +134,6 @@ Not required with RimThreaded (Feature Overlap)
 
   > Minor issue: Throws red errors when building the replaced structure.   
 
-* [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`1`|`1`] `7.5.2021` `1.3.X`    
-
-  > RocketMan is not compatible and it's unlikely to ever be compatible.   
-
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`2`|`4`|`12`] `7.5.2021` `1.3.X`      
@@ -155,17 +168,9 @@ Not required with RimThreaded (Feature Overlap)
   > Tracked Issues:     
   > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
 
-
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
-
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
- 
-  > Alters world tick
-  > Errors related to ticking world pawns every 3 seconds.
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -173,14 +178,6 @@ Not required with RimThreaded (Feature Overlap)
 
   > Tracked Issues:    
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed` `Eldulac`       
-
-
-* [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
-
-  > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
-  > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
