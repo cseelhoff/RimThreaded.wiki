@@ -44,6 +44,8 @@
 * Mods not listed as incompatible.
 * Previously Incompatible Mods.
 ------------------------------------------------------
+# Incompatible* <a name="Incompatible"/>    
+#### *See "Tracked Issues" for details!
 
 Not required with RimThreaded (Feature Overlap)
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
@@ -78,9 +80,8 @@ Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
   > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`](https://discord.com/channels/754090371654483999/798601975369039922/804550106400423938) 
 
-# Incompatible* <a name="Incompatible"/>    
-#### *See "Tracked Issues" for details!
 
+*General Mods:
 
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
