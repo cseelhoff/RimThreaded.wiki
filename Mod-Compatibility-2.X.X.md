@@ -64,7 +64,7 @@ Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
 
   > RocketMan is not compatible and it's unlikely to ever be compatible.   
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) **(Works if skill gain arrows are disabled!)**  
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
  
