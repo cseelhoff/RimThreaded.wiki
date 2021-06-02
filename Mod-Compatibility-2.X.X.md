@@ -47,7 +47,7 @@
 # Incompatible* <a name="Incompatible"/>    
 #### *See "Tracked Issues" for details!
 
-####Not required with RimThreaded (Feature Overlap)
+#### Not required with RimThreaded (Feature Overlap)
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
@@ -58,7 +58,7 @@
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
 
 
-####Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
+#### Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
 
 * [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
