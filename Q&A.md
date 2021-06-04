@@ -116,9 +116,9 @@
 
 # Compatible Mods
 
-### Where can i find a mod list with compatible mods?
+### Where can I find a mod list with compatible mods?
 
-> There is a RimThreaded [community modpack](https://github.com/pastorismylord/Community-Modpack).
+> Most mods are considered compatible, there's a list of known incompatible mods.
 
 
 
