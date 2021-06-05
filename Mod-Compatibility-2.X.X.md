@@ -196,7 +196,7 @@
   > Tracked Issues:    
   > [#410](https://github.com/cseelhoff/RimThreaded/issues/410) `Open`   `20.4.2021`    
 
- * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182) **(Reportedly works if you don't research settlement road building.)**   
+ * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)    
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
 
