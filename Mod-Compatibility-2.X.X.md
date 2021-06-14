@@ -97,23 +97,6 @@
 
   > Breaks path finding.   
 
-* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`1`|`4`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#419](https://github.com/cseelhoff/RimThreaded/issues/419) `Open`   `20.4.2021` `Confirmed` `Niilo007`      
-
-  > Completely breaks bills.  
-
-* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
-
-  > It does not work, throws red errors when trying to stabilize a pawn
-
-
-
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`1`|`3`] `7.5.2021` `1.3.X`     
@@ -122,7 +105,6 @@
   > [#433](https://github.com/cseelhoff/RimThreaded/issues/433) `Open` `20.4.2021` `Confirmed` `bababooeyy`      
 
   > Causes a crash.  
-
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
@@ -133,7 +115,6 @@
 
   > Rim War is not safe to use with RimThreaded because they add their own multithreading.
 
-
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
@@ -142,17 +123,6 @@
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
 
   > Issues with ship to ship combat. Maybe other issues too as it extensively changes pathing.
-
-* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`1`|`6`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:     
-  > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
-
-* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -168,8 +138,33 @@
 ------------------------------------------------------
 
 
-# Pending deep testing, suspected compatible
+# Pending deep testing, suspected compatible with 2.3.3 and Up (tester's release, no preview available to general public yet)
 
+* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`1`|`4`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#419](https://github.com/cseelhoff/RimThreaded/issues/419) `Open`   `20.4.2021` `Confirmed` `Niilo007`      
+
+  > Completely breaks bills.  
+
+* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
+
+  > It does not work, throws red errors when trying to stabilize a pawn
+
+* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`1`|`6`] `7.5.2021` `1.3.X`       
+
+  > Tracked Issues:     
+  > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
+
+* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
 
   
 ------------------------------------------------------
