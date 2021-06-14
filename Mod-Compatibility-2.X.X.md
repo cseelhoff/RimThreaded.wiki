@@ -70,13 +70,6 @@
 
   > RocketMan is not compatible and it's unlikely to ever be compatible.   
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
- 
-  > Alters world tick
-  > Errors related to ticking world pawns every 3 seconds.
-
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
@@ -139,6 +132,12 @@
 
 
 # Pending deep testing, suspected compatible with 2.3.3 and Up (tester's release, no preview available to general public yet)
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
+ 
+  > Alters world tick
+  > Errors related to ticking world pawns every 3 seconds.
 
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
