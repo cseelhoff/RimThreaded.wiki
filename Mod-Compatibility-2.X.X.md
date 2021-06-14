@@ -37,16 +37,6 @@
 * User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`] `Last updated` `RimThreaded version`
 ------------------------------------------------------
 
-# Compatible* <a name="Compatible"/>
-#### *Until proven otherwise.  
-
-* Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
-* Mods not listed as incompatible.
-* Previously Incompatible Mods.
-------------------------------------------------------
-# Incompatible* <a name="Incompatible"/>    
-#### *See "Tracked Issues" for details!
-
 #### Not required with RimThreaded (Feature Overlap)
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
@@ -56,6 +46,20 @@
 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
+
+------------------------------------------------------
+
+# Compatible* <a name="Compatible"/>
+#### *Until proven otherwise.  
+
+* Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
+* Mods not listed as incompatible.
+* Previously Incompatible Mods.
+
+
+------------------------------------------------------
+# Incompatible* <a name="Incompatible"/>    
+#### *See "Tracked Issues" for details!
 
 
 #### Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
@@ -108,14 +112,7 @@
 
   > It does not work, throws red errors when trying to stabilize a pawn
 
-* [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`3`|`2`] `7.5.2021` `1.3.X`    
 
-  > Tracked Issues:    
-  > [#467](https://github.com/cseelhoff/RimThreaded/issues/467) `Open` `20.4.2021` `Confirmed` `bababooeyy`      
-
-  > Causes a crash.  
 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -144,14 +141,6 @@
 
   > Rim War is not safe to use with RimThreaded because they add their own multithreading.
 
-* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
-  
-  > Tracked Issues:     
-  > [#467](https://github.com/cseelhoff/RimThreaded/issues/467) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
-
-  > Causes a crash.  
 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -189,24 +178,32 @@
 
 # Pending deep testing, suspected compatible
 
-* [[WH40k]Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`1`|`1`] `7.5.2021` `1.3.X`     
- 
-  > Tracked Issues:    
-  > [#410](https://github.com/cseelhoff/RimThreaded/issues/410) `Open`   `20.4.2021`    
 
- * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)    
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
-
-  > Issues with the road building feature.  
   
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
 
+2.3.3
+
+* [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`3`|`2`] `7.5.2021` `1.3.X`    
+
+* [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
+  
+
 2.2.19
+
+* [[WH40k]Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`1`|`1`] `7.5.2021` `1.3.X`     
+ 
+ * [Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2006535182)    
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`15`|`2`] `7.5.2021` `1.3.X`    
 
 * [Allow Dead Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2403873031)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
