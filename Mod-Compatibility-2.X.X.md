@@ -21,7 +21,7 @@
 
 ------------------------------------------------------
 
-# **Attention!**
+# **Attention! this page tracks compatibility for RimThreaded 2.X**
 ## Do not harass other modders about RimThreaded compatibility!
 ## Most compatibility issues need to be solved on our end.
 
