@@ -123,14 +123,6 @@
 
   > Causes a crash.  
 
-* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:    
-  > [#447](https://github.com/cseelhoff/RimThreaded/issues/447) `Open` `20.4.2021` `Confirmed` `Niilo007`        
-
-  > Minor issue: Throws red errors when building the replaced structure.   
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
@@ -190,6 +182,10 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`3`|`2`] `7.5.2021` `1.3.X`    
 
+* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
+  
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
