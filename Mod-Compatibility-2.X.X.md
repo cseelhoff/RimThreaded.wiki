@@ -15,8 +15,8 @@
 
 * Table of Contents
   * [General Compatibility](#GCompatibility)  
-  * [Compatible Mods](#Compatible)    
   * [Incompatible Mods](#Incompatible) 
+  * [Compatible Mods](#Compatible)    
   * [Previously Incompatible Mods](#PIncompatible) 
 
 ------------------------------------------------------
@@ -48,16 +48,6 @@
   > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
 
 ------------------------------------------------------
-
-# Compatible* <a name="Compatible"/>
-#### *Until proven otherwise.  
-
-* Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
-* Mods not listed as incompatible.
-* Previously Incompatible Mods.
-
-
-------------------------------------------------------
 # Incompatible* <a name="Incompatible"/>    
 #### *See "Tracked Issues" for details!
 
@@ -80,6 +70,15 @@
 
 #### *General Mods:
 
+* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`2`|`4`|`12`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
+
+  > Rim War is not safe to use with RimThreaded because they add their own multithreading.
+
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`1`|`4`] `7.5.2021` `1.3.X`    
@@ -98,15 +97,6 @@
   > [#433](https://github.com/cseelhoff/RimThreaded/issues/433) `Open` `20.4.2021` `Confirmed` `bababooeyy`      
 
   > Causes a crash.  
-
-* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`2`|`4`|`12`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
-
-  > Rim War is not safe to use with RimThreaded because they add their own multithreading.
 
 * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -139,15 +129,6 @@
   > Alters world tick
   > Errors related to ticking world pawns every 3 seconds.
 
-* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`1`|`4`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#419](https://github.com/cseelhoff/RimThreaded/issues/419) `Open`   `20.4.2021` `Confirmed` `Niilo007`      
-
-  > Completely breaks bills.  
-
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
@@ -168,9 +149,23 @@
   
 ------------------------------------------------------
 
+# Compatible* <a name="Compatible"/>
+#### *Until proven otherwise.  
+
+* Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
+* Mods not listed as incompatible.
+* Previously Incompatible Mods.
+
+------------------------------------------------------
+
 # Previously Incompatible <a name="PIncompatible"/>
 
 2.3.3
+
+* [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
+  > [`2`|`1`|`4`] `7.5.2021` `1.3.X`      
+
 
 * [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
