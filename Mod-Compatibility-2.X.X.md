@@ -112,7 +112,7 @@
 ------------------------------------------------------
 
 
-# Pending deep testing, suspected compatible with 2.3.3 and Up (tester's release, no preview available to general public yet)
+# Pending deep testing, suspected compatible with **2.3.3** and Up (tester's release, no preview available to general public yet)
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
@@ -158,7 +158,7 @@
 
 # Previously Incompatible <a name="PIncompatible"/>
 
-2.3.3
+**2.3.3**
 
 * [Best Mix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195986094)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -178,7 +178,7 @@
   > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
   
 
-2.2.19
+**2.2.19**
 
 * [[WH40k]Adeptus Mechanicus: Magos Xenobiologis](https://steamcommunity.com/sharedfiles/filedetails/?id=1541499916)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
