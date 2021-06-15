@@ -98,15 +98,6 @@
 
   > Causes a crash.  
 
-* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
- 
-  > Tracked Issues:     
-  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
-
-  > Issues with ship to ship combat. Maybe other issues too as it extensively changes pathing.
-
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`2`|`1`] `7.5.2021` `1.3.X`        
@@ -146,7 +137,14 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
 
-  
+  * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
+ 
+  > Tracked Issues:     
+  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
+
+  > A man can dream
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
