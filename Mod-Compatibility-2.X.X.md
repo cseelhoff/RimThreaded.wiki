@@ -114,8 +114,6 @@
 
 # Pending deep testing, suspected compatible with **2.3.3** and Up (tester's release, no preview available to general public yet)
 
-  > Alters world tick
-  > Errors related to ticking world pawns every 3 seconds.
 
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
