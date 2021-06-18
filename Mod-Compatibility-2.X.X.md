@@ -58,7 +58,7 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`1`] `7.5.2021` `1.3.X`    
 
-  > RocketMan is not compatible and it's unlikely to ever be compatible.   
+  > 
 
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -77,7 +77,7 @@
   > Tracked Issues:    
   > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
 
-  > Rim War is not safe to use with RimThreaded because they add their own multithreading.
+  > They add their own multithreading.
 
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
@@ -113,10 +113,7 @@
 
 
 # Pending deep testing, suspected compatible with **2.3.3** and Up (tester's release, no preview available to general public yet)
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
- 
+
   > Alters world tick
   > Errors related to ticking world pawns every 3 seconds.
 
@@ -137,6 +134,10 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`1`|`5`] `7.5.2021` `1.3.X`      
 
+* [Semi Random Research](https://steamcommunity.com/sharedfiles/filedetails/?id=2375902187)
+  > Tracked Issues:     
+  > [#492](https://github.com/cseelhoff/RimThreaded/issues/492) 'Open'
+
   * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
@@ -144,7 +145,7 @@
   > Tracked Issues:     
   > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
 
-  > A man can dream
+  > Crashes when moving the ship
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
@@ -157,6 +158,13 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+#### **2.3.6**
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`1`|`6`|`2`] `7.5.2021` `1.3.X`     
+ 
 
 #### **2.3.3**
 
