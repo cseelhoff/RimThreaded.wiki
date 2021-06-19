@@ -58,8 +58,6 @@
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`1`] `7.5.2021` `1.3.X`    
 
-  > 
-
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`2`|`4`] `7.5.2021` `1.3.X`     
@@ -112,7 +110,11 @@
 ------------------------------------------------------
 
 
-# Pending deep testing, suspected compatible with **2.3.3** and Up (tester's release, no preview available to general public yet)
+# Pending deep testing, suspected compatible:
+
+* [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
+  > Tracked Issues:     
+  > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
 
 
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
@@ -136,14 +138,15 @@
   > Tracked Issues:     
   > [#492](https://github.com/cseelhoff/RimThreaded/issues/492) 'Open'
 
-  * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
- 
-  > Tracked Issues:     
-  > [#261](https://github.com/cseelhoff/RimThreaded/issues/261) `Open` `24.4.2021` `Confirmed` `Niilo007`  
+  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`  
 
-  > Crashes when moving the ship
+
+* [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
+  > Tracked Issues:     
+  > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open'
+  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open'
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
@@ -156,6 +159,13 @@
 ------------------------------------------------------
 
 # Previously Incompatible <a name="PIncompatible"/>
+
+#### **2.3.7**
+
+  * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
+  > [`2`|`7`|`11`] `7.5.2021` `1.3.X`      
+ 
 
 #### **2.3.6**
 
@@ -174,11 +184,7 @@
 * [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749) **(Issue with the hot spring.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`3`|`2`] `7.5.2021` `1.3.X`    
-
-* [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`10`|`28`|`1`] `7.5.2021` `1.3.X`       
-  
+ 
 * [Standalone Hot Spring [BAL]](https://steamcommunity.com/sharedfiles/filedetails/?id=2205980094)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`6`] `7.5.2021` `1.3.X`    
