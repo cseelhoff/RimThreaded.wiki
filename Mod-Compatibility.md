@@ -52,6 +52,9 @@
 #### *See "Tracked Issues" for details!
 
 
+* Experimental mods not released on the steam workshop should be considered incompatible. 
+
+
 #### Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
 
 * [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
@@ -77,6 +80,8 @@
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Open`   `20.4.2021` `Confirmed`   
 
   > Breaks path finding.   
+
+* [PawnMorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)
 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
