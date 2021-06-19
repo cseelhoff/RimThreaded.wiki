@@ -116,12 +116,9 @@
   > Tracked Issues:     
   > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
 
-
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
-
-  > It does not work, throws red errors when trying to stabilize a pawn
 
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
