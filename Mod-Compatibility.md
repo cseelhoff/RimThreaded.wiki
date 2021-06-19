@@ -68,15 +68,6 @@
 
 #### *General Mods:
 
-* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`2`|`4`|`12`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
-
-  > They add their own multithreading.
-
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`1`|`1`|`4`] `7.5.2021` `1.3.X`    
@@ -119,6 +110,15 @@
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`2`|`2`|`2`] `7.5.2021` `1.3.X`     
+
+* [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
+  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
+  > [`2`|`4`|`12`] `7.5.2021` `1.3.X`      
+
+  > Tracked Issues:    
+  > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
+
+  > Disable Rim War threading to test
 
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
