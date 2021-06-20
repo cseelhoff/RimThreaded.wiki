@@ -93,6 +93,8 @@
   > Causes a crash.  
 
 * [Rimhivers](https://steamcommunity.com/sharedfiles/filedetails/?id=2506643795)
+  > Tracked Issues:
+  > [566](https://github.com/cseelhoff/RimThreaded/issues/566)
 
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
@@ -102,6 +104,8 @@
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed` `Eldulac`       
 
 * [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
+  > Tracked Issues:
+  > [565](https://github.com/cseelhoff/RimThreaded/issues/565)
 
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
