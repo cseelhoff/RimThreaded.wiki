@@ -16,6 +16,7 @@
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
+* [For Devs](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs)
 
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
   * Wiki
