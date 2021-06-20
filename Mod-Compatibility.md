@@ -92,6 +92,8 @@
 
   > Causes a crash.  
 
+* [Rimhivers](https://steamcommunity.com/sharedfiles/filedetails/?id=2506643795)
+
 * [TerrainMovementKit](https://steamcommunity.com/sharedfiles/filedetails/?id=2048567351)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`2`|`1`] `7.5.2021` `1.3.X`        
