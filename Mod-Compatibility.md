@@ -99,6 +99,8 @@
   > Tracked Issues:    
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed` `Eldulac`       
 
+* [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
+
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`1`|`1`|`5`] `7.5.2021` `1.3.X`     Suspected incompatible, no real world data to support compatibility.
