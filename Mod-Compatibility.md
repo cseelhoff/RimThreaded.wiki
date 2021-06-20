@@ -106,8 +106,10 @@
 * [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
   > Tracked Issues:     
   > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
-
+  > Large doors cause problems, patch in progress.
+ 
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
+  >Seems to be working fine now, further testing required
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues:    
@@ -123,6 +125,7 @@
 * [Semi Random Research](https://steamcommunity.com/sharedfiles/filedetails/?id=2375902187)
   > Tracked Issues:     
   > [#492](https://github.com/cseelhoff/RimThreaded/issues/492) 'Open'
+  > Random errors may happen
 
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > Tracked Issues:     
@@ -132,6 +135,7 @@
   > Tracked Issues:     
   > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open'
   > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open'
+  > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
