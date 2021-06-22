@@ -106,10 +106,10 @@
 * [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
   > Tracked Issues:     
   > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
-  > Large doors cause problems, patch in progress.
+  > Large doors drastically alter region calculations, may be incompatible.
  
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
-  >Seems to be working fine now, further testing required
+  >Seems to be working fine now, no errors have been reported
 
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues:    
@@ -129,13 +129,15 @@
 
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > Tracked Issues:     
-  > Random geyser red errors
+  > Random red errors when gaysers tick
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues:     
   > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open'
   > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open'
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
@@ -154,11 +156,7 @@
   * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
 
 
-#### **2.3.6**
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
-
- 
 
 #### **2.3.3**
 
@@ -229,9 +227,6 @@
   
   > Tracked Issues:    
   > [#474](https://github.com/cseelhoff/RimThreaded/issues/474) `Closed`   `20.4.2021` `Eldulac`       
-
-  > Reported to cause a crash.  
-  > Additional testing is required.   
 
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)   
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
