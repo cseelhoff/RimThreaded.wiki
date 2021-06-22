@@ -409,10 +409,6 @@
   > Tracked Issues:    
   >[#466](https://github.com/cseelhoff/RimThreaded/issues/466) `Closed`   `20.4.2021` `bababooeyy` `Eldulac`        
 
-  > Additional testing is required.   
-
-
-
 * [Smart Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=1309994319)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
   > [`7`|`6`|`1`] `7.5.2021` `1.3.X`        
@@ -420,42 +416,31 @@
   > Tracked Issues:    
   > [#397](https://github.com/cseelhoff/RimThreaded/issues/397) `Closed` `20.4.2021` `15adhami`   
 
-
-
 * [Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=2016866580) **(Works with RimThreaded 1.3.0)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`5`|`1`|`1`] `7.5.2021` `1.3.X`    
-
-
 
 * [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230)
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`4`|`4`|`6`] `7.5.2021` `1.3.X`    
 
-
-
 * [Enhanced Combat Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2095586726) 
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`3`|`1`|`1`] `7.5.2021` `1.3.X`      
-
-
 
 * [[KV] Path Avoid](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719857)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`4`|`1`|`1`] `7.5.2021` `1.3.X`      
  
-
 * [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`40`|`3`|`1`] `7.5.2021` `1.3.X`    
   
-
 * [Jobs of Opportunity (While You're Up)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034960453) **(Works with RimThreaded 1.3.1.3)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`27`|`2`|`5`] `7.5.2021` `1.3.X`     
   > Tracked Issues:   
   > [#449](https://github.com/cseelhoff/RimThreaded/issues/449) `Closed` `20.4.2021` `Niilo007`   
-
 
 * [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268) **(Door issue seems to have been fixed on their end.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
@@ -465,8 +450,6 @@
   > [#416](https://github.com/cseelhoff/RimThreaded/issues/416) `Closed` `20.4.2021` `Niilo007` `Nextia-Git`     
   > [#243](https://github.com/cseelhoff/RimThreaded/issues/243) `Closed` `20.4.2021` `Niilo007`  
 
-
-
 * [Insulation (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2196454890) **(Mod has been patched to work with RimThreaded.)**
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
   > [`1`|`1`|`2`] `7.5.2021` `1.3.X`      
@@ -474,13 +457,9 @@
   > Tracked Issues:   
   > [#446](https://github.com/cseelhoff/RimThreaded/issues/446) `Closed` `20.4.2021` `Niilo007`  
 
-
-
 * [Gradient Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=1687053679)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
   > [`9`|`1`|`2`] `7.5.2021` `1.3.X`    
-
-
 
 * [Communicable Diseases [1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=2016577520)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
