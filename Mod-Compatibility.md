@@ -52,7 +52,7 @@
 #### *See "Tracked Issues" for details!
 
 
-* Experimental mods not released on the steam workshop should be considered incompatible. 
+* Experimental mods not released on the steam workshop like Zerith Pre-Patcher should be considered incompatible. 
 
 
 #### Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
@@ -74,6 +74,11 @@
 
   > Breaks path finding.   
 
+* [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
+  > Tracked Issues:     
+  > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
+  > Large doors drastically alter region calculations, may be incompatible.
+
 * [PawnMorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)
   > Tracked Issues:    
   > [563](https://github.com/cseelhoff/RimThreaded/issues/563) `Open`
@@ -94,6 +99,16 @@
 * [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
   > Tracked Issues:
   > [565](https://github.com/cseelhoff/RimThreaded/issues/565) `Open`
+  > Drought event causes errors, random slow downs and autosave issues
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
+  > Users have reported Grammar issues with this mod
+
+* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
+  > Tracked Issues:     
+  > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
+
+* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
 
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > Suspected incompatible, no real world data to support compatibility.
@@ -103,24 +118,14 @@
 
 # Pending deep testing, suspected compatible:
 
-* [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
-  > Tracked Issues:     
-  > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) 'Open'
-  > Large doors drastically alter region calculations, may be incompatible.
+*[Prison Labor](https://steamcommunity.com/workshop/filedetails/?id=1899474310)
+  > Tracked Issues: none
+  > This mod uses a significant amount of destructive patches on frequently and widely used methods
  
-* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
-  >Seems to be working fine now, no errors have been reported
-
 * [Rim War](https://steamcommunity.com/sharedfiles/filedetails/?id=2222935097)
   > Tracked Issues:    
   > [#252](https://github.com/cseelhoff/RimThreaded/issues/252) `Open` `20.4.2021`  
   > Disable Rim War threading to test
-
-* [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
-  > Tracked Issues:     
-  > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
-
-* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
 
 * [Semi Random Research](https://steamcommunity.com/sharedfiles/filedetails/?id=2375902187)
   > Tracked Issues:     
@@ -133,11 +138,11 @@
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues:     
-  > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open'
-  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open'
+  > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open' Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories
+  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
+
 ------------------------------------------------------
 
 # Compatible* <a name="Compatible"/>
@@ -155,7 +160,7 @@
 
   * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
 
-
+* [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
 
 
 #### **2.3.3**
