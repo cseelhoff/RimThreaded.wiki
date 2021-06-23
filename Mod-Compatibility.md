@@ -101,7 +101,7 @@
   > Drought event causes errors, random slow downs and autosave issues
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
-  > Users have reported Grammar issues with this mod
+  > Steam Users have reported Grammar issues with this mod
 
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > Tracked Issues:     
