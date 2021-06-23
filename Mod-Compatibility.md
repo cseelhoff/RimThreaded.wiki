@@ -117,6 +117,9 @@
 
 # Pending deep testing, suspected compatible:
 
+*[Call of Cthulhu - Cosmic Horrors](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)
+  > Tracked issues: none
+
 *[Prison Labor](https://steamcommunity.com/workshop/filedetails/?id=1899474310)
   > Tracked Issues: none
   > This mod uses a significant amount of destructive patches on frequently and widely used methods
@@ -141,6 +144,8 @@
   > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 
+*[Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
+  > Tracked issues: none
 
 ------------------------------------------------------
 
