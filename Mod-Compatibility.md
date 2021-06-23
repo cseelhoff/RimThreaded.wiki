@@ -116,6 +116,9 @@
 
 # Pending deep testing, suspected compatible:
 
+* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
+  > Tracked issues: Shotguns and mortar explosions with throw ranndom red errors
+
 *[Call of Cthulhu - Cosmic Horrors](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)
   > Tracked issues: none
 
@@ -143,8 +146,18 @@
   > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) `Open` Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 
+* [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
+  > 1 user reported underground objects not working as intended, we need a knowledgeable tester to deep test it
+
+* [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
+  > 1 user reported blueprints not working as intended.
+
 *[Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
   > Tracked issues: none
+
+* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
+ 
+* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
 
 ------------------------------------------------------
 
@@ -188,189 +201,56 @@
 
 
 * [Better Pawn Control](https://steamcommunity.com/sharedfiles/filedetails/?id=1541460369) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`7`|`3`] `7.5.2021` `1.3.X` 
 
 * [Psychology (unofficial 1.1/1.2)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016263135)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`6`|`3`] `7.5.2021` `1.3.X`       
-
+ 
 * RJW
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`12`|`3`|`7`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:    
-  > [#307](https://github.com/cseelhoff/RimThreaded/issues/307) `Open` `20.4.2021`  
-  > [#275](https://github.com/cseelhoff/RimThreaded/issues/275) `Open` `20.4.2021`    
-
+      
 * [Trader ships](https://steamcommunity.com/sharedfiles/filedetails/?id=2046222331)  
   > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`4`|`4`|`2`] `7.5.2021` `1.3.X`       
-
-  > Tracked Issues:     
-  > [#435](https://github.com/cseelhoff/RimThreaded/issues/435) `Open` `20.4.2021` `Confirmed` `bababooeyy` `15adhami`  
-
+  
 * [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`3`|`4`|`14`] `7.5.2021` `1.3.X`      
 
 * [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`4`|`5`|`13`] `7.5.2021` `1.3.X`       
+ 
 
 2.2.17
 
 * [Lighter Than Fast](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`2`] `7.5.2021` `1.3.X`    
-
 
 * [Grab Your Tool!](https://steamcommunity.com/sharedfiles/filedetails/?id=2355912467)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`2`|`1`|`1`] `7.5.2021` `1.3.X`    
-
-* [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`1`|`4`] `7.5.2021` `1.3.X`     
   
-  > Tracked Issues:    
-  > [#474](https://github.com/cseelhoff/RimThreaded/issues/474) `Closed`   `20.4.2021` `Eldulac`       
-
+* [Labels on Floor](https://steamcommunity.com/sharedfiles/filedetails/?id=1408863965)   
+     
 * [Locks 2: Lock Them Out!](https://steamcommunity.com/sharedfiles/filedetails/?id=2285862824)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`4`|`2`] `7.5.2021` `1.3.X`  
-
-* [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`8`|`8`|`7`] `7.5.2021` `1.3.X`     
-
-* [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)   
-  > [`7`|`5`|`1`] `7.5.2021` `1.3.X`      
 
 * [Where is my weapon?](https://steamcommunity.com/sharedfiles/filedetails/?id=1539028008) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`6`|`3`|`2`] `7.5.2021` `1.3.X`      
- 
-  > Tracked Issues:    
-  > [#273](https://github.com/cseelhoff/RimThreaded/issues/273) `Closed` `20.4.2021` `Niilo007`     
-  > [#377](https://github.com/cseelhoff/RimThreaded/issues/377) `Closed` `20.4.2021` `Niilo007`    
 
 * [DontBlockDoor[1.0-1.2]](https://steamcommunity.com/sharedfiles/filedetails/?id=1691076769) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`6`|`11`|`2`] `7.5.2021` `1.3.X`     
 
 * [Crash Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=730384702)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`1`|`2`|`1`] `7.5.2021` `1.3.X`    
-
-  > Reportedly ship parts fall thru the map.   
-  > Additional testing is required.   
 
 2.2.8
 
 
 * [Android tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`9`|`1`|`3`] `7.5.2021` `1.3.X`      
-
-
-
-* [A RimWorld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`2`|`11`|`5`] `7.5.2021` `1.3.X`    
-
-  > Tracked Issues:    
-  > [#389](https://github.com/cseelhoff/RimThreaded/issues/389) `Open`   `20.4.2021`         
-
-
 
 * [Awesome Inventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2050289408)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`7`|`8`|`1`] `7.5.2021` `1.3.X`    
- 
-  > Tracked Issues:     
-  > [#415](https://github.com/cseelhoff/RimThreaded/issues/415) `Open` `27.4.2021` `Confirmed`       
-  > [#318](https://github.com/cseelhoff/RimThreaded/issues/318) `Open` `27.4.2021` `Confirmed`        
-
-
-
+   
 * [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)  
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`5`|`9`|`8`] `7.5.2021` `1.3.X`      
-
-  > Tracked Issues:     
-  > [#443](https://github.com/cseelhoff/RimThreaded/issues/443) `Closed` `20.4.2021`  
-  > [#461](https://github.com/cseelhoff/RimThreaded/issues/461) `Open` `20.4.2021` `Confirmed` `Nextia-Git`  
-  > [#477](https://github.com/cseelhoff/RimThreaded/issues/477) `Open` `20.4.2021` `Confirmed` `Nextia-Git`    
-  > [#483](https://github.com/cseelhoff/RimThreaded/issues/483) `Open` `27.4.2021` `Confirmed` `bababooeyy`      
-
-
-* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`16`|`14`|`5`] `7.5.2021` `1.3.X`    
-
-  > Tracked Issues:    
-  > [#395](https://github.com/cseelhoff/RimThreaded/issues/395) `Open`   `19.5.2021`   
-  > [#373](https://github.com/cseelhoff/RimThreaded/issues/373) `Open`   `19.5.2021`     
-  > [#370](https://github.com/cseelhoff/RimThreaded/issues/370) `Open`   `19.5.2021`    
-  > [#369](https://github.com/cseelhoff/RimThreaded/issues/369) `Open`   `19.5.2021`     
-  > [#504](https://github.com/cseelhoff/RimThreaded/issues/504) `Open`   `19.5.2021`    
-
-  > Additional testing is required.   
 
 * [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`6`|`8`|`26`] `7.5.2021` `1.3.X`     
-
-  > Tracked Issues:    
-  > [#374](https://github.com/cseelhoff/RimThreaded/issues/374) `Closed`   `20.4.2021` `15adhami`     
-  > [#456](https://github.com/cseelhoff/RimThreaded/issues/456) `Open`   `20.4.2021`        
-
-  > Visitors might be unable to leave.  
-  > Errors especially appear when entertain and make friends with guest are enabled.  
 
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)     
-  > [`8`|`5`|`1`] `7.5.2021` `1.3.X`     
-
-  > Tracked Issues:    
-  > [#501](https://github.com/cseelhoff/RimThreaded/issues/501) `Closed` `19.5.2021`      
-
-  > Additional testing is required. 
 
 * [Roads of the Rim (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2280318231) 
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`5`|`4`|`3`] `7.5.2021` `1.3.X`    
-
-  > Tracked Issues:    
-  > [#465](https://github.com/cseelhoff/RimThreaded/issues/465) `Open` `20.4.2021` `Confirmed` `Niilo007` `Eldulac`          
-
-  > Issues with caravans. [`???`](https://discord.com/channels/754090371654483999/754599052175343617/821126702951825468)  
 
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`7`|`5`|`4`] `7.5.2021` `1.3.X`      
- 
-  > Could cause saves to break.  
-  > Currently working on compatibility.  
-  > Additional testing is required.  
 
 * [What the hack?!](https://steamcommunity.com/sharedfiles/filedetails/?id=1505914869)   
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`5`|`4`|`1`] `7.5.2021` `1.3.X`       
- 
-  > Tracked Issues:    
-  > [#425](https://github.com/cseelhoff/RimThreaded/issues/425) `Open` `20.4.2021` `Confirmed` `bababooeyy`      
 
 * [Zombieland](https://steamcommunity.com/sharedfiles/filedetails/?id=928376710)
-  > [User Votes:](https://discord.com/channels/754090371654483999/784882438627131392)    
-  > [`1`|`7`|`3`] `7.5.2021` `1.3.X`     
- 
-  > Tracked Issues:    
-  > [#337](https://github.com/cseelhoff/RimThreaded/issues/337) `Open` `20.4.2021` `Confirmed` `15adhami`     
-
-  > Pawns stuck. [`???`](https://discord.com/channels/754090371654483999/754599052175343617/832394735468412939)  
 
 
 1.3.1
