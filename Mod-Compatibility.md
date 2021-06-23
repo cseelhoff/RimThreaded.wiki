@@ -119,10 +119,10 @@
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
   > Tracked issues: Shotguns and mortar explosions can throw ranndom red errors
 
-*[Call of Cthulhu - Cosmic Horrors](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)
+* [Call of Cthulhu - Cosmic Horrors](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)
   > Tracked issues: none
 
-*[Prison Labor](https://steamcommunity.com/workshop/filedetails/?id=1899474310)
+* [Prison Labor](https://steamcommunity.com/workshop/filedetails/?id=1899474310)
   > Tracked Issues: none
   > This mod uses a significant amount of destructive patches on frequently and widely used methods
  
@@ -152,11 +152,12 @@
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > 1 user reported blueprints not working as intended.
 
-*[Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
+* [Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
   > Tracked issues: none
 
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
   > Tracked issues: none 
+
 * [Search and Destroy](https://steamcommunity.com/sharedfiles/filedetails/?id=1467764609) 
   > Tracked issues: none
 
