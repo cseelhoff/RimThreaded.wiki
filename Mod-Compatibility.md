@@ -39,13 +39,12 @@
 
 #### Not required with RimThreaded (Feature Overlap)
 * [No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
-  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 * [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features)  
 
 * [TicksPerSecond](https://steamcommunity.com/sharedfiles/filedetails/?id=2231840984)
-  > ### [Feature included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
+
+> ### [Features included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
 
 ------------------------------------------------------
 # Incompatible* <a name="Incompatible"/>    
@@ -69,7 +68,7 @@
 
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues:    
-  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed` `Eldulac`      
+  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed`   
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Open`   `20.4.2021` `Confirmed`   
 
   > Breaks path finding.   
@@ -138,9 +137,8 @@
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues:     
-  > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open' Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories
-  
-> [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game
+  > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open' Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories.
+  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 
 
