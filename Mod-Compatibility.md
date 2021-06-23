@@ -138,7 +138,7 @@
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues:     
   > [#552](https://github.com/cseelhoff/RimThreaded/issues/552) 'Open' Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories.
-  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game
+  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) 'Open' Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
   > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
 
 
