@@ -138,7 +138,7 @@
 
 * [Replace Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=1372003680)
   > Tracked Issues:     
-  > Random red errors when gaysers tick
+  > Random red errors when geysers tick
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
   > Tracked Issues:     
