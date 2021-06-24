@@ -176,7 +176,8 @@
 
 #### **2.3.7**
 
-  * [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+* [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)
+  > Set the time to 60 seconds BEFORE  going to space
 
 * [Field Medic [1.0+]](https://steamcommunity.com/sharedfiles/filedetails/?id=1541287769)
 
