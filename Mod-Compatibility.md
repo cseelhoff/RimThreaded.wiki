@@ -77,6 +77,10 @@
   > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) `Open`
   > Large doors drastically alter region calculations, may be incompatible.
 
+* [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=2514986353)
+  > Tracked Issues:     
+  > 
+
 * [PawnMorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)
   > Tracked Issues:    
   > [563](https://github.com/cseelhoff/RimThreaded/issues/563) `Open`
