@@ -63,6 +63,10 @@
   > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`]
 
+* [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=2514986353)
+  > Tracked Issues:     
+  > Alters ticks from pawn class
+
 #### *General Mods:
 
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
@@ -76,10 +80,6 @@
   > Tracked Issues:     
   > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) `Open`
   > Large doors drastically alter region calculations, may be incompatible.
-
-* [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=2514986353)
-  > Tracked Issues:     
-  > 
 
 * [PawnMorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)
   > Tracked Issues:    
