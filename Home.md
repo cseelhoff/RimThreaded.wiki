@@ -42,7 +42,7 @@
 ---
 
 ## Videos About RimThreaded
-
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/HuTc0Hu-Ciw/0.jpg)](https://www.youtube.com/watch?v=HuTc0Hu-Ciw "RimThreaded 2.3.9 Benchmark")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/RpJzVX9hqJ8/0.jpg)](https://www.youtube.com/watch?v=RpJzVX9hqJ8 "Rimthreaded Showcase")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/xGtDyaUQTTY/0.jpg)](https://https://www.youtube.com/watch?v=xGtDyaUQTTY "RimThreaded with CE working with some small hitches")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/EWudgTJksMU/0.jpg)](https://www.youtube.com/watch?v=EWudgTJksMU "Rimthreaded! Multi-threaded Rimworld")
