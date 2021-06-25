@@ -29,7 +29,7 @@
 # General Compatibility <a name="GCompatibility"/>
 
 * You can find all tracked mod incompatibility issues [here.](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
-* **If a mod is not listed as incompatible, assume that it is compatible until proven otherwise.**  
+* **If a mod is not listed as incompatible, assume that it is compatible.**  
 * Mods that alter World tick are not safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.   
 * Experimental mods not released on the steam workshop should be considered incompatible. 
@@ -167,12 +167,13 @@
 
 ------------------------------------------------------
 
-# Compatible* <a name="Compatible"/>
-#### *Until proven otherwise.  
+# Compatible <a name="Compatible"/>
 
-* Mods In The [Community Modpack.](https://github.com/pastorismylord/Community-Modpack)
+
+
 * Mods not listed as incompatible.
 * Previously Incompatible Mods.
+
 
 ------------------------------------------------------
 
