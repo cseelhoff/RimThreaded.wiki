@@ -121,7 +121,7 @@
 # Pending deep testing, suspected compatible:
 
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
-  > Tracked issues: Shotguns and mortar explosions can throw ranndom red errors
+  > Tracked issues: Shotguns and mortar explosions can throw random red errors
 
 * [Call of Cthulhu - Cosmic Horrors](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)
   > Tracked issues: none
