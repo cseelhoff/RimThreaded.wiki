@@ -44,7 +44,7 @@
 * **If a mod is not listed as incompatible, assume that it is compatible.**  
 * Mods that alter World tick are not safe to use with RimThreaded.
 * XML mods are always safe to use with RimThreaded.   
-* Experimental mods not released on the steam workshop should be considered incompatible. 
+* **Experimental mods not released on the steam workshop like Zerith Pre-Patcher should be considered incompatible.**  
 * Do not use incompatible mods even if there are no tracked issues.
 * User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`] `Last updated` `RimThreaded version`
 ------------------------------------------------------
