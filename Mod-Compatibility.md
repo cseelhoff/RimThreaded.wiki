@@ -11,6 +11,8 @@
   > Feature included in RimThreaded.  
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
+---
+
 * For Users
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
   * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
