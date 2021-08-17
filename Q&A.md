@@ -88,24 +88,22 @@
 
 > At the very bottom of the list.
 >
-> [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
-
+> If you have [RimPy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158&searchtext=rimpy) it will be placed there by auto sorting.
 
 
 ### How do i order my mods?
 
-> [Here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
+> We recommend [RimPy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158&searchtext=rimpy) for manual and automatic ordering of your mods.     
 >
-> And [Here](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide) is our mod order guide.
+> For manual management [here](https://rwom.fandom.com/wiki/Mod_Order_Guide) is an useful mod order guide.
 
 
 
 ### Can i just auto sort my mods?
-> **DO NOT RELY ON AUTO SORTING!**
->
-> **FOLLOW [THIS GUIDE!](https://rwom.fandom.com/wiki/Mod_Order_Guide)**
->
-> Place RimThreaded at the bottom of the list!
+
+> If you don't know how the mods you are using work internally, Then yes.   
+> Use [RimPy](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158&searchtext=rimpy) for this.  
+> RimPy is not perfect, But it's better at sorting mods than the average user.  
 
 
 
@@ -118,8 +116,9 @@
 
 ### Where can I find a mod list with compatible mods?
 
-> Most mods are considered compatible, there's a list of known incompatible mods.
-
+> Most mods are considered compatible.  
+>
+> See the [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility) page.  
 
 
 ### Which mods are incompatible?
@@ -222,12 +221,13 @@
 
 
 ### How do i find out how many cores my PC has?
-> Read [This.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
+> Read [this article.](https://www.isumsoft.com/computer/see-number-of-cpu-core-and-processor-your-pc-has.html)
 
 
 
 ### What delay should i put on the thread timeout?
 > We recommend 8000 ms.  
+> Some mods like [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131) or [Blueprints](https://steamcommunity.com/sharedfiles/filedetails/?id=708455313) may require thread timeouts up to 60000 ms to work without issues.   
 > If you have issues, Try increasing it.
 
 ----------------------------------------
@@ -243,13 +243,13 @@
 > #### Tester  
 > Want to help with verifying if bugs are actually showing up and we are not getting false reports?    
 > Desire to test mods to see what is compatible or not?  
-> ("Tester" role on discord.)   
+> ("Contributor" rank on discord.)   
 > #### Wiki  
 > Want to maybe help contribute to a wiki, FAQ, or help with making information easy to access?   
-> ("Wiki" role on discord.)   
+> ("Tech Support" rank on discord.)   
 > #### Programmer 
 > Wish to contribute code?    
-> ("Duke" rank on discord.)   
+> ("RT Developer" rank on discord.)   
 > #### Other  
 > [Donate.](https://ko-fi.com/rimthreaded)
 ----------------------------------------
