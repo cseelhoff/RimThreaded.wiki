@@ -23,6 +23,8 @@
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
+---
+
 * Table of Contents
   * [General Compatibility](#GCompatibility)  
   * [Incompatible Mods](#Incompatible) 
