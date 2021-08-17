@@ -11,7 +11,7 @@
     * [Community Modpack Wiki](https://github.com/pastorismylord/Community-Modpack/wiki)
   * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
     * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
-   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+  * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 * [For Devs](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs)
