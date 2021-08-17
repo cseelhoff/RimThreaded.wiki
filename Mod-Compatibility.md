@@ -71,14 +71,14 @@
 
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues:    
-  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `20.4.2021` `Confirmed`   
-  > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Open`   `20.4.2021` `Confirmed`   
+  > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `18.8.2021` `Confirmed`   
+  > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Closed`   `18.8.2021` `Confirmed`   
 
   > Breaks path finding.   
 
 * [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
   > Tracked Issues:     
-  > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) `Open`
+  > [#550](https://github.com/cseelhoff/RimThreaded/issues/550) `Closed`
   > Large doors drastically alter region calculations, may be incompatible.
 
 * [PawnMorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)
@@ -87,8 +87,8 @@
 
 * [Prisoner Arena (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2022581505) 
   > Tracked Issues:    
-  > [#433](https://github.com/cseelhoff/RimThreaded/issues/433) `Open`      
-  > Causes a crash.  
+  > [#433](https://github.com/cseelhoff/RimThreaded/issues/433) `Closed`      
+  > Causes a crash. (Should be fixed now)
 
 * [Rimhivers](https://steamcommunity.com/sharedfiles/filedetails/?id=2506643795)
   > Tracked Issues:
@@ -100,7 +100,7 @@
 
 * [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
   > Tracked Issues:
-  > [565](https://github.com/cseelhoff/RimThreaded/issues/565) `Open`
+  > [565](https://github.com/cseelhoff/RimThreaded/issues/565) `Closed`
   > Drought event causes errors, random slow downs and autosave issues
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
