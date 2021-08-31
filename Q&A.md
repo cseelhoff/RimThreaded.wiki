@@ -18,7 +18,7 @@
   * [Can RimThreaded be removed mid-game?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-rimthreaded-be-removed-mid-game)
   * [What does this mod do?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-does-this-mod-do)
   * [Does this mod even work?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#does-this-mod-even-work)
-  * [How big is the performance impact?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#)
+  * [How big is the performance impact?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-big-is-the-performance-impact)
 
 * [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
   * [Where in my mod list do i put RimThreaded?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-in-my-mod-list-do-i-put-rimthreaded)
