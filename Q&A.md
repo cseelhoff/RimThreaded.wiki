@@ -18,6 +18,7 @@
   * [Can RimThreaded be removed mid-game?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-rimthreaded-be-removed-mid-game)
   * [What does this mod do?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-does-this-mod-do)
   * [Does this mod even work?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#does-this-mod-even-work)
+  * [How big is the performance impact?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#)
 
 * [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
   * [Where in my mod list do i put RimThreaded?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-in-my-mod-list-do-i-put-rimthreaded)
@@ -77,6 +78,13 @@
 
 > Yes.    
 > RimThreaded has come a long way, But there is still a lot of work to do!
+
+
+### How big is the performance impact?
+
+> It depends on how many cores your CPU has.
+>  
+> [Here](https://www.youtube.com/watch?v=HuTc0Hu-Ciw) is a short demonstration video of the performance impact.
 
 ----------------------------------------
 
