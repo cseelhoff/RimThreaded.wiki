@@ -18,7 +18,10 @@
   * [Can RimThreaded be removed mid-game?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#can-rimthreaded-be-removed-mid-game)
   * [What does this mod do?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-does-this-mod-do)
   * [Does this mod even work?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#does-this-mod-even-work)
-  * [How big is the performance impact?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-big-is-the-performance-impact)
+  * [How big is the performance impact?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-big-is-the-performance-impact) 
+  * [What is TPS?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#what-is-tps)
+  * [What is the difference between TPS and FPS?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#what-is-the-difference-between-tps-and-fps)
+
 
 * [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
   * [Where in my mod list do i put RimThreaded?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-in-my-mod-list-do-i-put-rimthreaded)
@@ -82,9 +85,26 @@
 
 ### How big is the performance impact?
 
-> It depends on how many cores your CPU has.
+> It depends on how many cores your CPU has. 
 >  
-> [Here](https://www.youtube.com/watch?v=HuTc0Hu-Ciw) is a short demonstration video of the performance impact.
+> [Here](https://www.youtube.com/watch?v=HuTc0Hu-Ciw) is a short demonstration video of the performance impact. 
+
+
+### What is TPS?
+
+> TPS or Ticks Per Second is the rate at which the game updates (or ticks).  
+> Its basically the simulation rate of the game.  
+> 60 TPS is the default (1x) in game speed, Meaning the game updates (or ticks) 60 times a second. 
+
+
+### What is the difference between TPS and FPS?
+
+> FPS meaning Frames Per Second is the rate at which your screen updates.  
+> 
+> TPS meaning Ticks Per Second is the rate at which the simulation updates.  
+>
+> RimThreaded focuses on increasing TPS.
+
 
 ----------------------------------------
 
