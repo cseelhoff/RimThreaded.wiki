@@ -68,9 +68,15 @@
 #### Alters Tick Method (Method overlap with RimThreaded = harder to make compatible)
 
 * [RocketMan - Performance Boost Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2479389928)
+  > 
+  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61447492
+  > 
   > Pawn dilation alters pawn tick method, which colides with RimThreaded
 
 * [[D] Time Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2109225757) 
+  > 
+  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61447140
+  > 
   > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`]
 
@@ -117,6 +123,9 @@
   > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
 
 * [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
+  > 
+  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61448078  
+  
 
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > Suspected incompatible, no real world data to support compatibility.
@@ -151,6 +160,8 @@
   > Random red errors when geysers tick
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
+  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61446700
+  >
   > Tracked Issues:     
   > It mostly work, [#552](https://github.com/cseelhoff/RimThreaded/issues/552) `Open` Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories.
   > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) `Open` Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
