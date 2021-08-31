@@ -1,6 +1,7 @@
 <!--##########(COMMENT START) (COMMENT START) (COMMENT START) (COMMENT START)############################
 
-
+old logo
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RimThreaded%20Logo%20Wiki.jpg "RimThreaded")
 
 
 
@@ -10,7 +11,7 @@
 
 # **Welcome to the RimThreaded wiki!**
 
-![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RimThreaded%20Logo%20Wiki.jpg "RimThreaded")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RT%202.0%20Logo%20Small.jpg "RimThreaded")
 
 ---
 
