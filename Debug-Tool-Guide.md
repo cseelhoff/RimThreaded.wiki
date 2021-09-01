@@ -53,6 +53,10 @@
 ![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Dev%20Mode%20Guide/G1%20A4.jpg)
 ![](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Dev%20Mode%20Guide/G1%20A6.jpg)
 
+## Notes:
+
+* You can copy the logs to clipboard by pressing "Ctrl" + "Alt" + "F12" in game.
+
 ---
 
 * The Basics
