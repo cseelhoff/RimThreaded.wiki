@@ -23,4 +23,16 @@ old logo
 
 ---
 
-# Attaching a save file to a issue report.
+# Attaching a save file to an issue report
+
+## Where are the save files?
+
+* Go to: AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
+
+* To access "AppData" search: %appdata%
+
+## How to attach a save file to a GitHub report?
+
+1. ZIP the save file.
+1. Drag and drop the ZIP to the report.
+1. Wait for it to upload.
