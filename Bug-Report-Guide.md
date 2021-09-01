@@ -31,7 +31,7 @@ old logo
 
 * To access "AppData" search: %appdata%
 
-![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/Appdata%20guide%201.jpg "%apddata%")
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/Appdata%20guide%201%20small.jpg "%apddata%")
 
 ## How to attach a save file to a GitHub report?
 
