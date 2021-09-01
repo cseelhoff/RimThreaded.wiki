@@ -10,6 +10,7 @@ old logo
 
 ---
 
+* [Home](https://github.com/cseelhoff/RimThreaded/wiki)
 * For Users
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
   * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
