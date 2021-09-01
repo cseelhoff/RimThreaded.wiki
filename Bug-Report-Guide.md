@@ -22,3 +22,5 @@ old logo
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
+
+# Attaching a save file to a issue report.
