@@ -57,6 +57,8 @@ Two threads can't write to the same list at the same time. (i think)
 
 ---
 
+## Hoff Quotes
+
 "I will try to explain some and then summarize an answer for you. So far mod incompatible has been because only one of the following issues:
 
 1. I was lazy and did a destructive prefix on a method that another mod uses. The fix for this is 100% on me transpiling the conflicting method. A list of currently conflicting methods can be found in RimThreaded's mod settings
