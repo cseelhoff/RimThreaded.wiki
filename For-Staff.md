@@ -23,6 +23,63 @@
 
 ---
 
+# Steam Description
+
+```
+
+RimThreaded enables RimWorld to utilize multiple threads and thus greatly increases the speed of the game.
+
+[hr][/hr]
+
+Version 2.5.15 - Sith Memory Rub
+-Fixed bug in RecordWorker_TimeGettingJoy
+-Fixed bug in HediffSet.AddDirect
+-Fixed bug in MemoryThoughtHandler.TryGainMemory
+-Fixed bug in Pawn_HealthTracker.CheckForStateChange
+-Fixed bug in Pawn_HealthTracker.PostApplyDamage
+-Fixed bug in SituationalThoughtHandler.RemoveExpiredThoughtsFromCache
+-Lowered Transpile Harmony priority for RT methods
+-Removed disablelimits in RT settings
+-Transpiled Thing.TakeDamage
+
+[hr][/hr]
+
+[h2] WIKI: [/h2]
+https://github.com/cseelhoff/RimThreaded/wiki
+
+[h2] JOIN OUR COMMUNITY ON DISCORD / SUBMIT BUGS: [/h2]
+https://discord.gg/3JJuWK8
+
+[h2] MOD COMPATIBILITY / LOAD ORDER: [/h2]
+Use RimPy to check mod compatibility and load order (RimThreaded should be last)
+
+[hr][/hr]
+
+[h2] CREDITS: [/h2]
+Big thanks to Sernior for his continued help bug fixing and performance tweaks!
+Big thanks to JoJo for his continued help bug fixing and adding mod compatibility!
+Big thanks to Brrainz (Pardeike) for Harmony and all of the coding help!
+Big thanks to Kiame Vivacity for his help with fixing sound!
+Special thank you for helping me test Austin (Stanui)!
+Thank you bookdude13 for your many bug fixes!
+Thank you to Ataman for helping me fix the LVM deep storage bug!
+Thank you Ken for fixing RegionCostCalculator.PathableNeighborIndices!
+Thank you [url=https://discordhub.com/profile/245738467995156481] Raccoononi [/url] for the RT 2.0 logo! 
+Thank you [url=https://github.com/ArchieV1] ArchieV1 [/url] for the  RT 1.0 logo!
+Logo help from: [url=https://ludeon.com/forums/index.php?action=profile;u=36313] Marnador [/url] and [url=https://pixabay.com/users/jkimsey-253161/] JKimsey [/url] 
+Thank you [url=https://www.youtube.com/watch?v=EWudgTJksMU] BaRKy [/url] for reviewing my mod! I am honored! 
+And thank you to others in Rimworld community who have posted their bug findings!
+
+[hr][/hr]
+
+[h2] DONATE: [/h2]
+Some subscribers insisted that I set up a donation page. For those looking, here it is: https://ko-fi.com/rimthreaded
+
+
+```
+
+---
+
 # Ideas
 
 ## Videos
