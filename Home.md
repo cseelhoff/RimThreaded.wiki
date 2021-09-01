@@ -3,7 +3,10 @@
 old logo
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RimThreaded%20Logo%20Wiki.jpg "RimThreaded")
 
-
+12. [Behaviour](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour) <details> <summary></summary>  
+    1. [Behaviour / Pawns /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour--pawns-)
+    2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour-)
+</details>  
 
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
@@ -16,6 +19,7 @@ old logo
 ---
 
 * For Users
+
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
     * [Basic](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#basic)
     * [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
