@@ -36,5 +36,8 @@ old logo
 ## How to attach a save file to a GitHub report?
 
 1. ZIP the save file.
+
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/ZIP%20guide%201%20small.jpg "ZIP")
+
 1. Drag and drop the ZIP to the report.
 1. Wait for it to upload.
