@@ -72,6 +72,6 @@ When RT is fully working (no more bugs with vanilla and no more methods that nee
 Normally that will amount to adding less than a dozen lines of code, and the format of the code always looks the same
 Of course, alternatively to the authors doing it, other contributors (including myself) can always write a "compatibility-patch" that does this for the mod-authors as well. I may end up doing some of these, but probably only for a few really popular mods"
 
--Major Hoff — 06/11/2020
+[-Major Hoff — 06/11/2020](https://discord.com/channels/754090371654483999/754090372317052961/774043775148097558)
 
 ---
