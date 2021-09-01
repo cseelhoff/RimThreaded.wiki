@@ -25,19 +25,26 @@ old logo
 
 # Attaching a save file to an issue report
 
-## Where are the save files?
 
-* Go to: AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves
 
-* To access "AppData" search: %appdata%
+## Where are the save files?  
 
+### Go to: AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves  
+
+### To access "AppData" search: %appdata%  
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/Appdata%20guide%202%20small.jpg "%apddata%")
+
+---
 
 ## How to attach a save file to a GitHub report?
 
-1. ZIP the save file.
-
+### 1. ZIP the save file.  
 ![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/ZIP%20guide%201%20small.jpg "ZIP")
 
-1. Drag and drop the ZIP to the report.
-1. Wait for it to upload.
+### 2. Drag and drop the ZIP to the report.  
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/save%20zip%201%20small.jpg "ZIP Upload 1")
+
+### 3. Wait for it to upload.  
+![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Bug%20Report%20Guide/save%20zip%202%20small.jpg "ZIP Upload 2")
+
+---
