@@ -29,7 +29,9 @@ old logo
 
 ## The Main Thread
 
-Some thing must be run on the main thread, Like sound.
+Some thing must be run on the main thread, Like sound.  
+Some mods call unity functions that must be on the main thread,  
+And when mods don't care about what thread they are using (Because they were not designed with other threads in mind), Issues occur.
 
 
 
@@ -52,3 +54,24 @@ Locks are thing that make stuff work. ¯\_(ツ)_/¯
 ## Lists
 
 Two threads can't write to the same list at the same time. (i think)
+
+---
+
+"I will try to explain some and then summarize an answer for you. So far mod incompatible has been because only one of the following issues:
+
+1. I was lazy and did a destructive prefix on a method that another mod uses. The fix for this is 100% on me transpiling the conflicting method. A list of currently conflicting methods can be found in RimThreaded's mod settings
+
+2. The incompatible mod is making a direct call to a unity function that specifically requires the function to come from the main thread only. Since my mod essentially makes every mod multithreaded, this issue occurs. The fixes are normally for me to rewrite these methods to be redirected through the main thread only. A good example of this is the way that GiddyUp calls some graphics functions inside of unity. I have fixed about 4/8 of them so far.
+
+3. The 3rd kind of incompatibility is a very easy one to fix, but more than likely can only really be done by the author. Its when the mod is using a list or similar data structure that is written to (.Add or .Remove for example). For the lists, just adding a 1 line lock command around the write-access commands and a try-catch on the read accesses commands does the trick and is quite simple. For the most part, these changes are quite trivial, but I don't know of a good way to automatically fix this for the mod authors really. Maybe I will come up with a creative solution some day.
+
+4. The 4th kind  Its when the mod is making calls to either a static variable that is used as a common/shared temporary variable. The static variables used as temp variables just need to be moved to be local variables or sometimes converted to dictionaries. These are still fairly easy to fix and most likely need to be done by the mod author as well.
+
+I think that covers the only issues that I have run into... So let me try to summarize the answer now...
+When RT is fully working (no more bugs with vanilla and no more methods that need transpiling, and all of the common unity functions have been redirected) then there will still be some mods that will need minor work
+Normally that will amount to adding less than a dozen lines of code, and the format of the code always looks the same
+Of course, alternatively to the authors doing it, other contributors (including myself) can always write a "compatibility-patch" that does this for the mod-authors as well. I may end up doing some of these, but probably only for a few really popular mods"
+
+-Major Hoff — 06/11/2020
+
+---
