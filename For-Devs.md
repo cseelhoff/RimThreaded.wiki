@@ -75,3 +75,13 @@ Of course, alternatively to the authors doing it, other contributors (including 
 [-Major Hoff — 06/11/2020](https://discord.com/channels/754090371654483999/754090372317052961/774044048176447498)
 
 ---
+
+1. If you are a using a static variable in a class as a temp variable, just add [ThreadStatic] at the beginning of it
+
+2. If you are using a collection, use a thread-safe collection instead (i.e. conncurrentStack instead of Stack)
+
+3. If you are making a call to a unity function that requires it to be called from the main thread only, then call the "threadsafe" equivilent. This one requires adding 5 lines of code. But <1% of mods acutally do this
+
+[-Major Hoff — 16/08/2021](https://discord.com/channels/754090371654483999/754090372317052961/876874183638908948)
+
+---
