@@ -17,6 +17,13 @@ old logo
 
 * For Users
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A)
+    * [Basic](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#basic)
+    * [Load Order](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#load-order)
+    * [Compatible Mods](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#compatible-mods)
+    * [Bug Reporting](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#bug-reporting)
+    * [Saves](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#saves)
+    * [Settings](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#settings)
+    * [Other](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#other)
   * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features)
   * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
     * [Community Modpack Wiki](https://github.com/pastorismylord/Community-Modpack/wiki)
