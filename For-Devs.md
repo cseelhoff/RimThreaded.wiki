@@ -50,6 +50,7 @@ System.InvalidOperationException: Collection was modified; enumeration operation
 ```
 * Some collections aren't thread-safe.
   * Use a thread-safe collection instead.
+  * Don't use ConcurrentDictionary.
 
 ### Null Handling
 
