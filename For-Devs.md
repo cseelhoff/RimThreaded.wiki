@@ -19,17 +19,6 @@ old logo
 
 To solve concurrency there are 2 main ways 1) locks 2) threadstatics in case a static field is used only as a temporary field to not reallocate it
 
-##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
-
-
----
-
-* [Home](https://github.com/cseelhoff/RimThreaded/wiki)
-* [For Devs](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs)
-  * RimThreaded Compatibility
-
----
-
 # The Basics
 
 ## The Main Thread
@@ -55,6 +44,19 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
 
 * Two threads can't write to the same list at the same time.
 
+##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
+
+---
+
+* [Home](https://github.com/cseelhoff/RimThreaded/wiki)
+* [For Devs](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs)
+  * [RimThreaded Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#rimthreaded-compatibility)
+    * [Common Issues](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#common-issues)
+      * [Calling From The Main Thread](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#calling-from-the-main-thread)
+      * [Thread-Safe Collections](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#thread-safe-collections)
+      * [Null Handling](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#null-handling)
+      * [Thread Safe Temp Variables](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#thread-safe-temp-variables)
+    * [Hoff Quotes](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#hoff-quotes)
 ---
 
 # RimThreaded Compatibility
