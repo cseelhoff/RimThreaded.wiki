@@ -31,6 +31,8 @@ old logo
 
 ###
 
+### Calling From The Main Thread
+
 ```
 Function __cdecl SoundHandle::~SoundHandle(void) may only be called from main thread!
 (Filename: C:\buildslave\unity\build\Modules/Audio/Public/sound/SoundManager.cpp Line: 35)
