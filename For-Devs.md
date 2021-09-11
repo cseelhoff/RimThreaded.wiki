@@ -15,6 +15,10 @@ old logo
     2. [Behaviour /](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Order-Guide#12-behaviour-)
 </details>  
 
+----------------
+
+To solve concurrency there are 2 main ways 1) locks 2) threadstatics in case a static field is used only as a temporary field to not reallocate it
+
 ##############(COMMENT END) (COMMENT END) (COMMENT END) (COMMENT END)#################################-->
 
 
