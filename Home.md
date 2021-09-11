@@ -14,7 +14,7 @@ old logo
 
 # **Welcome to the RimThreaded wiki!**
 
-![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RT%202.0%20Logo%20Small.jpg "RimThreaded")
+[![alt text](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Logos/RT%202.0%20Logo%20Small.jpg "RimThreaded")](https://steamcommunity.com/sharedfiles/filedetails/?id=2222907981)
 
 ---
 
