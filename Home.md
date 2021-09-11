@@ -34,6 +34,7 @@ old logo
     * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
+
 * [For Devs](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs)
   * [RimThreaded Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#rimthreaded-compatibility)
     * [Common Issues](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#common-issues)
@@ -42,6 +43,7 @@ old logo
       * [Null Handling](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#null-handling)
       * [Thread Safe Temp Variables](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#thread-safe-temp-variables)
     * [Hoff Quotes](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#hoff-quotes)
+
 * [For Staff](https://github.com/cseelhoff/RimThreaded/wiki/For-Staff)
   * Wiki
     * [Wiki Files](https://github.com/Niilo007/RimThreaded-Stuff)
