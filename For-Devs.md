@@ -65,6 +65,7 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
 
 ### Calling From The Main Thread
 
+**Example Error**
 ```
 Function __cdecl SoundHandle::~SoundHandle(void) may only be called from main thread!
 (Filename: C:\buildslave\unity\build\Modules/Audio/Public/sound/SoundManager.cpp Line: 35)
@@ -79,6 +80,7 @@ Function __cdecl SoundHandle::~SoundHandle(void) may only be called from main th
 
 ### Thread-Safe Collections
 
+**Example Error**
 ```
 System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
   at System.ThrowHelper.ThrowInvalidOperationException (System.ExceptionResource resource) [0x0000b] in <eae584ce26bc40229c1b1aa476bfa589>:0 
@@ -87,7 +89,10 @@ System.InvalidOperationException: Collection was modified; enumeration operation
 ```
 * Some collections aren't thread-safe.
   * Use a thread-safe collection instead.
+    * You can also use other tools to solve concurrency instead, Like locks.
   * Don't use ConcurrentDictionary.
+    * It has poor performance.
+
 
 **Code Without Locks**
 ```C#
@@ -123,7 +128,7 @@ System.InvalidOperationException: Collection was modified; enumeration operation
 ---
 
 ### Null Handling
-
+**Example Error**
 ```
 Exception while generating thing set: System.NullReferenceException: Object reference not set to an instance of an object
   at RimWorld.StockGenerator_Animals.PawnKindAllowed (Verse.PawnKindDef kind, System.Int32 forTile) [0x0000d] in <d243303f714d4dc48680ccaecd2f594e>:0 
@@ -136,7 +141,9 @@ Exception while generating thing set: System.NullReferenceException: Object refe
 ```
 
 * "NullReferenceException" meaning some element that was there before no longer exists.
-  * Add null handling to your code.
+* Null handling is particularly important in multi threading.
+  * Not having proper null handling will cause errors with multi threading.
+    * Add null handling to your code.
 
 **Code Without Null Handling**
 ```C#
@@ -165,6 +172,7 @@ Exception while generating thing set: System.NullReferenceException: Object refe
 
 * There is only one instance of a static in memory.
   * Making them a ThreadStatic means that there is one instance per thread.
+    * This prevents race conditions.
 
 **Non Thread Safe Code**
 ```C#
