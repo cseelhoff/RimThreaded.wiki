@@ -27,13 +27,14 @@ old logo
 ---
 # RimThreaded Compatibility
 
+- Thread safe collections
+- null handling
+
 ## The Main Thread
 
 Some thing must be run on the main thread, Like sound.  
 Some mods call unity functions that must be on the main thread,  
 And when mods don't care about what thread they are using (Because they were not designed with other threads in mind), Issues occur.
-
-
 
 ## Race Conditions
 
