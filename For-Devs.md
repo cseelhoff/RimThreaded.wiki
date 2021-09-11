@@ -73,14 +73,14 @@ Exception while generating thing set: System.NullReferenceException: Object refe
   * Add null handling to your code.
 
 **Code Without Null Handling**
-```
+```C#
          public override string LabelExtraPart(RitualObligation obligation)
         {
             return ((Corpse)obligation.targetA.Thing).InnerPawn.LabelShort;
         }
 ```
 **Code With Null Handling**
-```
+```C#
          public static bool LabelExtraPart(RitualObligationTargetWorker_GraveWithTarget __instance, ref string __result, RitualObligation obligation)
         {
             __result = string.Empty;
