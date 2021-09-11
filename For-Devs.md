@@ -29,11 +29,37 @@ To solve concurrency there are 2 main ways 1) locks 2) threadstatics in case a s
   * RimThreaded Compatibility
 
 ---
+
+# The Basics
+
+## The Main Thread
+
+* Some thing must be run on the main thread, Like sound.  
+  * [Calling From The Main Thread](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#calling-from-the-main-thread)
+
+## Race Conditions
+
+https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-conditions-deadlocks
+
+## Locks
+
+* Locks prevent other threads from accessing the thing that a thread is working on.  
+
+https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-conditions-deadlocks  
+
+### Deadlocks
+
+* "Deadlock are forever."
+
+## Lists
+
+* Two threads can't write to the same list at the same time.
+
+---
+
 # RimThreaded Compatibility
 
 ## Common Issues
-
-###
 
 ### Calling From The Main Thread
 
@@ -41,8 +67,13 @@ To solve concurrency there are 2 main ways 1) locks 2) threadstatics in case a s
 Function __cdecl SoundHandle::~SoundHandle(void) may only be called from main thread!
 (Filename: C:\buildslave\unity\build\Modules/Audio/Public/sound/SoundManager.cpp Line: 35)
 ```
+
 * Sound can only be called from main thread.
-  * Restrict sound to the main thread.
+    * Restrict sound to the main thread.
+* Some unity functions can only be called from the main thread. 
+  * Restrict those functions to the main thread.
+
+---
 
 ### Thread-Safe Collections
 
@@ -87,6 +118,8 @@ System.InvalidOperationException: Collection was modified; enumeration operation
         }
 ```
 
+---
+
 ### Null Handling
 
 ```
@@ -126,34 +159,24 @@ Exception while generating thing set: System.NullReferenceException: Object refe
 
 ---
 
+### Thread Safe Temp Variables
 
-## The Main Thread
+* There is only one instance of a static in memory.
+  * Making them a ThreadStatic means that there is one instance per thread.
 
-Some thing must be run on the main thread, Like sound.  
-Some mods call unity functions that must be on the main thread,  
-And when mods don't care about what thread they are using (Because they were not designed with other threads in mind), Issues occur.
+**Non Thread Safe Code**
+```C#
+        private static List<string> tmpNames = new List<string>();
 
-## Race Conditions
+        private static HashSet<string> usedNamesTmp = new HashSet<string>();
+```
 
-https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-conditions-deadlocks
+**Thread Safe Code**
+```C#
+       [ThreadStatic] private static List<string> tmpNames = new List<string>();
 
-
-## Locks
-
-Locks prevent other threads from accessing the thing that a thread locked.
-
-https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-conditions-deadlocks  
-Locks are thing that make stuff work. ¯\_(ツ)_/¯
-
-
-### Deadlocks
-
-¯\_(ツ)_/¯
-
-
-## Lists
-
-Two threads can't write to the same list at the same time. (i think)
+       [ThreadStatic] private static HashSet<string> usedNamesTmp = new HashSet<string>(); 
+```
 
 ---
 
