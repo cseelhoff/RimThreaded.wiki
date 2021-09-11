@@ -83,6 +83,8 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
 
 ## Locks
 
+Locks prevent other threads from accessing the thing that a thread locked.
+
 https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-conditions-deadlocks  
 Locks are thing that make stuff work. ¯\_(ツ)_/¯
 
