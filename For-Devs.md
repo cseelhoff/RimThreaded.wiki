@@ -56,6 +56,38 @@ System.InvalidOperationException: Collection was modified; enumeration operation
   * Use a thread-safe collection instead.
   * Don't use ConcurrentDictionary.
 
+**Code Without Locks**
+```C#
+        public static Dictionary<T, T> A= new Dictionary<T, T>();
+        public static void Add(T t)
+        {
+            A.Add(t);
+        }
+        public static void Clear()
+        {
+            A.Clear();
+        }
+```
+**Code With Locks**
+```C#
+        public static Dictionary<T, T> A= new Dictionary<T, T>();
+        public static void Add(T t)
+        {
+            lock (A)
+            {
+                A.Add(t);
+            }
+        }
+        public static void Clear()
+        {
+            lock (A)
+            {
+                A.Clear();
+            }
+        }
+  
+```
+
 ### Null Handling
 
 ```
