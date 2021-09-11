@@ -27,8 +27,46 @@ old logo
 ---
 # RimThreaded Compatibility
 
-- Thread safe collections
-- null handling
+## Common Issues
+
+###
+
+```
+Function __cdecl SoundHandle::~SoundHandle(void) may only be called from main thread!
+(Filename: C:\buildslave\unity\build\Modules/Audio/Public/sound/SoundManager.cpp Line: 35)
+```
+* Sound can only be called from main thread.
+  * Restrict sound to the main thread.
+
+### Thread-Safe Collections
+
+```
+System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+  at System.ThrowHelper.ThrowInvalidOperationException (System.ExceptionResource resource) [0x0000b] in <eae584ce26bc40229c1b1aa476bfa589>:0 
+  at System.Collections.Generic.List1+Enumerator[T].MoveNextRare () [0x00013] in <eae584ce26bc40229c1b1aa476bfa589>:0 
+  at System.Collections.Generic.List1+Enumerator[T].MoveNext () [0x0004a] in <eae584ce26bc40229c1b1aa476bfa589>:0
+```
+* Some collections aren't thread-safe.
+  * Use a thread-safe collection instead.
+
+### Null Handling
+
+```
+Exception while generating thing set: System.NullReferenceException: Object reference not set to an instance of an object
+  at RimWorld.StockGenerator_Animals.PawnKindAllowed (Verse.PawnKindDef kind, System.Int32 forTile) [0x0000d] in <d243303f714d4dc48680ccaecd2f594e>:0 
+  at RimWorld.StockGenerator_Animals+<>c__DisplayClass9_0.<GenerateThings>b__3 (Verse.PawnKindDef k) [0x0000e] in <d243303f714d4dc48680ccaecd2f594e>:0 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <351e49e2a5bf4fd6beabb458ce2255f3>:0 
+  at Verse.GenCollection.TryRandomElementByWeight[T] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] weightSelector, T& result) [0x0021b] in <d243303f714d4dc48680ccaecd2f594e>:0 
+  at RimWorld.StockGenerator_Animals+<GenerateThings>d__9.MoveNext () [0x002c4] in <d243303f714d4dc48680ccaecd2f594e>:0 
+  at RimWorld.ThingSetMaker_TraderStock.Generate (RimWorld.ThingSetMakerParams parms, System.Collections.Generic.List`1[T] outThings) [0x000e4] in <d243303f714d4dc48680ccaecd2f594e>:0 
+  at (wrapper dynamic-method) RimWorld.ThingSetMaker.RimWorld.ThingSetMaker.Generate_Patch0(RimWorld.ThingSetMaker,RimWorld.ThingSetMakerParams)
+```
+
+* "NullReferenceException" meaning some element that was there before no longer exists.
+  * Add null handling to your code.
+
+
+
 
 ## The Main Thread
 
