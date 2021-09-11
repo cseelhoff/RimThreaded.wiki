@@ -72,6 +72,27 @@ Exception while generating thing set: System.NullReferenceException: Object refe
 * "NullReferenceException" meaning some element that was there before no longer exists.
   * Add null handling to your code.
 
+**Code Without Null Handling**
+```
+         public override string LabelExtraPart(RitualObligation obligation)
+        {
+            return ((Corpse)obligation.targetA.Thing).InnerPawn.LabelShort;
+        }
+```
+**Code With Null Handling**
+```
+         public static bool LabelExtraPart(RitualObligationTargetWorker_GraveWithTarget __instance, ref string __result, RitualObligation obligation)
+        {
+            __result = string.Empty;
+            if (obligation == null || obligation.targetA == null || ((Corpse)obligation.targetA.Thing) == null || ((Corpse)obligation.targetA.Thing).InnerPawn == null)
+            {
+                return false;
+            }
+            __result = ((Corpse)obligation.targetA.Thing).InnerPawn.LabelShort;
+            return false;
+        }
+```
+
 ---
 
 
