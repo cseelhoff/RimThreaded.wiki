@@ -85,7 +85,6 @@ System.InvalidOperationException: Collection was modified; enumeration operation
                 A.Clear();
             }
         }
-  
 ```
 
 ### Null Handling
