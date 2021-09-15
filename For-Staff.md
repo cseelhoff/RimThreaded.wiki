@@ -32,6 +32,26 @@
     <li>ryder.turnitonoff</li>
     <li>mlie.turnonoffrepowered</li>
     <li>uuugggg.tdpack</li>
+    <li>AllenCaine.TDPack</li>
+    <li>dame.timecontrol</li>
+    <li>biomesteam.biomesislands</li>
+    <li>pyrce.terrain.movement.modkit</li>
+    <li>mlie.prisonerarena</li>
+    <li>rwmt.Multiplayer</li>
+    <li>zetrith.prepatcher</li>
+    <li>jpt.speakup</li>
+    <li>jecrell.doorsexpanded</li>
+    <li>Owlchemist.Windows</li>
+  </incompatibleWith>
+
+  <incompatibleWith>
+    <li>krkr.rocketman</li>
+    <li>qarsoonmeel.dreamersdream</li>
+    <li>tachyonite.pawnmorpherpublic</li>
+    <li>vexedtrees980.rimuhiversi</li>
+    <li>ryder.turnitonoff</li>
+    <li>mlie.turnonoffrepowered</li>
+    <li>uuugggg.tdpack</li>
     <li>dame.timecontrol</li>
     <li>biomesteam.biomesislands</li>
     <li>pyrce.terrain.movement.modkit</li>
@@ -41,6 +61,8 @@
     <li>jpt.speakup</li>
     <li>jecrell.doorsexpanded</li>
   </incompatibleWith>
+
+
 ```
 # Steam Description
 
