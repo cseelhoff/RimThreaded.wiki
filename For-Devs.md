@@ -61,6 +61,9 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
 
 # RimThreaded Compatibility
 
+## Info
+* XML only mods don't need to be changed in any way.
+
 ## Common Issues
 
 ### Calling From The Main Thread
