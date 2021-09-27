@@ -12,8 +12,11 @@
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
-## Multithreading
+## Multi Threading
 * RimThreaded enables RimWorld to utilize multiple threads and thus greatly increases the speed of the game.
+
+## Job Caching
+* RimThreaded optimizes hauling and plant jobs by caching them.
 
 ## Bypass Forced Slowdown
 * When a forced slowdown happens just hit your desired speed again.
