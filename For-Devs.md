@@ -64,6 +64,7 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
 * https://www.c-sharpcorner.com/UploadFile/1c8574/thread-safety369/  
 * https://medium.com/@supriyaghevade77/thread-safety-in-c-b144a5d9731c  
 * https://en.wikipedia.org/wiki/Thread_safety  
+* https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe/  
 
 # RimThreaded Compatibility
 
