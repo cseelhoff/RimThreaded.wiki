@@ -109,7 +109,7 @@ System.InvalidOperationException: Collection was modified; enumeration operation
         public static Dictionary<T, T> A= new Dictionary<T, T>();
         public static void Add(T t)
         {
-            A.Add(t);
+            A.Add(t); //Without a lock, Multiple threads could be trying to edit "A" at the same time.
         }
         public static void Clear()
         {
@@ -121,14 +121,14 @@ System.InvalidOperationException: Collection was modified; enumeration operation
         public static Dictionary<T, T> A= new Dictionary<T, T>();
         public static void Add(T t)
         {
-            lock (A)
+            lock (A) //"A" is locked before it's added to, So only one thread is editing it at a time.
             {
                 A.Add(t);
             }
         }
         public static void Clear()
         {
-            lock (A)
+            lock (A) //"A" is locked before it's cleared, So only one thread is editing it at a time.
             {
                 A.Clear();
             }
@@ -166,7 +166,7 @@ Exception while generating thing set: System.NullReferenceException: Object refe
 ```C#
          public static bool LabelExtraPart(RitualObligationTargetWorker_GraveWithTarget __instance, ref string __result, RitualObligation obligation)
         {
-            __result = string.Empty;
+            __result = string.Empty; // It's important to null check in this order to prevent issues. ("obligation" before "obligation.targetA" etc.)
             if (obligation == null || obligation.targetA == null || ((Corpse)obligation.targetA.Thing) == null || ((Corpse)obligation.targetA.Thing).InnerPawn == null)
             {
                 return false;
