@@ -59,6 +59,12 @@ https://docs.microsoft.com/en-us/troubleshoot/dotnet/visual-basic/race-condition
     * [Hoff Quotes](https://github.com/cseelhoff/RimThreaded/wiki/For-Devs/#hoff-quotes)
 ---
 
+# Multi Threading
+## Other Sources
+* https://www.c-sharpcorner.com/UploadFile/1c8574/thread-safety369/  
+* https://medium.com/@supriyaghevade77/thread-safety-in-c-b144a5d9731c  
+* https://en.wikipedia.org/wiki/Thread_safety  
+
 # RimThreaded Compatibility
 
 ## Info
