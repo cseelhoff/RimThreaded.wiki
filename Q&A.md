@@ -40,7 +40,7 @@
   * [What logs should my bug report include?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-logs-should-my-bug-report-include)
   * [What else should my bug report include?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#what-else-should-my-bug-report-include)
   * [How do i attach the save file to the report?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-the-save-file-to-the-report)
-  * [How do i attach a screen shot to the report?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-a-screen-shot-to-the-report)
+  * [How do i attach a screenshot to the report?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-a-screenshot-to-the-report)
   * [Where are the error logs?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 
 * [Saves](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#saves)
@@ -203,7 +203,7 @@
 
 > [Here](https://github.com/cseelhoff/RimThreaded/wiki/Bug-Report-Guide#attaching-a-save-file-to-an-issue-report) is a step by step guide.
 
-### How do i attach a screen shot to the report?
+### How do i attach a screenshot to the report?
 
 > [Here]() is a step by step guide. (Not yet done)
 
