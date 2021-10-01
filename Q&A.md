@@ -38,7 +38,9 @@
 * [Bug Reporting](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#bug-reporting)
   * [How do i make a bug report?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#how-do-i-make-a-bug-report)
   * [What logs should my bug report include?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#what-logs-should-my-bug-report-include)
+  * [What else should my bug report include?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#what-else-should-my-bug-report-include)
   * [How do i attach the save file to the report?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-the-save-file-to-the-report)
+  * [How do i attach a screen shot to the report?](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-a-screen-shot-to-the-report)
   * [Where are the error logs?](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 
 * [Saves](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#saves)
@@ -184,17 +186,26 @@
 > * Link to a [HugsLib log.](https://github.com/cseelhoff/RimThreaded/wiki/Debug-Tool-Guide#a-the-debug-log) 
 > * [Player.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
 > * [error.log](https://github.com/cseelhoff/RimThreaded/wiki/Q&A#where-are-the-error-logs)
-> * Steps to reproduce the issue. 
-> * Save file with the issue.   
 >  
 > These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) have instructions on what to add to the report!
 
+
+### What else should my bug report include?
+
+> * Steps to reproduce the issue. 
+> * Save file with the issue.   
+> * [Screen shot / screen shots.]()
+>  
+> These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) have instructions on what to add to the report!
 
 
 ### How do i attach the save file to the report?
 
 > [Here](https://github.com/cseelhoff/RimThreaded/wiki/Bug-Report-Guide#attaching-a-save-file-to-an-issue-report) is a step by step guide.
 
+### How do i attach a screen shot to the report?
+
+> [Here]() is a step by step guide. (Not yet done)
 
 ### Where are the error logs?
 
