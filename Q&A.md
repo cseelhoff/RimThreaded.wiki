@@ -84,6 +84,10 @@
 
 > Yes.    
 > RimThreaded has come a long way, But there is still a lot of work to do!
+>
+> The Rimworld 1.3 update and Ideology DLC have introduced many new bugs.  
+> For an optimal experience, We recommend waiting for RimThreaded to be updated to version 2.5.17 or later.  
+> The current version of RimThreaded is 2.5.16 as of writing this.
 
 
 ### How big is the performance impact?
@@ -205,7 +209,15 @@
 
 ### How do i attach a screenshot to the report?
 
-> [Here]() is a step by step guide. (Not yet done)
+> Easiest way to attach a screenshot:
+> 1. Be in game.
+> 2. Press ```PRINT SCRN``` (Print Screen).  
+>   a. It's usually located on the top row of your keyboard, Above the arrow keys.
+> 3. Switch to the GitHub report in your browser.
+> 4. Select a line and Press ```CTRL```(Control) + ```V```.
+> 5. Wait for it to upload.
+> 6. Change to "Preview" to see if it worked.
+> 7. Write the rest of the report and submit it.
 
 ### Where are the error logs?
 
@@ -252,13 +264,13 @@
 > | CPU Cores | Logical Processors |Recommended RT Setting |Notes|  
 > |---|---|---|---|
 > | 1 | 1 |NA | Do Not Use RimThreaded! |
-> | 1 | 2 | 2 |  |
-> | 2 | 2 | 2 |  |
-> | 2 | 4 | 4 |  |
-> | 4 | 4 | 4 |  |
-> | 4 | 8 | 8 | Goldilocks zone. |
-> | 8 | 8 | 8 | Goldilocks zone. |
-> | 8 | 16 | 8 - 16 | Goldilocks zone. |
+> | 1 | 2 | 2 - 4 |  |
+> | 2 | 2 | 2 - 4 |  |
+> | 2 | 4 | 4 - 8 |  |
+> | 4 | 4 | 4 - 8 |  |
+> | 4 | 8 | 8 - 16 | Optimal. |
+> | 8 | 8 | 8 - 16 | Optimal. |
+> | 8 | 16 | 8 - 32 | Optimal. |
 > | 16 | 32 | 8 - 32 | Expect diminishing returns. |
 
 
@@ -272,6 +284,10 @@
 > We recommend 8000 ms.  
 > Some mods like [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131) or [Blueprints](https://steamcommunity.com/sharedfiles/filedetails/?id=708455313) may require thread timeouts up to 60000 ms to work without issues.   
 > If you have issues, Try increasing it.
+>
+> For future versions, RimThreaded will allow large calculations like re-locating your ship in [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131) to take more time to calculate, Rather than aborting after the set timeout value.  
+> For the current version (2.5.16), You will have to change the setting to a high value for these large calculations.  
+> The current version of RimThreaded is 2.5.16 as of writing this.
 
 ----------------------------------------
 
