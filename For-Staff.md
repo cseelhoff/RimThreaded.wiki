@@ -64,6 +64,76 @@
 
 
 ```
+
+# Discord Rules Old
+
+1. Dont harass the modders with questions/comments if they are busy or offline. Go to an @Count/Countess (Admin) or @Tech Support first
+
+2. Please only post issues about rimthreaded in this community only.
+
+3. When posting a bug report: "Thread: xx did not finish within 1000ms. Restarting thread..." is not sufficient info. This can be posted alongside other issues from the debug log
+
+4. The typical rules of harassment etc from other discords applies here. Bans will be handed out if we feel it is necessary
+
+5. If you wish to become a dedicated tester to help us, feel free to let an @Count/Countess (Admin) know. This is a much needed role and we welcome anyone who wishes to help us. The rules of the server apply just as much to these people as everyone else though and will not gain special permissions or power over others.
+
+6. This server has people from all different age groups and the memes channel was getting out of hand. So please keep it clean! This is a semi-professional server we are trying to make and improve a mod the last thing we need is a memes channel that looks extremely unprofessional.
+
+7. Read The FAQ Section please!
+
+8. Along with rule 6 Nicknames need to be some what tame no offensive language in your name please!
+
+9. The abuse of Direct Messaging, Pinging, or any other Discord feature designed to contact or garner attention of an individual is 
+prohibited. General issues such as, but not limited to: general help, bug reporting, troubleshooting, discussion, or mod/programming development should be dealt within the parameters of the Discord community itself --Github or specialized channels-- before branching to other options 
+--Direct Messaging. Direct Messaging will be monitored, in terms of staff and authority, so that abuse may not occur, and only used for certain situations (i.e: file sharing in a non-public circumstance, sharing of logs or any personalized information, etc.). Pinging and other Discord features designed to directly message or garner attention are permitted to a limited degree, so much as it does not become harassment or abuse of said feature. It is up to the moderation team and Owner to decide whether the use of these feature have breached the line to where it becomes harassment or abuse. 
+
+
+---
+
+# Discord Rules WIP
+
+1. If you have a question or need help, Do not message @RT Developer . Ask a @Contributor or @Tech Support first.   
+   a) If you are a modder and need help with RimThreaded compatibility, You can ask @RT Developer directly.  
+
+2. Only post about RimThreaded related issues on this server.     
+   a) please don't post RimThreaded issue to other discord servers. 
+
+3. When posting a bug report, Include a HugsLib log and explain the issue that you are having.   
+   a) "Thread: System.Threading.Thread did not finish within 6000ms. Restarting thread..." Is not enough information.  
+
+4. No harassment! Typical rules of harassment apply.   
+   a) No racism.   
+   b) No sexism.  
+   c) Do not @ random people for no reason.   
+
+5. If you want to help with testing, Let @Tech Support know. 
+   a) @Contributor rank will be given to those who actively help with testing.     
+   b) Your rank may be taken away at any time for any reason.   
+   c) If you contribute code, You will be given the @RT Developer role.
+
+6. No NSFW content on any of the channels.    
+   a) Unless the channel description specifies otherwise.  
+   b) Posting NSFW content may and will get you instantly banned.  
+
+7. Read the #❓wiki please!   
+   a) There is a Q&A section on the GitHub #❓wiki .   
+
+8. Nicknames need to be somewhat tame and can't contain offensive language.  
+   a) No svastika(s) in your name.   
+   b) No racial or other slurs.  
+
+9. Do not direct message (DM) other members unless you have a reason.   
+   a) Troubleshooting, bug reporting, suggestions, questions etc. should be done in their respective channels.   
+   b) You can DM if you have to share files or personal info in a non-public setting.  
+   c) Ask for permission from the person before sending them a DM.  
+
+10. No spam! This includes but is not limited to:   
+   a) Scams.   
+   b) Advertisements, Self promotion or similar.   
+   c) You can of course share your content as long as it's not spammy and is done on the appropriate channels.  
+
+---
+
 # Steam Description
 
 ```
