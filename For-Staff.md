@@ -92,45 +92,46 @@ prohibited. General issues such as, but not limited to: general help, bug report
 
 # Discord Rules WIP
 
-1. If you have a question or need help, Do not message @RT Developer . Ask a @Contributor or @Tech Support first.   
-   a) If you are a modder and need help with RimThreaded compatibility, You can ask @RT Developer directly.  
+1. If you have a question or need help, Do not message an RT Developer . Ask a Contributor or Tech Support first.
+   a) If you are a modder and need help with RimThreaded compatibility, You can ask an RT Developer directly.
 
-2. Only post about RimThreaded related issues on this server.     
-   a) please don't post RimThreaded issue to other discord servers. 
+2. Only post about RimThreaded related issues on this server.
+   a) Please don't post RimThreaded issue to other discord servers. 
 
-3. When posting a bug report, Include a HugsLib log and explain the issue that you are having.   
-   a) "Thread: System.Threading.Thread did not finish within 6000ms. Restarting thread..." Is not enough information.  
+3. When posting a bug report, Include a HugsLib log and explain the issue that you are having.
+   a) "Thread: System.Threading.Thread did not finish within 6000ms. Restarting thread..." Is not enough information.
 
-4. No harassment! Typical rules of harassment apply.   
-   a) No racism.   
-   b) No sexism.  
-   c) Do not @ random people for no reason.   
+4. No harassment! Typical rules of harassment apply.
+   a) No racism.
+   b) No sexism.
+   c) Do not @ random people for no reason. 
+5. If you want to help with testing, Let Tech Support know. 
+   a) Contributor rank will be given to those who actively help with testing.
+   b) Your rank may be taken away at any time for any reason.
+   c) If you contribute code, You will be given the RT Developer role.
 
-5. If you want to help with testing, Let @Tech Support know. 
-   a) @Contributor rank will be given to those who actively help with testing.     
-   b) Your rank may be taken away at any time for any reason.   
-   c) If you contribute code, You will be given the @RT Developer role.
+6. No NSFW content on any of the channels.
+   a) Unless the channel description specifies otherwise.
+   b) Posting NSFW content may and will get you instantly banned.
 
-6. No NSFW content on any of the channels.    
-   a) Unless the channel description specifies otherwise.  
-   b) Posting NSFW content may and will get you instantly banned.  
+7. Read the ❓wiki please!
+   a) There is a Q&A section on the GitHub ❓wiki .
 
-7. Read the #❓wiki please!   
-   a) There is a Q&A section on the GitHub #❓wiki .   
+8. Nicknames need to be somewhat tame and can't contain offensive language.
+   a) No svastika(s) in your name.
+   b) No racial or other slurs.
 
-8. Nicknames need to be somewhat tame and can't contain offensive language.  
-   a) No svastika(s) in your name.   
-   b) No racial or other slurs.  
+9. Do not direct message (DM) other members unless you have a reason.
+   a) Troubleshooting, bug reporting, suggestions, questions etc. should be done in their respective channels.
+   b) You can DM if you have to share files or personal info in a non-public setting.
+   c) Ask for permission from the person before sending them a DM.
 
-9. Do not direct message (DM) other members unless you have a reason.   
-   a) Troubleshooting, bug reporting, suggestions, questions etc. should be done in their respective channels.   
-   b) You can DM if you have to share files or personal info in a non-public setting.  
-   c) Ask for permission from the person before sending them a DM.  
+10. No spam! This includes but is not limited to:
+   a) Scams.
+   b) Advertisements, Self promotion or similar.
+   c) You can of course share your content as long as it's not spammy and is done on the appropriate channels.
 
-10. No spam! This includes but is not limited to:   
-   a) Scams.   
-   b) Advertisements, Self promotion or similar.   
-   c) You can of course share your content as long as it's not spammy and is done on the appropriate channels.  
+11. Please only communicate in English on this server.
 
 ---
 
