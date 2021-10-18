@@ -33,6 +33,11 @@
 
 ------------------------------------------------------
 
+# THIS PAGE IS MOSTLY OUT DATED!
+# SEE THE ISSUES FOR TRACKED COMPATIBILITY ISSUES!
+
+-----------------
+
 ## Do not harass other modders about RimThreaded compatibility!
 ## Most compatibility issues need to be solved on our end.
 
@@ -86,12 +91,21 @@
 
 #### *General Mods:
 
+* [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
+  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61446700
+  >
+  > Tracked Issues:     
+  > It mostly work, [#552](https://github.com/cseelhoff/RimThreaded/issues/552) `Open` Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories.
+  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) `Open` Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
+  > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
+
 * [Biomes! Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=2038001322)
   > Tracked Issues:    
   > [#256](https://github.com/cseelhoff/RimThreaded/issues/256) `Open`   `18.8.2021` `Confirmed`   
   > [#453](https://github.com/cseelhoff/RimThreaded/issues/453) `Closed`   `18.8.2021` `Confirmed`   
-
   > Breaks path finding.   
+
+* [Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
 
 * [Doors Expanded (Dev)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195733555)
   > Tracked Issues:     
@@ -115,17 +129,9 @@
   > [565](https://github.com/cseelhoff/RimThreaded/issues/565) `Closed`
   > Drought event causes errors, random slow downs and autosave issues
 
-* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
-  > Steam Users have reported Grammar issues with this mod
-
 * [Turn It On and Off](https://steamcommunity.com/sharedfiles/filedetails/?id=2007163386)
   > Tracked Issues:     
   > [#488](https://github.com/cseelhoff/RimThreaded/issues/488) `Open` `20.4.2021` `Confirmed` `bababooeyy`        
-
-* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
-  > 
-  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61448078  
-  
 
 * [Zetrith's Multiplayer mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297) 
   > Suspected incompatible, no real world data to support compatibility.
@@ -134,6 +140,11 @@
 
 
 # Pending deep testing, suspected compatible:
+
+* [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
+  > ~~Steam Users have reported Grammar issues with this mod~~
+
+* [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
 
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268)
   > Tracked issues: Shotguns and mortar explosions can throw random red errors
@@ -159,22 +170,11 @@
   > Tracked Issues:     
   > Random red errors when geysers tick
 
-* [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
-  > More Info: https://github.com/cseelhoff/RimThreaded/projects/5#card-61446700
-  >
-  > Tracked Issues:     
-  > It mostly work, [#552](https://github.com/cseelhoff/RimThreaded/issues/552) `Open` Mages from A Rimworld of Magic, when low on Mana and assigned to the Magic job category, with an uncompleted bill on the Magical Forge, will not do any other assigned jobs in any other job categories.
-  > [#553](https://github.com/cseelhoff/RimThreaded/issues/553) `Open` Shaman's Lightning Totems from A Rimworld of Magic crash the game. 
-  > chaos mage: katon (ninja), chaos mage: ray of hope(light mage), chaos mages can use their chaos tradition spell to get 2 to 5 spells from other classes, these spells have been tested with their original classes, and they work just fine, they just 100% dont work if a chaos mage casts them.
-
 * [Project RimFactory Revived](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
   > 1 user reported underground objects not working as intended, we need a knowledgeable tester to deep test it
 
 * [Share The Load](https://steamcommunity.com/sharedfiles/filedetails/?id=1356838246)
   > 1 user reported blueprints not working as intended.
-
-* [Rim of Madness - Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=1187010034)
-  > Tracked issues: none
 
 * [Fluffy Breakdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=726244033)  
   > Tracked issues: none 
