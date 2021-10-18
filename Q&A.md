@@ -198,7 +198,7 @@
 
 > * Steps to reproduce the issue. 
 > * Save file with the issue.   
-> * [Screen shot / screen shots.]()
+> * [Screen shot / screen shots.](https://github.com/cseelhoff/RimThreaded/wiki/Q%26A/#how-do-i-attach-a-screenshot-to-the-report)
 >  
 > These [templates](https://github.com/cseelhoff/RimThreaded/issues/new/choose) have instructions on what to add to the report!
 
