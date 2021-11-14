@@ -85,10 +85,6 @@
   > Alters the game tick function which is the main function RimThreaded mutithreads, most likely this mod will never be compatible.
   > Prevents caravans from moving. [`???`]
 
-* [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=2514986353)
-  > Tracked Issues:     
-  > Alters ticks from pawn class
-
 #### *General Mods:
 
 * [Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)
@@ -140,6 +136,10 @@
 
 
 # Pending deep testing, suspected compatible:
+
+* [Dreamer's Dream](https://steamcommunity.com/sharedfiles/filedetails/?id=2514986353)
+  > Tracked Issues:     
+  > Alters ticks from pawn class
 
 * [TD Enhancement Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1339135272) 
   > ~~Steam Users have reported Grammar issues with this mod~~
