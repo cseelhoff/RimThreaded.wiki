@@ -36,11 +36,6 @@
 
 ------------------------------------------------------
 
-# THIS PAGE IS MOSTLY OUT DATED!
-# SEE THE ISSUES FOR TRACKED COMPATIBILITY ISSUES!
-
------------------
-
 ## Do not harass other modders about RimThreaded compatibility!
 ## Most compatibility issues need to be solved on our end.
 
@@ -76,6 +71,12 @@ Some mods require specific settings to work with RimThreaded. Known cases of mod
 > ### [Features included in RimThreaded.](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
 
 ------------------------------------------------------
+
+# THIS PAGE IS MOSTLY OUT DATED!
+# SEE THE [ISSUES](https://github.com/cseelhoff/RimThreaded/issues) FOR TRACKED COMPATIBILITY ISSUES!
+
+-----------------
+
 # Incompatible* <a name="Incompatible"/>    
 #### *See "Tracked Issues" for details!
 
