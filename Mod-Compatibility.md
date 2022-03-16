@@ -21,15 +21,17 @@
   * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
     * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+    * [Special Cases](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility/#SCases)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ---
 
 * Table of Contents
-  * [General Compatibility](#GCompatibility)  
+  * [General Compatibility](#GCompatibility) 
+  * [Special Cases](#SCases)
   * [Incompatible Mods](#Incompatible) 
   * [Compatible Mods](#Compatible)    
-  * [Previously Incompatible Mods](#PIncompatible) 
+  <!--* [Previously Incompatible Mods](#PIncompatible) -->
 
 ------------------------------------------------------
 
@@ -51,6 +53,16 @@
 * **Experimental mods not released on the steam workshop like Zerith Pre-Patcher should be considered incompatible.**  
 * Do not use incompatible mods even if there are no tracked issues.
 * User votes explained: [`Works Well`|`Minor Issues`|`Game Breaking`] `Last updated` `RimThreaded version`
+------------------------------------------------------
+
+# Special Cases <a name="SCases"/>
+Some mods require specific settings to work with RimThreaded. Known cases of mods like that will be listed here.
+
+* [Performance Optimizer](https://steamcommunity.com/sharedfiles/filedetails/?id=2664723367) <details> <summary>Settings</summary> 
+![Settings P1](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Misc/RT%20Performance%20Optimizer%20Settings%201%20V1.png)
+![Settings P2](https://github.com/Niilo007/RimThreaded-Stuff/blob/main/GitHub%20RT%20Files/Misc/RT%20Performance%20Optimizer%20Settings%202%20V1.png)
+</details>
+
 ------------------------------------------------------
 
 #### Not required with RimThreaded (Feature Overlap)
