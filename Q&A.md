@@ -4,6 +4,7 @@
 * For Users
   * [Q&A](https://github.com/cseelhoff/RimThreaded/wiki/Q&A) <- You Are Here!
   * [Features](https://github.com/cseelhoff/RimThreaded/wiki/Features) 
+  * [Bug Report Guide](https://github.com/cseelhoff/RimThreaded/wiki/Bug-Report-Guide) 
   * [Community Modpack](https://github.com/pastorismylord/Community-Modpack)
     * [Community Modpack Wiki](https://github.com/pastorismylord/Community-Modpack/wiki)
   * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
