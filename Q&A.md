@@ -9,6 +9,7 @@
   * [RT Known Issues & Roadmap](https://github.com/cseelhoff/RimThreaded/projects/1?fullscreen=true)  
     * [New Bug Report](https://github.com/cseelhoff/RimThreaded/issues/new/choose)
   * [Mod Compatibility](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility)
+    * [Special Cases](https://github.com/cseelhoff/RimThreaded/wiki/Mod-Compatibility/#SCases)
     * [Known Mod Compatibility Issues](https://github.com/cseelhoff/RimThreaded/projects/3?fullscreen=true)
 
 ----------------------------------------
